@@ -1,0 +1,26 @@
+# Local environment and machine-specific configuration
+.venv/
+/config.local.json
+
+# Python bytecode and temporary files
+__pycache__/
+*.py[cod]
+*.tmp
+*.temp
+*~
+
+# Notebook checkpoints and local caches
+.ipynb_checkpoints/
+.cache/
+.uv-cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw data and large intermediate outputs, if created in future work
+/data/raw/
+/data/interim/
+/data/derivatives/
+/outputs/intermediate/
+/tmp/
+/temp/
