@@ -31,6 +31,7 @@
 ## Version Control
 
 - Commit meaningful work units after completing and verifying them, but only when the user explicitly requests a commit. Never push without explicit authorization.
+- Before committing, inspect `git status --short` and confirm that local configuration, environments, raw data, and large intermediate artifacts are excluded.
 - Separate changes with different purposes into separate commits where practical.
 - Use concise English commit messages that describe the purpose of the change.
 
