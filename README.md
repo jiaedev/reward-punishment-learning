@@ -68,6 +68,39 @@ uv run --locked python scripts/check_data_path.py
 
 The script reads only the local configuration, checks that `data_root` is a non-empty string and points to an existing directory, and prints a clear status. It exits with a nonzero code on failure. It does not open dataset files or validate EEG structure.
 
+## Minimal EEG Loading Check
+
+Stage 2 is complete for **sub-s1**. This participant was selected only for a technical loading check, not according to an analysis inclusion criterion. This does not establish that this participant belongs to the paper's final sample.
+
+From the project root in Windows Git Bash:
+
+```bash
+uv run --locked python scripts/check_eeg_loading.py --eeg-file sub-s1/eeg/sub-s1_task-task_eeg.set
+```
+
+The script reads `config.local.json` and resolves `--eeg-file` relative to `data_root`. It requires one existing `.set` file inside that directory and never searches across participants. The dataset location is not hardcoded in the script.
+
+It uses [MNE's EEGLAB reader](https://mne.tools/stable/generated/mne.io.read_raw_eeglab.html) with `preload=False`. The recording uses a `.set` metadata file and a companion `.fdt` signal file in the same directory. The script opens the recording without preloading the complete signal, prints its dimensions and annotation count, and reads at most one second from each of the beginning, middle, and end. It checks each block's shape and finite values, prints results to the console, and returns a nonzero exit status on failure. It does not save signal data, figures, or derived files.
+
+Verified on 2026-11-05 in Windows Git Bash:
+
+| Check | Observed result |
+| --- | --- |
+| Selected recording | `sub-s1/eeg/sub-s1_task-task_eeg.set` |
+| Full signal preloaded | No |
+| Channels | 66 |
+| Sampling frequency | 1,024 Hz |
+| Samples per channel | 4,702,208 |
+| Duration (`n_times / sfreq`) | 4,592 seconds |
+| Imported annotations | 1,704; meanings not validated |
+| Beginning block, samples `[0, 1024)` | Shape `(66, 1024)`; all values finite |
+| Middle block, samples `[2350592, 2351616)` | Shape `(66, 1024)`; all values finite |
+| End block, samples `[4701184, 4702208)` | Shape `(66, 1024)`; all values finite |
+
+The imported sampling frequency, total channel count, and duration agree with the corresponding declarations in this recording's EEG JSON. Agreement on total channel count does not validate channel classification: the JSON declares 66 EEG channels and zero EOG channels, while the channel table includes `EOG1` and `EOG2` and declares channel types and units as `n/a`. Reader defaults for channel types and imported positions are left unchanged and are not adopted as scientific preprocessing decisions.
+
+This is a limited read check, not a full signal integrity scan or EEG quality assessment. Finite samples do not establish plausible amplitudes, correct physical units, valid channel positions, reference choice, or artifact-free EEG. No filtering, re-referencing, resampling, ICA, epoching, event interpretation, behavioral linkage, or model fitting is performed. Imported annotations are not treated as validated trials or feedback labels. No additional dependency was required.
+
 ## Project Status
 
 Initial setup is complete. Verified on 2026-11-05 in Windows Git Bash:
@@ -78,13 +111,13 @@ Initial setup is complete. Verified on 2026-11-05 in Windows Git Bash:
 - The local configuration points to an accessible dataset directory.
 - Git ignore rules exclude the virtual environment, local configuration, caches, and designated large-data/intermediate paths while keeping the required project files eligible for tracking.
 
-No commit or remote repository has been created or connected.
+Commits and remote operations require explicit user authorization. The EEG loading check does not change existing commits or remote configuration.
 
-Implemented: a non-package uv project, Python version constraints, local/example data configuration, a minimal data-path check, repository working principles, and Git exclusions for local environments and large intermediate artifacts.
+Implemented: a non-package uv project, Python version constraints, local/example data configuration, a minimal data-path check, a single-recording EEG loading check, repository working principles, and Git exclusions for local environments and large intermediate artifacts.
 
-Validation scope: environment synchronization and lock consistency, Python/interpreter identification, required package imports, configured directory existence, and Git ignore rules. Dataset inspection is limited to root metadata. Setup verification does not establish scientific reproducibility.
+Validation scope: environment synchronization and lock consistency, Python/interpreter identification, required package imports, configured directory existence, Git ignore rules, and opening one EEG recording with bounded sample reads. Dataset inspection is limited to root metadata and the selected participant recording and its EEG/channel metadata. These checks do not establish scientific reproducibility or full dataset integrity.
 
-Not implemented: EEG loading, preprocessing, behavioral/event linkage, model fitting, statistical analysis, or scientific results. No full dataset hashing or integrity scan is part of this stage.
+Not implemented: preprocessing, behavioral/event linkage, model fitting, statistical analysis, or scientific results. No full dataset hashing or integrity scan is part of this stage.
 
 Current files (the local configuration, environment, and Git metadata are not committed):
 
@@ -99,11 +132,12 @@ reward-punishment-learning/
 |-- pyproject.toml
 |-- uv.lock
 |-- scripts/
-|   `-- check_data_path.py
+|   |-- check_data_path.py
+|   `-- check_eeg_loading.py
 `-- .venv/                  (local, ignored)
 ```
 
-Future work will proceed in stages: a minimal EEG loading check for one participant; mapping Methods to implementation; verifying behavioral variables and EEG events; preprocessing and quality inspection for one participant; core replication across participants; and exploratory individual-difference analysis. Later analyses depend on the preceding verification results. Analysis execution instructions, reproduction results, and limitations will be added when implemented.
+The next stage is mapping the paper's Methods to implementation. Later stages cover verifying behavioral variables and EEG events; preprocessing and quality inspection for one participant; core replication across participants; and exploratory individual-difference analysis. They depend on the preceding verification results. Analysis execution instructions, reproduction results, and limitations will be added when implemented.
 
 Inspect repository changes before making any commit:
 
