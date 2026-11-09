@@ -76,7 +76,7 @@ The first command checks configuration and directory existence. The second opens
 
 ## Results & Limitations
 
-**No scientific analysis results have been produced.** Existing environment, path, and single-recording loading checks are technical verification only; their detailed historical evidence is preserved in [initial technical checks](docs/validation/initial_checks.md).
+**No scientific analysis results have been produced.** Environment and single-recording loading evidence is preserved in [initial technical checks](docs/validation/initial_checks.md). A bounded sub-s1 linkage investigation has also produced provisional behavioral/event tables and timing diagnostics. The [linkage evidence and analysis-readiness review](docs/methods_mapping.md#linkage-evidence-and-analysis-readiness) distinguishes supported source correspondence from unresolved action meanings, timing conventions and downstream analysis requirements.
 
 Reproduction is constrained by unresolved variable/channel definitions, paper-code modeling discrepancies, incomplete original EEG intermediates, and unavailable supporting material. See the [methodological issue register](docs/methods_mapping.md#open-issues-and-decision-register) for evidence and implications.
 
