@@ -1,0 +1,77 @@
+{
+  "status": "all_560_core_ROIs_technically_valid_final_acceptance_undecided",
+  "shape": [
+    560,
+    6,
+    18,
+    129
+  ],
+  "all_finite": true,
+  "all_baselines_positive": true,
+  "normalization_and_roi_readback": true,
+  "roi_db_payload_sha256": "e46f02653983ac2beff3fafce33a4045990cc79d911309dc3bdc9d75cfa741a3",
+  "original_trial_ids_preserved": true,
+  "signal_flags": 104,
+  "edge_flags": 16,
+  "exclusions": 0,
+  "fmtheta_outlier_candidates": 0,
+  "low_baseline_candidates": 12,
+  "condition_summary": [
+    {
+      "task": "REW",
+      "feedback_valence": "positive",
+      "feedback_consequence": "gain_10_cents",
+      "n": 162,
+      "mean_db": 2.8781671349594964,
+      "median_db": 3.1383545238160906,
+      "sd_db": 4.439507262394689,
+      "min_db": -11.03156178534337,
+      "max_db": 14.646690593256059,
+      "signal_flags": 28,
+      "fmtheta_outlier_candidates": 0,
+      "low_baseline_candidates": 4
+    },
+    {
+      "task": "REW",
+      "feedback_valence": "negative",
+      "feedback_consequence": "gain_0_cents",
+      "n": 118,
+      "mean_db": 4.076855130598076,
+      "median_db": 3.9328234073973847,
+      "sd_db": 4.066462080979075,
+      "min_db": -10.325964477305556,
+      "max_db": 14.013315991935194,
+      "signal_flags": 20,
+      "fmtheta_outlier_candidates": 0,
+      "low_baseline_candidates": 1
+    },
+    {
+      "task": "PUN",
+      "feedback_valence": "positive",
+      "feedback_consequence": "noise_avoided",
+      "n": 164,
+      "mean_db": 3.1106874728129736,
+      "median_db": 3.231983090691662,
+      "sd_db": 4.178072108919915,
+      "min_db": -11.223550981445985,
+      "max_db": 12.851390294186608,
+      "signal_flags": 24,
+      "fmtheta_outlier_candidates": 0,
+      "low_baseline_candidates": 1
+    },
+    {
+      "task": "PUN",
+      "feedback_valence": "negative",
+      "feedback_consequence": "noise_delivered",
+      "n": 116,
+      "mean_db": 2.9850506373933694,
+      "median_db": 2.8809471840718217,
+      "sd_db": 4.094894354232716,
+      "min_db": -7.372397301163998,
+      "max_db": 13.94341066869694,
+      "signal_flags": 32,
+      "fmtheta_outlier_candidates": 0,
+      "low_baseline_candidates": 6
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "rank": 63,
+  "n_components": 63,
+  "mne_reported_n_iter": 500,
+  "actual_last_logged_step": 136,
+  "last_weight_change": 8.043209886235605e-13,
+  "weight_change_converged": true,
+  "restarts": 0,
+  "finite_matrices": true,
+  "pca_variance_ratio": 4018.107099883826,
+  "model_reload_projection_matches": true,
+  "training_input_unchanged": true,
+  "previous_files_unchanged": true,
+  "review_shortlist": [
+    28,
+    8,
+    19,
+    4,
+    5,
+    7,
+    33,
+    46
+  ],
+  "ica_exclude": [],
+  "analysis_applied": false,
+  "status": "trial_review_only_even_if_numerically_converged"
+}

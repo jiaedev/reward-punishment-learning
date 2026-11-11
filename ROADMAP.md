@@ -1,10 +1,10 @@
 # Research Roadmap
 
-Plan reviewed: 2026-11-09.
+Plan reviewed: 2026-11-11.
 
 ## Purpose and maintenance
 
-This is a revisable eight-milestone research plan, not a fixed schedule. [README](README.md) introduces the research and execution setup; [Methods Mapping](docs/methods_mapping.md) owns methodological evidence, implementation details, verification and open decisions. Historical setup/loading evidence remains in [initial technical checks](docs/validation/initial_checks.md).
+This is a revisable eight-milestone research plan targeting December 2026 completion, not a fixed schedule. [README](README.md) introduces the research and execution setup; [Methods Mapping](docs/methods_mapping.md) owns methodological evidence, implementation details, verification and open decisions. Historical setup/loading evidence remains in [initial technical checks](docs/validation/initial_checks.md).
 
 Update status from actual evidence. Dependencies apply to the analysis being attempted: EEG and modeling work can progress independently when their own prerequisites are met. Preserve the distinction between replication and additional exploration, including the original study's exploratory analyses. New model development and game/NPC implementation are outside scope. Keep source data read-only and the uv environment reproducible; follow [repository principles](AGENTS.md).
 
@@ -12,11 +12,11 @@ Update status from actual evidence. Dependencies apply to the analysis being att
 
 | No. | Research milestone | Current status |
 | --- | --- | --- |
-| 1 | [Repository and Python environment](#1-repository-and-python-environment) | Initial setup complete; current CLI recheck passed |
+| 1 | [Repository and Python environment](#1-repository-and-python-environment) | Initial setup complete; Pandas policy block recurred in the latest runtime check |
 | 2 | [Minimal EEG loading](#2-minimal-eeg-loading) | Bounded technical check complete |
 | 3 | [Methods review and mapping](#3-methods-review-and-mapping) | Initial review complete; ongoing maintenance |
 | 4 | [Behavioral-data and EEG-event linkage](#4-behavioral-data-and-eeg-event-linkage) | Digital linkage verified for sub-s1; use-specific questions open |
-| 5 | [Single-participant EEG preprocessing and quality review](#5-single-participant-eeg-preprocessing-and-quality-review) | Not implemented or executed |
+| 5 | [Single-participant EEG preprocessing and quality review](#5-single-participant-eeg-preprocessing-and-quality-review) | Limited completion: single-participant technical workflow verified; final scientific trial use/cohort readiness pending |
 | 6 | [Reinforcement-learning model fitting and validation](#6-reinforcement-learning-model-fitting-and-validation) | Not implemented or executed |
 | 7 | [Full-cohort core replication](#7-full-cohort-core-replication) | Not implemented or executed |
 | 8 | [Exploratory individual differences and interpretation](#8-exploratory-individual-differences-and-interpretation) | Not implemented or executed |
@@ -29,7 +29,7 @@ Update status from actual evidence. Dependencies apply to the analysis being att
 
 **Completion criteria:** interpreter and Python requirements agree; locking/synchronization, imports and data-path checks pass; private/environment/data files are excluded and instructions match verified commands.
 
-**Current status:** initial setup remains historically verified. Current Pandas import and linkage/timing CLI rechecks passed; the earlier policy-block cause remains unidentified ([runtime evidence](docs/methods_mapping.md#runtime-availability-on-2026-11-09)).
+**Current status:** initial setup and the 2026-11-09 CLI successes remain historically verified. The 2026-11-11 prepublication recheck again encountered a Pandas DLL policy block; the cause and remedy remain unverified ([runtime evidence](docs/methods_mapping.md#runtime-availability-on-2026-11-09)). Stage 5 saved-output verification passed independently; fresh linkage replay remains blocked in this environment.
 
 ## 2. Minimal EEG loading
 
@@ -73,7 +73,25 @@ The detailed [criterion review](docs/methods_mapping.md#preserved-linkage-comple
 
 **Completion criteria:** settings and actual code are linked to mapping E1-E5; representative quality evidence and trial counts are available; artifact/component decisions and rejection rules are documented; time/frequency axes and baseline/ROI construction are checked when implemented. Any departure from original human ratings, filters, ICA, or wavelets is explicit. A successful import alone cannot satisfy these criteria.
 
-**Current status:** not implemented or executed. Channel/preprocessing and epoch requirements remain open; see [EEG mapping](docs/methods_mapping.md#eeg-mapping) and [analysis prerequisites](docs/methods_mapping.md#prerequisites-by-downstream-analysis).
+**Current status: limited completion.** Work units 1-10 are accepted within their authorized technical/review scope, and the [completion review](docs/methods_mapping.md#single-participant-eeg-completion-review) is complete. The sub-s1 workflow and all-trial core FMtheta estimates are technically verified; final artifact/trial policy, scientific adoption and cohort readiness remain conditional. Original-method, channel/reference and physical-timing uncertainties are documented use limits, not resolved findings.
+
+### Stage 5 work units
+
+These are the original eleven work units, distinct from the eight project milestones. Detailed execution evidence belongs in Methods Mapping; completion applies only to the stated scope.
+
+| Unit | Completion focus | Current status |
+| --- | --- | --- |
+| 1. Channel, unit and reference review | Separate confirmed properties from assumptions and unresolved interpretation. | Bounded review complete; physical calibration/roles/reference unresolved. |
+| 2. Recording continuity and boundaries | Record supported junctions, continuity limits and processing options. | Bounded review complete; nine-block policy is a trial assumption. |
+| 3. Raw-signal quality baseline | Preserve representative quality evidence and distinguish candidates from exclusions. | Baseline and focused diagnostics complete; no channel/trial exclusions decided. |
+| 4. Preprocessing settings and decisions | Specify the authorized settings and hold undecided choices. | Trial configuration approved; subsequent component decision recorded in unit 7. Final scientific adoption and trial rejection remain open. |
+| 5. Two-branch implementation and validation | Preserve source data, trace both branches, compare signals/coordinates and review pre-ICA artifact candidates. | Trial implementation/technical validation complete and accepted; selected pre-ICA review complete. Final training eligibility and full human screening remain open ([outcome](docs/methods_mapping.md#work-unit-outcome-and-ica-handoff-gate)). |
+| 6. ICA and component review | Check convergence and evidence for candidate components, including limits of reproducing trained-rater judgment. | Limited fit/component review and temporary comparisons complete; researcher selected four components for unit 7 ([evidence](docs/methods_mapping.md#saved-ica-physiology-review-and-temporary-removal-comparison)). |
+| 7. Apply cleaning to analysis signal | Verify compatible transfer, intended removal and residual artifacts. | Approved IC04/05/07/15 joint removal and bounded checks complete; IC00/01 retained. Residual transient flagged ([evidence](docs/methods_mapping.md#authorized-four-component-removal-and-analysis-copy)). |
+| 8. Feedback epoch construction and QC | Preserve trial correspondence, time axes and justified condition-wise retention/exclusions. | Planned technical construction/QC scope complete and accepted; all epochs archived without rejection. Final boundary/artifact retention remains undecided ([evidence](docs/methods_mapping.md#feedback-epoch-construction-and-quality-review)). |
+| 9. Time-frequency and FMtheta setting validation | Define physical axes and calculation order; resolve/document O7/O8 differences. | Planned review/validation scope complete and accepted; trial configuration approved. Original-axis/helper uncertainty remains ([evidence](docs/methods_mapping.md#time-frequency-settings-and-support-validation)). |
+| 10. Single-participant TFR and FMtheta | Validate axes, units, baseline/ROI and edge effects for retained trial-level measurements. | Planned real-data pilot and all-trial core computation technically complete and accepted; flags preserved, final inclusion undecided ([evidence](docs/methods_mapping.md#trial-fmtheta-computation-and-real-data-validation)). |
+| 11. Stage 5 completion review | Integrate reproducibility, QC, retention, deviations and limits before cohort expansion. | Completion review complete; milestone judged limited completion. Final trial-use policy and cohort gates remain pending ([criteria](docs/methods_mapping.md#completion-criteria-and-reproducibility-assessment)). |
 
 ## 6. Reinforcement-learning model fitting and validation
 
@@ -114,6 +132,6 @@ The detailed [criterion review](docs/methods_mapping.md#preserved-linkage-comple
 
 ## Immediate next work and update rule
 
-With native window geometry checked, review EEG channel/acquisition, physical continuity and remaining epoch requirements independently of action semantics. In parallel planning, seek action/response provenance and assess unresolved handling choices before model use. Follow the [analysis-specific prerequisites](docs/methods_mapping.md#prerequisites-by-downstream-analysis); no correction, exclusion or restricted scientific use is selected by this plan.
+Resolve the [trial-use policy and cohort prerequisites](docs/methods_mapping.md#independent-modeling-and-cohort-prerequisites) before final scientific EEG use or expansion. Stage 6 planning/implementation can proceed independently when its behavioral and model assumptions are justified; EEG flags do not define the model's learning history. Keep the December target focused on core replication without converting unresolved assumptions into verified results.
 
 After each authorized work unit, record methods, executed checks and decisions in Methods Mapping, then update this roadmap's status and README's public instructions where affected.

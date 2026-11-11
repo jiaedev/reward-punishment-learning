@@ -74,9 +74,35 @@ uv run --locked python scripts/check_eeg_loading.py --eeg-file sub-s1/eeg/sub-s1
 
 The first command checks configuration and directory existence. The second opens the specified recording without full signal preloading and reads three short blocks; `--eeg-file` is relative to `data_root`. Neither command performs preprocessing or scientific analysis.
 
+For the implemented Stage 5 trial workflow, follow the ordered execution records in the [Methods Mapping](docs/methods_mapping.md#completion-criteria-and-reproducibility-assessment), including the preceding behavioral/event linkage. A fresh checkout also needs the preserved [inspection-window definitions](results/stage5-sub-s1/raw_quality_windows.tsv). From the project root in Git Bash, restore this small input only if absent:
+
+```bash
+mkdir -p data/derivatives/sub-s1
+if [ ! -e data/derivatives/sub-s1/raw_quality_windows.tsv ]; then
+  cp results/stage5-sub-s1/raw_quality_windows.tsv data/derivatives/sub-s1/raw_quality_windows.tsv
+fi
+```
+
+Stage 5 scripts refuse existing output directories. The [archived pilot review](results/stage5-sub-s1/pilot_review.json) records the historical decision; a new pilot requires its own reviewed decision before full FMtheta calculation. Public results do not replace intermediate arrays or make the pipeline a one-command replay. The latest [Windows runtime recheck](docs/methods_mapping.md#runtime-availability-on-2026-11-09) found a Pandas DLL policy block affecting linkage scripts; the environment has not been repaired.
+
 ## Results & Limitations
 
-**No scientific analysis results have been produced.** Environment and single-recording loading evidence is preserved in [initial technical checks](docs/validation/initial_checks.md). A bounded sub-s1 linkage investigation has also produced provisional behavioral/event tables and timing diagnostics. The [linkage evidence and analysis-readiness review](docs/methods_mapping.md#linkage-evidence-and-analysis-readiness) distinguishes supported source correspondence from unresolved action meanings, timing conventions and downstream analysis requirements.
+**Provisional core FMtheta estimates are available for all 560 sub-s1 feedback trials; final trial inclusion and scientific adoption remain undecided.** The [calculation and validation record](docs/methods_mapping.md#trial-fmtheta-computation-and-real-data-validation) documents the reconstruction assumptions, preserved artifact flags and sensitivity checks. These single-participant measurements do not establish reproduction of the original cohort results. Environment and single-recording loading evidence is preserved in [initial technical checks](docs/validation/initial_checks.md). A bounded sub-s1 linkage investigation has also produced provisional behavioral/event tables and timing diagnostics. The [linkage evidence and analysis-readiness review](docs/methods_mapping.md#linkage-evidence-and-analysis-readiness) distinguishes supported source correspondence from unresolved action meanings, timing conventions and downstream analysis requirements.
+
+The single-participant technical workflow now includes two preprocessing branches, reviewed ICA cleaning, feedback epochs and core FMtheta extraction. **Stage 5 is limited completion**; reinforcement-learning fitting, cohort replication and individual-difference analyses remain future work in the [roadmap](ROADMAP.md).
+
+![Provisional sub-s1 FMtheta distributions](results/stage5-sub-s1/fmtheta_trial_distributions.png)
+
+All 560 trials are shown without final exclusions. Crosses indicate the prior signal/edge flags (114 trials), not the expanded union including low-baseline flags (122 trials). Positive/negative signs denote feedback valence: PUN positive means successful avoidance, unlike the paper's punishment-presence notation. These are descriptive single-participant estimates, not inferential replication results.
+
+| Inspectable evidence | Published outputs |
+| --- | --- |
+| Trial measurements and condition summaries | [Trial table with QC flags](results/stage5-sub-s1/trial_fmtheta.tsv), [condition summary](results/stage5-sub-s1/condition_summary.tsv) |
+| Feedback-epoch quality | [Quality distribution](results/stage5-sub-s1/epoch_quality_distribution.png), [representative epochs](results/stage5-sub-s1/representative_epoch_qc.png) |
+| ICA selection evidence | [IC00](results/stage5-sub-s1/IC00_review.png), [IC01](results/stage5-sub-s1/IC01_review.png), [IC04](results/stage5-sub-s1/IC04_review.png), [IC05](results/stage5-sub-s1/IC05_review.png), [IC07](results/stage5-sub-s1/IC07_review.png), [IC15](results/stage5-sub-s1/IC15_review.png); [individual-removal effects](results/stage5-sub-s1/feedback_theta_changes.png), [authorized joint-removal comparison](results/stage5-sub-s1/joint_feedback_comparison.png) |
+| Method sensitivity | [Trial comparisons](results/stage5-sub-s1/method_sensitivity.tsv), [condition and contrast summary](results/stage5-sub-s1/method_sensitivity_summary.json) |
+
+The [public snapshot](results/stage5-sub-s1/) contains actual saved outputs, the fitted ICA model and small technical records; it excludes large signal arrays. [Provenance](results/stage5-sub-s1/provenance.json) connects every file to its original local output, hash, generation code and methodological evidence. ICA dossiers and assessments retain their historical pre-approval status; subsequent trial cleaning removed IC04/05/07/15 and retained IC00/01. Their diagnostic band-power plots are distinct from the Morlet/dB FMtheta estimates above.
 
 Reproduction is constrained by unresolved variable/channel definitions, paper-code modeling discrepancies, incomplete original EEG intermediates, and unavailable supporting material. See the [methodological issue register](docs/methods_mapping.md#open-issues-and-decision-register) for evidence and implications.
 

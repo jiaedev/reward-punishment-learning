@@ -1,0 +1,205 @@
+{
+  "calculation": "alternative minus primary per trial; ordinary unweighted means by task/valence; Pearson r for descriptive agreement only",
+  "comparisons": [
+    {
+      "method": "baseline53_db",
+      "mean_delta_db": -0.011871152595457256,
+      "median_abs_delta_db": 0.010913514731777263,
+      "max_abs_delta_db": 0.04701997902186239,
+      "max_trial": "REW 238",
+      "pearson_r": 0.9999972201224513
+    },
+    {
+      "method": "six_bin_phase_0_db",
+      "mean_delta_db": -0.0719105586389869,
+      "median_abs_delta_db": 0.3040064644633902,
+      "max_abs_delta_db": 1.3120704246801589,
+      "max_trial": "REW 82",
+      "pearson_r": 0.9945377148741884
+    },
+    {
+      "method": "six_bin_phase_1_db",
+      "mean_delta_db": -0.004313719916938769,
+      "median_abs_delta_db": 0.08197303291856473,
+      "max_abs_delta_db": 0.5134112021901336,
+      "max_trial": "REW 276",
+      "pearson_r": 0.999534290887025
+    },
+    {
+      "method": "six_bin_phase_2_db",
+      "mean_delta_db": 0.07622427855592578,
+      "median_abs_delta_db": 0.3038356975198693,
+      "max_abs_delta_db": 1.4176728222370878,
+      "max_trial": "REW 103",
+      "pearson_r": 0.9948693435622685
+    }
+  ],
+  "condition_means": [
+    {
+      "method": "baseline53_db",
+      "task": "REW",
+      "valence": "positive",
+      "primary_mean_db": 2.8781671349594964,
+      "alternative_mean_db": 2.8667046475366806,
+      "delta_db": -0.011462487422815495
+    },
+    {
+      "method": "baseline53_db",
+      "task": "REW",
+      "valence": "negative",
+      "primary_mean_db": 4.076855130598076,
+      "alternative_mean_db": 4.064158562301046,
+      "delta_db": -0.012696568297029174
+    },
+    {
+      "method": "baseline53_db",
+      "task": "PUN",
+      "valence": "positive",
+      "primary_mean_db": 3.1106874728129736,
+      "alternative_mean_db": 3.0988656347736145,
+      "delta_db": -0.011821838039359319
+    },
+    {
+      "method": "baseline53_db",
+      "task": "PUN",
+      "valence": "negative",
+      "primary_mean_db": 2.9850506373933694,
+      "alternative_mean_db": 2.973378689173924,
+      "delta_db": -0.01167194821944467
+    },
+    {
+      "method": "six_bin_phase_0_db",
+      "task": "REW",
+      "valence": "positive",
+      "primary_mean_db": 2.8781671349594964,
+      "alternative_mean_db": 2.814303072017438,
+      "delta_db": -0.06386406294205846
+    },
+    {
+      "method": "six_bin_phase_0_db",
+      "task": "REW",
+      "valence": "negative",
+      "primary_mean_db": 4.076855130598076,
+      "alternative_mean_db": 3.9935486431573564,
+      "delta_db": -0.08330648744071885
+    },
+    {
+      "method": "six_bin_phase_0_db",
+      "task": "PUN",
+      "valence": "positive",
+      "primary_mean_db": 3.1106874728129736,
+      "alternative_mean_db": 3.058326621723367,
+      "delta_db": -0.052360851089607106
+    },
+    {
+      "method": "six_bin_phase_0_db",
+      "task": "PUN",
+      "valence": "negative",
+      "primary_mean_db": 2.9850506373933694,
+      "alternative_mean_db": 2.885855899940622,
+      "delta_db": -0.09919473745274834
+    },
+    {
+      "method": "six_bin_phase_1_db",
+      "task": "REW",
+      "valence": "positive",
+      "primary_mean_db": 2.8781671349594964,
+      "alternative_mean_db": 2.8740903956920514,
+      "delta_db": -0.004076739267444359
+    },
+    {
+      "method": "six_bin_phase_1_db",
+      "task": "REW",
+      "valence": "negative",
+      "primary_mean_db": 4.076855130598076,
+      "alternative_mean_db": 4.06729847055641,
+      "delta_db": -0.009556660041665437
+    },
+    {
+      "method": "six_bin_phase_1_db",
+      "task": "PUN",
+      "valence": "positive",
+      "primary_mean_db": 3.1106874728129736,
+      "alternative_mean_db": 3.1074387744009435,
+      "delta_db": -0.0032486984120304093
+    },
+    {
+      "method": "six_bin_phase_1_db",
+      "task": "PUN",
+      "valence": "negative",
+      "primary_mean_db": 2.9850506373933694,
+      "alternative_mean_db": 2.9842335773272466,
+      "delta_db": -0.0008170600661225612
+    },
+    {
+      "method": "six_bin_phase_2_db",
+      "task": "REW",
+      "valence": "positive",
+      "primary_mean_db": 2.8781671349594964,
+      "alternative_mean_db": 2.9461079371689993,
+      "delta_db": 0.06794080220950285
+    },
+    {
+      "method": "six_bin_phase_2_db",
+      "task": "REW",
+      "valence": "negative",
+      "primary_mean_db": 4.076855130598076,
+      "alternative_mean_db": 4.16971827808046,
+      "delta_db": 0.09286314748238403
+    },
+    {
+      "method": "six_bin_phase_2_db",
+      "task": "PUN",
+      "valence": "positive",
+      "primary_mean_db": 3.1106874728129736,
+      "alternative_mean_db": 3.1662970223146116,
+      "delta_db": 0.055609549501637795
+    },
+    {
+      "method": "six_bin_phase_2_db",
+      "task": "PUN",
+      "valence": "negative",
+      "primary_mean_db": 2.9850506373933694,
+      "alternative_mean_db": 3.085062434912241,
+      "delta_db": 0.10001179751887125
+    }
+  ],
+  "contrasts": [
+    {
+      "method": "primary",
+      "REW_negative_minus_positive_db": 1.1986879956385792,
+      "PUN_negative_minus_positive_db": -0.12563683541960424,
+      "difference_of_differences_db": 1.3243248310581834,
+      "status": "descriptive single participant, all trials, not inferential replication"
+    },
+    {
+      "method": "baseline53_db",
+      "REW_negative_minus_positive_db": 1.197453914764365,
+      "PUN_negative_minus_positive_db": -0.12548694559969054,
+      "difference_of_differences_db": 1.3229408603640556,
+      "status": "descriptive single participant, all trials, not inferential replication"
+    },
+    {
+      "method": "six_bin_phase_0_db",
+      "REW_negative_minus_positive_db": 1.1792455711399183,
+      "PUN_negative_minus_positive_db": -0.17247072178274525,
+      "difference_of_differences_db": 1.3517162929226636,
+      "status": "descriptive single participant, all trials, not inferential replication"
+    },
+    {
+      "method": "six_bin_phase_1_db",
+      "REW_negative_minus_positive_db": 1.1932080748643585,
+      "PUN_negative_minus_positive_db": -0.12320519707369693,
+      "difference_of_differences_db": 1.3164132719380555,
+      "status": "descriptive single participant, all trials, not inferential replication"
+    },
+    {
+      "method": "six_bin_phase_2_db",
+      "REW_negative_minus_positive_db": 1.2236103409114603,
+      "PUN_negative_minus_positive_db": -0.08123458740237055,
+      "difference_of_differences_db": 1.3048449283138308,
+      "status": "descriptive single participant, all trials, not inferential replication"
+    }
+  ],
+  "six_bin_axes": "Illustrative interleaved subsets only; original MATLAB grid unknown"
+}

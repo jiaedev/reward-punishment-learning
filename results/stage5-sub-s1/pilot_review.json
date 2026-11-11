@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-10",
+  "proceed_under_user_conditional_authorization": true,
+  "basis": "Seven selected real trials passed finite-value, source-coordinate and FFT/direct checks. Same-block padding/taper differences are bounded in these cases; endpoint/frequency sensitivity is measured and retained. User authorizes all 560 provisional estimates with flags and no final retention decision.",
+  "limitations": [
+    "Seven-trial padding diagnostics are not universal physiological validation",
+    "O7 six-bin axes not recovered; interleaved subsets are illustrative only",
+    "Temporary PUN60 interpolation is sensitivity, not cleaned data or proof that prefiltered tails are absent",
+    "Final scientific inclusion remains undecided"
+  ],
+  "no_exclusions": true,
+  "no_new_preprocessing": true
+}
