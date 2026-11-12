@@ -1,0 +1,324 @@
+{
+  "sequences": 40,
+  "fits": 160,
+  "baseline_starts": 1600,
+  "baseline_successes": 1600,
+  "replay_max_errors": {
+    "q_before": 0.0,
+    "q_after": 0.0,
+    "prediction_error": 0.0,
+    "probabilities": 0.0,
+    "log_probabilities": 0.0,
+    "reinforcement": 0.0,
+    "nll": 1.4210854715202004e-13
+  },
+  "comparison_status": {
+    "evaluable": 40
+  },
+  "fit_status": {
+    "finite_diagnostics_passed": 160
+  },
+  "restarts": 0,
+  "boundary_fit_count": 43,
+  "boundary_parameters": {
+    "M4:gamma": 17,
+    "M5:gamma": 9,
+    "M2:kappa": 13,
+    "M5:alpha": 1,
+    "M1:alpha": 1,
+    "M2:alpha": 1,
+    "M1:beta": 1,
+    "M2:beta": 1,
+    "M4:beta": 1
+  },
+  "parameter_recovery": [
+    {
+      "model": 1,
+      "context": 1,
+      "n": 5,
+      "parameter_order": [
+        "beta",
+        "alpha"
+      ],
+      "bias": [
+        -0.0516459240908266,
+        0.051795126748821384
+      ],
+      "mae": [
+        0.47261217711511766,
+        0.07934711477962617
+      ],
+      "rmse": [
+        0.5138727788198558,
+        0.08345097165112081
+      ],
+      "q_rmse_mean": 0.044785059296239736,
+      "pe_rmse_mean": 0.04546007437066925,
+      "probability_rmse_mean": 0.03060523152800692
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "n": 5,
+      "parameter_order": [
+        "beta",
+        "alpha"
+      ],
+      "bias": [
+        -0.3997037538168908,
+        0.027240406166317066
+      ],
+      "mae": [
+        0.5409431339390044,
+        0.06171243493748613
+      ],
+      "rmse": [
+        0.7818852616367366,
+        0.07509446098114274
+      ],
+      "q_rmse_mean": 0.029164469603197168,
+      "pe_rmse_mean": 0.03182238543293203,
+      "probability_rmse_mean": 0.0356907594369084
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "n": 5,
+      "parameter_order": [
+        "beta",
+        "alpha",
+        "kappa"
+      ],
+      "bias": [
+        -0.20185693079221084,
+        -0.04623790164867424,
+        0.08908182816459764
+      ],
+      "mae": [
+        0.30190167623150704,
+        0.0802924823624369,
+        0.08908182816459764
+      ],
+      "rmse": [
+        0.3262104475602066,
+        0.10171836177304328,
+        0.10993031817700284
+      ],
+      "q_rmse_mean": 0.05016183104242829,
+      "pe_rmse_mean": 0.05465196840136457,
+      "probability_rmse_mean": 0.04715180356826338
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "n": 5,
+      "parameter_order": [
+        "beta",
+        "alpha",
+        "kappa"
+      ],
+      "bias": [
+        -0.11952492412933235,
+        -0.0521251331566656,
+        0.1563977397848288
+      ],
+      "mae": [
+        0.529254752689076,
+        0.06038440286871947,
+        0.22325988121327062
+      ],
+      "rmse": [
+        0.6216077676525362,
+        0.08560253800032915,
+        0.332388078533024
+      ],
+      "q_rmse_mean": 0.03787108316283372,
+      "pe_rmse_mean": 0.03843058740691644,
+      "probability_rmse_mean": 0.029016762197265965
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "n": 5,
+      "parameter_order": [
+        "beta",
+        "alpha",
+        "gamma"
+      ],
+      "bias": [
+        -0.218073012580198,
+        0.0033019611953618577,
+        -0.048809910265077486
+      ],
+      "mae": [
+        0.480092333592795,
+        0.015245178607067733,
+        0.048809910265077486
+      ],
+      "rmse": [
+        0.5685823304199532,
+        0.021560466078243516,
+        0.08927065288014538
+      ],
+      "q_rmse_mean": 0.00943807044442477,
+      "pe_rmse_mean": 0.010326694792522961,
+      "probability_rmse_mean": 0.021828471258380566
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "n": 5,
+      "parameter_order": [
+        "beta",
+        "alpha",
+        "gamma"
+      ],
+      "bias": [
+        -0.03488028320223542,
+        -0.01734333029794226,
+        0.11683352557034117
+      ],
+      "mae": [
+        0.6238346994388173,
+        0.041535853031832645,
+        0.3318477731746352
+      ],
+      "rmse": [
+        0.6971478878945335,
+        0.04513392230857713,
+        0.38624286186569917
+      ],
+      "q_rmse_mean": 0.035729287024106264,
+      "pe_rmse_mean": 0.031299905209225584,
+      "probability_rmse_mean": 0.035714767937220844
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "n": 5,
+      "parameter_order": [
+        "beta",
+        "alpha",
+        "gamma"
+      ],
+      "bias": [
+        -0.3568260182955366,
+        -0.050842938689035444,
+        -0.14006755932234044
+      ],
+      "mae": [
+        0.3568260182955366,
+        0.0899840894083522,
+        0.2102213014530236
+      ],
+      "rmse": [
+        0.45173494283506704,
+        0.10618158180680234,
+        0.2310791061647491
+      ],
+      "q_rmse_mean": 0.052436042434977834,
+      "pe_rmse_mean": 0.06096052383983945,
+      "probability_rmse_mean": 0.04238631039453648
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "n": 5,
+      "parameter_order": [
+        "beta",
+        "alpha",
+        "gamma"
+      ],
+      "bias": [
+        1.1426580542510645,
+        0.014848514873745045,
+        -0.02794468894280422
+      ],
+      "mae": [
+        1.3578428732699939,
+        0.08874619766360271,
+        0.11222540314732773
+      ],
+      "rmse": [
+        2.270797667225958,
+        0.10575507870156482,
+        0.11632620020772995
+      ],
+      "q_rmse_mean": 0.038492644391140925,
+      "pe_rmse_mean": 0.0483831334181125,
+      "probability_rmse_mean": 0.032445413351235776
+    }
+  ],
+  "confusion_order": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "confusion_counts": {
+    "aic": [
+      [
+        8,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        8,
+        1
+      ],
+      [
+        2,
+        0,
+        2,
+        6
+      ]
+    ],
+    "bic": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        8,
+        1
+      ],
+      [
+        4,
+        0,
+        1,
+        5
+      ]
+    ]
+  },
+  "elapsed_seconds": 199.6580749999266,
+  "fit_time_seconds_sum": 197.80309090064839,
+  "linear_1600_seconds": 7986.3229999970645,
+  "scope": "5 replications per fitted anchor only; no population recovery inference or actual-participant selection.",
+  "aggregation": "Bias=mean(estimate-true); MAE=mean(abs(error)); RMSE=sqrt(mean(error**2)); confusion rows=generator,columns=fitted winner. Summaries over 5 independent histories per anchor.",
+  "verification": {
+    "all_sequence_exact_regeneration": true,
+    "all_1600_baseline_nll_readback": true,
+    "all_selected_nll_aic_bic_readback": true,
+    "script_hashes_match": true,
+    "source_summary_sha256": "66d3a2e400cf71bc1dba4a3dd3903653d9a217469c06bb58d1acfc67fcf937db"
+  }
+}

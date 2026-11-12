@@ -1,0 +1,37 @@
+{
+  "scope": "40 synthetic sequences only; four-model cross-fitting, no empirical expansion",
+  "root_seed": 20261111,
+  "seed_rule": "[root,6,generating_model,context,point=0,repeat,stream,fitting_model]",
+  "streams": {
+    "choice": 1,
+    "feedback": 2,
+    "optimizer": 3
+  },
+  "repetitions": 5,
+  "trials": 280,
+  "assumptions": [
+    "Anonymous A/B; independent Bernoulli feedback; REW first schedule/PUN second schedule",
+    "C2 decay, not resolved paper equivalence; no reversal Q reset"
+  ],
+  "optimizer_options": {
+    "maxiter": 10000,
+    "maxfun": 20000,
+    "ftol": 1e-10,
+    "gtol": 1e-06,
+    "eps": 1e-08,
+    "maxls": 20,
+    "maxcor": 10
+  },
+  "anchors_sha256": "94b38cb9d2564c5f179be538f04c7523535d5db528b613506ed22c5e5ba38ccd",
+  "code_sha256": {
+    "recovery_pilot.py": "5e9de07b58aff8761ee9b2740039c49cc329030a6f884b0af06cb16ce0bf0948",
+    "q_learning.py": "f5d885c22cedc9f1fe82309d7fc2e6e6a32888e23530471002b5a1b49a78f5fd",
+    "fit_q_learning.py": "a6e47e397b2193abeef9e9f355ffe48a3d5b8341915c7ddf156c46dfcb414b03",
+    "fit_sub_s1_trial.py": "664a86d1ff7414089c4b10aa7157e81c66ad58000b56679ff4902ef2ea80a125",
+    "validate_q_learning.py": "cbd5cdca681148a73da59445033efc3b4d0c0799706b8438eddbe6713205dd66"
+  },
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "quality_policy": "Finite feasible/Decimal checks plus true-NLL and nested-M1 inequalities; at most two observed-stall restarts. Numerical resolution is not a scientific threshold.",
+  "kernel_domain_policy": "Preserve unsupported sequences without redraw; no kernel modification."
+}

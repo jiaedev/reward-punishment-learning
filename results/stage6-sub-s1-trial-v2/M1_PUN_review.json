@@ -1,0 +1,178 @@
+{
+  "selected": {
+    "origin": "baseline",
+    "start_index": 0,
+    "active": [
+      5.044674919185589,
+      0.5233344423953057
+    ],
+    "nll": 88.59289945878598,
+    "quality": {
+      "nll": 88.59289945878598,
+      "independent_scalar_nll": 88.59289945878598,
+      "decimal_nll": 88.59289945878598,
+      "independent_gradients": [
+        {
+          "scale": 1e-05,
+          "gradient": [
+            -2.974753144564681e-07,
+            -2.1806556560576717e-06
+          ]
+        },
+        {
+          "scale": 1e-06,
+          "gradient": [
+            -2.9719361432715145e-07,
+            -2.1671553440059877e-06
+          ]
+        }
+      ],
+      "projected_gradient_mappings": [
+        {
+          "scale": 1e-05,
+          "mapping": [
+            -2.974753146034459e-07,
+            -2.1806556560477475e-06
+          ],
+          "max_abs": 2.1806556560477475e-06
+        },
+        {
+          "scale": 1e-06,
+          "mapping": [
+            -2.971936146067833e-07,
+            -2.1671553439572833e-06
+          ],
+          "max_abs": 2.1671553439572833e-06
+        }
+      ],
+      "comparison_resolution": 1.2589808230073058e-12,
+      "resolution_rule": "64*float64_eps*max(1,abs(NLL representations)); numerical resolution only",
+      "probes": [
+        {
+          "kind": "coordinate",
+          "parameter": "beta",
+          "scale": 1e-05,
+          "direction": "minus",
+          "parameters": [
+            5.0446244724363964,
+            0.5233344423953057
+          ],
+          "nll": 88.59289946247385,
+          "delta": 3.687873117996787e-09
+        },
+        {
+          "kind": "coordinate",
+          "parameter": "beta",
+          "scale": 1e-05,
+          "direction": "plus",
+          "parameters": [
+            5.044725365934781,
+            0.5233344423953057
+          ],
+          "nll": 88.59289946244384,
+          "delta": 3.6578597928382806e-09
+        },
+        {
+          "kind": "coordinate",
+          "parameter": "alpha",
+          "scale": 1e-05,
+          "direction": "minus",
+          "parameters": [
+            5.044674919185589,
+            0.5233244423953057
+          ],
+          "nll": 88.59289947407781,
+          "delta": 1.5291831800823275e-08
+        },
+        {
+          "kind": "coordinate",
+          "parameter": "alpha",
+          "scale": 1e-05,
+          "direction": "plus",
+          "parameters": [
+            5.044674919185589,
+            0.5233444423953056
+          ],
+          "nll": 88.5928994740342,
+          "delta": 1.524821868770232e-08
+        },
+        {
+          "kind": "projected_gradient_direction",
+          "scale": 1e-05,
+          "parameters": [
+            5.044674919188563,
+            0.5233344424171122
+          ],
+          "nll": 88.59289945878598,
+          "delta": 0.0
+        },
+        {
+          "kind": "coordinate",
+          "parameter": "beta",
+          "scale": 1e-06,
+          "direction": "minus",
+          "parameters": [
+            5.044669874510669,
+            0.5233344423953057
+          ],
+          "nll": 88.5928994588242,
+          "delta": 3.822719918389339e-11
+        },
+        {
+          "kind": "coordinate",
+          "parameter": "beta",
+          "scale": 1e-06,
+          "direction": "plus",
+          "parameters": [
+            5.044679963860508,
+            0.5233344423953057
+          ],
+          "nll": 88.59289945882121,
+          "delta": 3.522870883898577e-11
+        },
+        {
+          "kind": "coordinate",
+          "parameter": "alpha",
+          "scale": 1e-06,
+          "direction": "minus",
+          "parameters": [
+            5.044674919185589,
+            0.5233334423953057
+          ],
+          "nll": 88.59289945894085,
+          "delta": 1.5486989468627144e-10
+        },
+        {
+          "kind": "coordinate",
+          "parameter": "alpha",
+          "scale": 1e-06,
+          "direction": "plus",
+          "parameters": [
+            5.044674919185589,
+            0.5233354423953057
+          ],
+          "nll": 88.59289945893651,
+          "delta": 1.5053558399813483e-10
+        },
+        {
+          "kind": "projected_gradient_direction",
+          "scale": 1e-06,
+          "parameters": [
+            5.044674919185886,
+            0.5233344423974728
+          ],
+          "nll": 88.59289945878598,
+          "delta": 0.0
+        }
+      ],
+      "resolvable_descent_observed": false,
+      "best_probe_delta": 0.0,
+      "interpretation": "Finite probes do not prove global optimality or parameter identifiability; no-descent is limited to these steps."
+    },
+    "software_success": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+  },
+  "limited_restarts": [],
+  "baseline_best_nll": 88.59289945878598,
+  "scientific_adoption": "undecided; no recovery/psychological interpretation established"
+}

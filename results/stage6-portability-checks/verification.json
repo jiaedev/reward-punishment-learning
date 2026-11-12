@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checks": {
+    "all_scripts_compile": true,
+    "public_checkout_no_private_pilot_and_new_output": true,
+    "completed_fixture_resume_no_duplicate_fit": true,
+    "fixture_fitter_was_mocked_no_optimization": true,
+    "relocated_paths_different_mtime_content_verified": true,
+    "tamper_rejected_historical_manifest_unchanged": true,
+    "unsafe_manifest_path_rejected": true,
+    "audit_input_directory_routing": true,
+    "table_6400_rows_reproduces_original_matrices_and_rmse": true
+  },
+  "scope": "Only small fixtures; no real fitting or EEG processing"
+}

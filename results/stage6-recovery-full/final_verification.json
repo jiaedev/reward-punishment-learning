@@ -1,0 +1,14 @@
+{
+  "local_links": 237,
+  "link_errors": [],
+  "frozen_manifest_matches": true,
+  "partial_checkpoint_files": 0,
+  "output_files": 18439,
+  "output_bytes": 450047180,
+  "figures_visually_reviewed": [
+    "parameter_recovery.png",
+    "model_recovery.png"
+  ],
+  "actual_participant_expansion": false,
+  "eeg_analysis": false
+}

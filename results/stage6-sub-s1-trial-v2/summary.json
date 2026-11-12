@@ -1,0 +1,193 @@
+{
+  "results": [
+    {
+      "model": 1,
+      "task": "REW",
+      "baseline_successes": 10,
+      "baseline_nll_min": 107.43890848034965,
+      "baseline_nll_max": 107.43890848035782,
+      "baseline_nll_spread": 8.171241461241152e-12,
+      "baseline_descent_candidates": 0,
+      "limited_restarts": 0,
+      "selected_origin": "baseline",
+      "selected_parameters": {
+        "beta": 3.471928413726172,
+        "alpha": 0.8284427745196024
+      },
+      "selected_nll": 107.43890848034965,
+      "selected_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "selected_descent_detected": false,
+      "selected_best_probe_delta": 0.0,
+      "selected_numeric_resolution": 1.5267987191741334e-12,
+      "selected_boundary_parameters": [],
+      "status": "restricted_trial_result_pending_scientific_adoption"
+    },
+    {
+      "model": 1,
+      "task": "PUN",
+      "baseline_successes": 10,
+      "baseline_nll_min": 88.59289945878598,
+      "baseline_nll_max": 88.5928994588203,
+      "baseline_nll_spread": 3.431921413721284e-11,
+      "baseline_descent_candidates": 0,
+      "limited_restarts": 0,
+      "selected_origin": "baseline",
+      "selected_parameters": {
+        "beta": 5.044674919185589,
+        "alpha": 0.5233344423953057
+      },
+      "selected_nll": 88.59289945878598,
+      "selected_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "selected_descent_detected": false,
+      "selected_best_probe_delta": 0.0,
+      "selected_numeric_resolution": 1.2589808230073058e-12,
+      "selected_boundary_parameters": [],
+      "status": "restricted_trial_result_pending_scientific_adoption"
+    },
+    {
+      "model": 5,
+      "task": "REW",
+      "baseline_successes": 10,
+      "baseline_nll_min": 99.22283730786167,
+      "baseline_nll_max": 99.22283730885381,
+      "baseline_nll_spread": 9.92145032796543e-10,
+      "baseline_descent_candidates": 6,
+      "limited_restarts": 2,
+      "selected_origin": "baseline",
+      "selected_parameters": {
+        "beta": 3.901320775719496,
+        "alpha": 0.8766024004653653,
+        "gamma": 0.7485142964832404
+      },
+      "selected_nll": 99.22283730786167,
+      "selected_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "selected_descent_detected": false,
+      "selected_best_probe_delta": 0.0,
+      "selected_numeric_resolution": 1.4100413254121473e-12,
+      "selected_boundary_parameters": [],
+      "status": "restricted_trial_result_pending_scientific_adoption"
+    },
+    {
+      "model": 5,
+      "task": "PUN",
+      "baseline_successes": 10,
+      "baseline_nll_min": 83.97471994984046,
+      "baseline_nll_max": 83.97471994984217,
+      "baseline_nll_spread": 1.7053025658242404e-12,
+      "baseline_descent_candidates": 0,
+      "limited_restarts": 0,
+      "selected_origin": "baseline",
+      "selected_parameters": {
+        "beta": 4.899915764825286,
+        "alpha": 0.6292154462355275,
+        "gamma": 0.21907408307311188
+      },
+      "selected_nll": 83.97471994984046,
+      "selected_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "selected_descent_detected": false,
+      "selected_best_probe_delta": -1.4210854715202004e-14,
+      "selected_numeric_resolution": 1.1933525449569583e-12,
+      "selected_boundary_parameters": [],
+      "status": "restricted_trial_result_pending_scientific_adoption"
+    },
+    {
+      "model": 2,
+      "task": "REW",
+      "baseline_successes": 10,
+      "baseline_nll_min": 97.66793078081412,
+      "baseline_nll_max": 194.0812105567847,
+      "baseline_nll_spread": 96.41327977597058,
+      "baseline_descent_candidates": 1,
+      "limited_restarts": 1,
+      "selected_origin": "baseline",
+      "selected_parameters": {
+        "beta": 4.11181764938491,
+        "alpha": 0.691772440725488,
+        "kappa": 0.27583539709784227
+      },
+      "selected_nll": 97.66793078081412,
+      "selected_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "selected_descent_detected": false,
+      "selected_best_probe_delta": 0.0,
+      "selected_numeric_resolution": 1.3879447746605552e-12,
+      "selected_boundary_parameters": [],
+      "status": "restricted_trial_result_pending_scientific_adoption"
+    },
+    {
+      "model": 2,
+      "task": "PUN",
+      "baseline_successes": 10,
+      "baseline_nll_min": 80.28258821513619,
+      "baseline_nll_max": 80.94165548215092,
+      "baseline_nll_spread": 0.6590672670147342,
+      "baseline_descent_candidates": 1,
+      "limited_restarts": 1,
+      "selected_origin": "baseline",
+      "selected_parameters": {
+        "beta": 6.983243420816348,
+        "alpha": 0.39185600455393993,
+        "kappa": 0.312899295979555
+      },
+      "selected_nll": 80.28258821513619,
+      "selected_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "selected_descent_detected": false,
+      "selected_best_probe_delta": 1.4210854715202004e-14,
+      "selected_numeric_resolution": 1.140884197285689e-12,
+      "selected_boundary_parameters": [],
+      "status": "restricted_trial_result_pending_scientific_adoption"
+    },
+    {
+      "model": 4,
+      "task": "REW",
+      "baseline_successes": 10,
+      "baseline_nll_min": 99.17255658424176,
+      "baseline_nll_max": 194.0812105567847,
+      "baseline_nll_spread": 94.90865397254294,
+      "baseline_descent_candidates": 1,
+      "limited_restarts": 1,
+      "selected_origin": "baseline",
+      "selected_parameters": {
+        "beta": 3.718815705782607,
+        "alpha": 0.8526108303936158,
+        "gamma": 1.0
+      },
+      "selected_nll": 99.17255658424176,
+      "selected_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "selected_descent_detected": false,
+      "selected_best_probe_delta": -1.4210854715202004e-14,
+      "selected_numeric_resolution": 1.4093267933538095e-12,
+      "selected_boundary_parameters": [
+        "gamma"
+      ],
+      "status": "restricted_trial_result_pending_scientific_adoption"
+    },
+    {
+      "model": 4,
+      "task": "PUN",
+      "baseline_successes": 10,
+      "baseline_nll_min": 82.74572357455811,
+      "baseline_nll_max": 82.74572357460566,
+      "baseline_nll_spread": 4.7549519877065904e-11,
+      "baseline_descent_candidates": 2,
+      "limited_restarts": 2,
+      "selected_origin": "baseline",
+      "selected_parameters": {
+        "beta": 4.830908314567114,
+        "alpha": 0.6208950091428196,
+        "gamma": 0.3701738311209575
+      },
+      "selected_nll": 82.74572357455811,
+      "selected_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "selected_descent_detected": false,
+      "selected_best_probe_delta": 0.0,
+      "selected_numeric_resolution": 1.1758874560223108e-12,
+      "selected_boundary_parameters": [],
+      "status": "restricted_trial_result_pending_scientific_adoption"
+    }
+  ],
+  "halted": null,
+  "m3_fitted": false,
+  "previous_inputs_unchanged_by_size_mtime": true,
+  "trial_exclusions": 0,
+  "scope": "Restricted technical fits, not model selection or recovered traits"
+}

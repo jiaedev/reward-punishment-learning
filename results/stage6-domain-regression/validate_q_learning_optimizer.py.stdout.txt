@@ -1,0 +1,98 @@
+M1 context 1: 10/10 eligible; best NLL=15.946565751675635
+M1 context 2: 10/10 eligible; best NLL=15.946565751675637
+M2 context 1: 10/10 eligible; best NLL=13.894330482606385
+M2 context 2: 10/10 eligible; best NLL=13.894330482606385
+M3 context 1: 10/10 eligible; best NLL=15.963893677923405
+M3 context 2: 10/10 eligible; best NLL=15.963893677923103
+M4 context 1: 10/10 eligible; best NLL=15.946565751675635
+M4 context 2: 10/10 eligible; best NLL=15.94656575167564
+M5 context 1: 10/10 eligible; best NLL=15.94656575167564
+M5 context 2: 10/10 eligible; best NLL=15.946565751675635
+{
+  "status": "passed",
+  "fit_summary": [
+    {
+      "model": 1,
+      "dimensions": 2,
+      "success_count": 20,
+      "starts": 20,
+      "context_best_nll": {
+        "1": 15.946565751675635,
+        "2": 15.946565751675637
+      },
+      "boundary_successes": 0,
+      "within_context_success_nll_range": {
+        "1": 5.666578317686799e-13,
+        "2": 7.815970093361102e-14
+      },
+      "interpretation": "Synthetic technical result, not parameter recovery, model comparison or an identified M3 estimate"
+    },
+    {
+      "model": 2,
+      "dimensions": 3,
+      "success_count": 20,
+      "starts": 20,
+      "context_best_nll": {
+        "1": 13.894330482606385,
+        "2": 13.894330482606385
+      },
+      "boundary_successes": 19,
+      "within_context_success_nll_range": {
+        "1": 7.105427357601002e-15,
+        "2": 2.741201850832301
+      },
+      "interpretation": "Synthetic technical result, not parameter recovery, model comparison or an identified M3 estimate"
+    },
+    {
+      "model": 3,
+      "dimensions": 3,
+      "success_count": 20,
+      "starts": 20,
+      "context_best_nll": {
+        "1": 15.963893677923405,
+        "2": 15.963893677923103
+      },
+      "boundary_successes": 4,
+      "within_context_success_nll_range": {
+        "1": 0.01543147351176799,
+        "2": 1.6846968264871975e-11
+      },
+      "interpretation": "Synthetic technical result, not parameter recovery, model comparison or an identified M3 estimate"
+    },
+    {
+      "model": 4,
+      "dimensions": 3,
+      "success_count": 20,
+      "starts": 20,
+      "context_best_nll": {
+        "1": 15.946565751675635,
+        "2": 15.94656575167564
+      },
+      "boundary_successes": 20,
+      "within_context_success_nll_range": {
+        "1": 0.6889665817630508,
+        "2": 0.6889665817630455
+      },
+      "interpretation": "Synthetic technical result, not parameter recovery, model comparison or an identified M3 estimate"
+    },
+    {
+      "model": 5,
+      "dimensions": 3,
+      "success_count": 20,
+      "starts": 20,
+      "context_best_nll": {
+        "1": 15.94656575167564,
+        "2": 15.946565751675635
+      },
+      "boundary_successes": 20,
+      "within_context_success_nll_range": {
+        "1": 0.6889665817630455,
+        "2": 0.6889665817630508
+      },
+      "interpretation": "Synthetic technical result, not parameter recovery, model comparison or an identified M3 estimate"
+    }
+  ],
+  "maximum_absolute_decimal_nll_error": 7.105427357601002e-15,
+  "forced_failure_checks": true,
+  "invalid_cases": 21
+}

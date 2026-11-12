@@ -1,5 +1,6 @@
 """Feedback epochs and descriptive QC only: retain every trial, no TFR or rejection."""
 import argparse
+from backup_project import check_historical
 from collections import Counter
 import csv
 import hashlib
@@ -69,7 +70,7 @@ def standardize(values, tasks, alternative):
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--run',action='store_true',required=True);parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--run',action='store_true',required=True);parser.add_argument("--restore-manifest",type=Path);args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent;base=root/'data/derivatives/sub-s1/analysis_ica_cleaned_v1'
     out=base.parent/'feedback_epochs_v1';fit=base.parent/'ica_trial_v1'
     if out.exists():raise FileExistsError('Refusing to overwrite existing feedback epochs')
@@ -79,7 +80,7 @@ def main():
     paths=[p for folder in [base,fit] for p in folder.iterdir() if p.is_file()]+[linked_path]
     protected=stats(paths)
     native=json.loads((base.parent/'preprocessing_trial_v1/manifest.json').read_text())['protected_input_stats']
-    assert all([Path(p).stat().st_size,Path(p).stat().st_mtime_ns]==v for p,v in native.items())
+    check_historical(native,root,args.restore_manifest)
     x=np.load(base/'analysis_cleaned.npy',mmap_mode='r');assert x.shape==(66,2351104) and x.dtype==np.float64
     channels=manifest['channels'];front=[channels.index(c) for c in FRONTAL];roi=[channels.index(c) for c in ROI]
     coord=rows(base/'trial_coordinates.tsv');linked=rows(linked_path);events=rows(base/'events.tsv')
@@ -203,7 +204,7 @@ def main():
         max_relative_rms_change_pct=float(np.max(abs(metrics['rms']-alternatives['rms'])/metrics['rms'])*100))
     write_json(out/'endpoint_comparison.json',endpoint)
     assert protected==stats([Path(p) for p in protected])
-    assert all([Path(p).stat().st_size,Path(p).stat().st_mtime_ns]==v for p,v in native.items())
+    check_historical(native,root,args.restore_manifest)
     summary=dict(epoch_count=560,task_counts=dict(Counter(tasks)),condition_counts=count_rows,flag_counts=flags,
         signal_candidate_union=sum(r['any_signal_candidate'] for r in qc),any_review_flag_union=sum(r['any_review_flag'] for r in qc),
         min_block_clearance_samples=min(min(r['left_clearance_samples'],r['right_clearance_samples']) for r in metadata),

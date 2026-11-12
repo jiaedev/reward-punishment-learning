@@ -1,0 +1,69 @@
+{
+  "scope": "Read-only termination diagnostics from existing synthetic fits",
+  "source_report_sha256": "fba7ab88fd68cb00bea57b7f7b14e862f988db91e531e9a089ecd0d7055c800f",
+  "procedure": "Choose the largest recorded projected gradient in M2/PUN and M3/REW; evaluate independent Decimal finite differences and a fixed-size feasible beta descent.",
+  "checks": [
+    {
+      "model": 2,
+      "context": 2,
+      "start_index": 4,
+      "parameters": [
+        9.447818074993934,
+        0.006371430634802738,
+        0.881388007558889
+      ],
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "reported_gradient": [
+        -0.0010366817656985523,
+        -3.8246199096874753,
+        -0.20062955640384242
+      ],
+      "independent_gradient": [
+        -0.00103696169166742,
+        -3.824689724040756,
+        -0.200629385099575
+      ],
+      "gradient_method": "80-digit Decimal objective; two-sided feasible difference, one-sided at bounds; h=1e-6*max(1,abs(parameter))",
+      "small_step": {
+        "beta_change": 0.0009999999999994458,
+        "other_parameters_unchanged": true
+      },
+      "nll_before": 16.28570833676782,
+      "nll_after": 16.285707303529325,
+      "nll_change": -1.0332384938749328e-06,
+      "interpretation": "A feasible descent exists: ftol software success is not evidence of stationarity or a global optimum. No new optimization was performed."
+    },
+    {
+      "model": 3,
+      "context": 1,
+      "start_index": 0,
+      "parameters": [
+        0.861869166972297,
+        1.0,
+        57.03662830857765
+      ],
+      "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "reported_gradient": [
+        0.22445689638509497,
+        0.003596234403295595,
+        6.28830269118039e-05
+      ],
+      "independent_gradient": [
+        0.2244570671485606,
+        0.0035948630737824175,
+        6.305405574628867e-05
+      ],
+      "gradient_method": "80-digit Decimal objective; two-sided feasible difference, one-sided at bounds; h=1e-6*max(1,abs(parameter))",
+      "small_step": {
+        "beta_change": -0.0010000000000000009,
+        "other_parameters_unchanged": true
+      },
+      "nll_before": 15.979325151435173,
+      "nll_after": 15.979101758102525,
+      "nll_change": -0.00022339333264831396,
+      "interpretation": "A feasible descent exists: ftol software success is not evidence of stationarity or a global optimum. No new optimization was performed."
+    }
+  ],
+  "optimizer_settings_changed": false,
+  "additional_optimizer_runs": false
+}

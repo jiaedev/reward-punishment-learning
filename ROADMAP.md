@@ -17,7 +17,7 @@ Update status from actual evidence. Dependencies apply to the analysis being att
 | 3 | [Methods review and mapping](#3-methods-review-and-mapping) | Initial review complete; ongoing maintenance |
 | 4 | [Behavioral-data and EEG-event linkage](#4-behavioral-data-and-eeg-event-linkage) | Digital linkage verified for sub-s1; use-specific questions open |
 | 5 | [Single-participant EEG preprocessing and quality review](#5-single-participant-eeg-preprocessing-and-quality-review) | Limited completion: single-participant technical workflow verified; final scientific trial use/cohort readiness pending |
-| 6 | [Reinforcement-learning model fitting and validation](#6-reinforcement-learning-model-fitting-and-validation) | Not implemented or executed |
+| 6 | [Reinforcement-learning model fitting and validation](#6-reinforcement-learning-model-fitting-and-validation) | Limited completion: restricted fits and full synthetic recovery executed; scientific-use limits retained |
 | 7 | [Full-cohort core replication](#7-full-cohort-core-replication) | Not implemented or executed |
 | 8 | [Exploratory individual differences and interpretation](#8-exploratory-individual-differences-and-interpretation) | Not implemented or executed |
 
@@ -108,7 +108,7 @@ These are the original eleven work units, distinct from the eight project milest
 
 **Completion criteria:** the implemented model equations and coding choices are traceable; relevant numerical checks and fitting runs have actually passed or their failures/limits are documented; fit statistics use a stated convention; convergence/stability and selected recovery/behavioral-simulation checks are reported; parameters and trial-level Q/PEs preserve validated IDs and trial order. State which parameters/models are sufficiently supported for downstream use. A limited candidate set or weak recovery narrows the claims rather than being treated as complete model comparison or reliable individual differences.
 
-**Current status:** not implemented or executed. Supplied estimates are not validated project fits; behavioral inputs, modeling decisions and validation procedures remain pending ([model mapping](docs/methods_mapping.md#computational-modeling-mapping)).
+**Current status: limited completion.** Synthetic kernel/optimizer checks and [restricted sub-s1 trial fits](docs/methods_mapping.md#restricted-sub-s1-fitting-and-optimizer-quality-review) for M1/M5/M2/M4 are complete within their approved scopes. All original trials/IDs were retained; software termination, feasible descent and boundary behavior were reviewed separately. Selected results passed bounded numerical checks but are not final scientific estimates. The [1600-history synthetic recovery study](docs/methods_mapping.md#full-synthetic-recovery-and-declared-domain-regression) is executed with quality-pending cases and region-dependent recovery. Final scientific adoption and milestone review remain pending; M3 actual fitting, physical action/extraction claims, saved-fit provenance and cohort readiness remain gated.
 
 ## 7. Full-cohort core replication
 
@@ -118,7 +118,7 @@ These are the original eleven work units, distinct from the eight project milest
 
 **Completion criteria:** the actual cohort and retained-trial counts are justified; execution is reproducible from recorded inputs, environment, and settings; outputs and checks are linked to mapping rows; original-versus-reproduced estimates and methodological differences are reported with uncertainty and limitations. Do not require a matching p value or effect direction as a condition of an honest completed replication attempt. Claims cover only the analyses actually attempted and validated.
 
-**Current status:** not implemented or executed. Cohort correspondence, selected EEG/model procedures and scientific comparisons remain pending ([prerequisites](docs/methods_mapping.md#prerequisites-by-downstream-analysis)).
+**Current status:** not implemented or executed. Final EEG trial adjudication and original-method disposition (including O7/O8) are carried forward from Stage 5 as prerequisites for scientific EEG use in this milestone; Stage 5 remains limited completion. Cohort correspondence and validated model procedures remain required. See the [EEG/cohort handoff](docs/methods_mapping.md#independent-modeling-and-cohort-prerequisites) and [model implementation gates](docs/methods_mapping.md#rl-model-specification-and-implementation-gates).
 
 ## 8. Exploratory individual differences and interpretation
 
@@ -132,6 +132,6 @@ These are the original eleven work units, distinct from the eight project milest
 
 ## Immediate next work and update rule
 
-Resolve the [trial-use policy and cohort prerequisites](docs/methods_mapping.md#independent-modeling-and-cohort-prerequisites) before final scientific EEG use or expansion. Stage 6 planning/implementation can proceed independently when its behavioral and model assumptions are justified; EEG flags do not define the model's learning history. Keep the December target focused on core replication without converting unresolved assumptions into verified results.
+Review Stage 6 completion using the [full recovery evidence](docs/methods_mapping.md#full-synthetic-recovery-and-declared-domain-regression): define supported parameter/model uses, retain quality-pending cases and decide necessary behavioral adequacy checks before scientific adoption. No additional optimizer search is automatic. M3 restrictions remain. Carry final EEG trial policy and O7/O8 into Stage 7 without further Stage 5 processing now.
 
 After each authorized work unit, record methods, executed checks and decisions in Methods Mapping, then update this roadmap's status and README's public instructions where affected.

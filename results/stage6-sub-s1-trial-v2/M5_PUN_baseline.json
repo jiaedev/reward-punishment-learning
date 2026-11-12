@@ -1,0 +1,567 @@
+{
+  "model": 5,
+  "context": 2,
+  "method": "L-BFGS-B",
+  "jacobian": "forward differences",
+  "active_parameter_order": [
+    "beta",
+    "alpha",
+    "gamma"
+  ],
+  "active_slots": [
+    0,
+    1,
+    2
+  ],
+  "bounds": [
+    [
+      0.0,
+      10.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "options": {
+    "maxiter": 10000,
+    "maxfun": 20000,
+    "ftol": 1e-10,
+    "gtol": 1e-06,
+    "eps": 1e-08,
+    "maxls": 20,
+    "maxcor": 10
+  },
+  "seed": 20261163,
+  "rng": "numpy.default_rng PCG64",
+  "start_rule": "PCG64 draws ten five-slot rows; beta scaled by 10, lambda fixed to 1; retain active slots. Not MATLAB draws.",
+  "starts": [
+    [
+      5.747361467412066,
+      0.6614049170519171,
+      0.3287618730557236
+    ],
+    [
+      4.078152606221145,
+      0.511208618774256,
+      0.5294890256228991
+    ],
+    [
+      9.015868489106893,
+      0.9952899009363781,
+      0.5008517715722398
+    ],
+    [
+      2.2724647606203483,
+      0.7306409878302478,
+      0.9374263153254168
+    ],
+    [
+      2.086531928415271,
+      0.5192835516478598,
+      0.7451290935994128
+    ],
+    [
+      3.698596756916749,
+      0.13144519812829136,
+      0.10418460577767064
+    ],
+    [
+      6.117978843160051,
+      0.040144151748879975,
+      0.3881999475933362
+    ],
+    [
+      9.431274414329803,
+      0.4019270910714361,
+      0.8361456797771525
+    ],
+    [
+      4.54012905176879,
+      0.5262434961045188,
+      0.19519902126617505
+    ],
+    [
+      2.646619534327944,
+      0.15789969270355086,
+      0.24768795485720307
+    ]
+  ],
+  "boundary_diagnostic_atol": 1e-07,
+  "n_starts": 10,
+  "success_count": 10,
+  "all_starts_failed": false,
+  "best_start_index": 8,
+  "best_nll": 83.97471994984046,
+  "best_parameters": [
+    4.899915764825286,
+    0.6292154462355275,
+    0.21907408307311188
+  ],
+  "runs": [
+    {
+      "start_index": 0,
+      "start_active": [
+        5.747361467412066,
+        0.6614049170519171,
+        0.3287618730557236
+      ],
+      "start_full": [
+        5.747361467412066,
+        0.6614049170519171,
+        0.3287618730557236,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 85.20039000783879,
+      "parameters_active": [
+        4.8999156863449596,
+        0.6292154957123842,
+        0.2190741262530932
+      ],
+      "parameters_full": [
+        4.8999156863449596,
+        0.6292154957123842,
+        0.2190741262530932,
+        0.0,
+        0.0
+      ],
+      "nll": 83.97471994984073,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 8,
+      "nfev": 44,
+      "njev": 11,
+      "objective_calls": 44,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -1.2256700579980588,
+      "gradient": [
+        0.0,
+        1.1368683715036703e-05,
+        0.0
+      ],
+      "projected_gradient_max_abs": 1.1368683715036703e-05
+    },
+    {
+      "start_index": 1,
+      "start_active": [
+        4.078152606221145,
+        0.511208618774256,
+        0.5294890256228991
+      ],
+      "start_full": [
+        4.078152606221145,
+        0.511208618774256,
+        0.5294890256228991,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 88.36148768475952,
+      "parameters_active": [
+        4.899915589041371,
+        0.6292154820872566,
+        0.2190740684074215
+      ],
+      "parameters_full": [
+        4.899915589041371,
+        0.6292154820872566,
+        0.2190740684074215,
+        0.0,
+        0.0
+      ],
+      "nll": 83.97471994984079,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 11,
+      "nfev": 52,
+      "njev": 13,
+      "objective_calls": 52,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -4.386767734918735,
+      "gradient": [
+        -2.8421709603136124e-06,
+        9.947598250657116e-06,
+        -5.684341889072788e-06
+      ],
+      "projected_gradient_max_abs": 9.947598250657116e-06
+    },
+    {
+      "start_index": 2,
+      "start_active": [
+        9.015868489106893,
+        0.9952899009363781,
+        0.5008517715722398
+      ],
+      "start_full": [
+        9.015868489106893,
+        0.9952899009363781,
+        0.5008517715722398,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 119.2333710445516,
+      "parameters_active": [
+        4.89991585095099,
+        0.629215435295409,
+        0.21907407658939124
+      ],
+      "parameters_full": [
+        4.89991585095099,
+        0.629215435295409,
+        0.21907407658939124,
+        0.0,
+        0.0
+      ],
+      "nll": 83.97471994984048,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 13,
+      "nfev": 60,
+      "njev": 15,
+      "objective_calls": 60,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -35.25865109471113,
+      "gradient": [
+        0.0,
+        -2.842170928759176e-06,
+        0.0
+      ],
+      "projected_gradient_max_abs": 2.842170928759176e-06
+    },
+    {
+      "start_index": 3,
+      "start_active": [
+        2.2724647606203483,
+        0.7306409878302478,
+        0.9374263153254168
+      ],
+      "start_full": [
+        2.2724647606203483,
+        0.7306409878302478,
+        0.9374263153254168,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 102.21488250134763,
+      "parameters_active": [
+        4.899915524327371,
+        0.6292154402402604,
+        0.21907407011066962
+      ],
+      "parameters_full": [
+        4.899915524327371,
+        0.6292154402402604,
+        0.21907407011066962,
+        0.0,
+        0.0
+      ],
+      "nll": 83.97471994984065,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 11,
+      "nfev": 60,
+      "njev": 15,
+      "objective_calls": 60,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -18.240162551506984,
+      "gradient": [
+        -2.8421709603136124e-06,
+        0.0,
+        -1.421085472268197e-06
+      ],
+      "projected_gradient_max_abs": 2.8421709603136124e-06
+    },
+    {
+      "start_index": 4,
+      "start_active": [
+        2.086531928415271,
+        0.5192835516478598,
+        0.7451290935994128
+      ],
+      "start_full": [
+        2.086531928415271,
+        0.5192835516478598,
+        0.7451290935994128,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 107.31826339573348,
+      "parameters_active": [
+        4.899915617667866,
+        0.629215428969083,
+        0.21907406066898308
+      ],
+      "parameters_full": [
+        4.899915617667866,
+        0.629215428969083,
+        0.21907406066898308,
+        0.0,
+        0.0
+      ],
+      "nll": 83.9747199498406,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 11,
+      "nfev": 60,
+      "njev": 15,
+      "objective_calls": 60,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -23.343543445892877,
+      "gradient": [
+        0.0,
+        -1.421085464379588e-06,
+        0.0
+      ],
+      "projected_gradient_max_abs": 1.421085464379588e-06
+    },
+    {
+      "start_index": 5,
+      "start_active": [
+        3.698596756916749,
+        0.13144519812829136,
+        0.10418460577767064
+      ],
+      "start_full": [
+        3.698596756916749,
+        0.13144519812829136,
+        0.10418460577767064,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 117.96824897853716,
+      "parameters_active": [
+        4.89991627441248,
+        0.6292154486072603,
+        0.2190740882006144
+      ],
+      "parameters_full": [
+        4.89991627441248,
+        0.6292154486072603,
+        0.2190740882006144,
+        0.0,
+        0.0
+      ],
+      "nll": 83.97471994984065,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 16,
+      "nfev": 72,
+      "njev": 18,
+      "objective_calls": 72,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -33.993529028696514,
+      "gradient": [
+        1.4210854801568062e-06,
+        0.0,
+        1.421085472268197e-06
+      ],
+      "projected_gradient_max_abs": 1.4210854801568062e-06
+    },
+    {
+      "start_index": 6,
+      "start_active": [
+        6.117978843160051,
+        0.040144151748879975,
+        0.3881999475933362
+      ],
+      "start_full": [
+        6.117978843160051,
+        0.040144151748879975,
+        0.3881999475933362,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 126.04559742709957,
+      "parameters_active": [
+        4.899915689473046,
+        0.6292154451404101,
+        0.21907409929743424
+      ],
+      "parameters_full": [
+        4.899915689473046,
+        0.6292154451404101,
+        0.21907409929743424,
+        0.0,
+        0.0
+      ],
+      "nll": 83.9747199498405,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 15,
+      "nfev": 68,
+      "njev": 17,
+      "objective_calls": 68,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -42.07087747725906,
+      "gradient": [
+        -1.4210854801568062e-06,
+        0.0,
+        0.0
+      ],
+      "projected_gradient_max_abs": 1.4210854801568062e-06
+    },
+    {
+      "start_index": 7,
+      "start_active": [
+        9.431274414329803,
+        0.4019270910714361,
+        0.8361456797771525
+      ],
+      "start_full": [
+        9.431274414329803,
+        0.4019270910714361,
+        0.8361456797771525,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 125.1325344448732,
+      "parameters_active": [
+        4.899916452094537,
+        0.6292154727909937,
+        0.21907409646854495
+      ],
+      "parameters_full": [
+        4.899916452094537,
+        0.6292154727909937,
+        0.21907409646854495,
+        0.0,
+        0.0
+      ],
+      "nll": 83.9747199498409,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 10,
+      "nfev": 52,
+      "njev": 13,
+      "objective_calls": 52,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -41.1578144950323,
+      "gradient": [
+        0.0,
+        5.684341857518352e-06,
+        0.0
+      ],
+      "projected_gradient_max_abs": 5.684341857518352e-06
+    },
+    {
+      "start_index": 8,
+      "start_active": [
+        4.54012905176879,
+        0.5262434961045188,
+        0.19519902126617505
+      ],
+      "start_full": [
+        4.54012905176879,
+        0.5262434961045188,
+        0.19519902126617505,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 85.34453047136712,
+      "parameters_active": [
+        4.899915764825286,
+        0.6292154462355275,
+        0.21907408307311188
+      ],
+      "parameters_full": [
+        4.899915764825286,
+        0.6292154462355275,
+        0.21907408307311188,
+        0.0,
+        0.0
+      ],
+      "nll": 83.97471994984046,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 11,
+      "nfev": 52,
+      "njev": 13,
+      "objective_calls": 52,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -1.3698105215266594,
+      "gradient": [
+        0.0,
+        1.421085464379588e-06,
+        1.421085472268197e-06
+      ],
+      "projected_gradient_max_abs": 1.421085472268197e-06
+    },
+    {
+      "start_index": 9,
+      "start_active": [
+        2.646619534327944,
+        0.15789969270355086,
+        0.24768795485720307
+      ],
+      "start_full": [
+        2.646619534327944,
+        0.15789969270355086,
+        0.24768795485720307,
+        0.0,
+        0.0
+      ],
+      "initial_nll": 117.03806733107209,
+      "parameters_active": [
+        4.8999166189662064,
+        0.629215364423595,
+        0.21907403124114191
+      ],
+      "parameters_full": [
+        4.8999166189662064,
+        0.629215364423595,
+        0.21907403124114191,
+        0.0,
+        0.0
+      ],
+      "nll": 83.97471994984217,
+      "optimizer_success": true,
+      "eligible": true,
+      "status": 0,
+      "nit": 10,
+      "nfev": 48,
+      "njev": 12,
+      "objective_calls": 48,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "boundary_parameters": [],
+      "objective_matches": true,
+      "nll_change": -33.06334738122992,
+      "gradient": [
+        4.263256440470418e-06,
+        -2.131628196569382e-05,
+        1.421085472268197e-06
+      ],
+      "projected_gradient_max_abs": 2.131628196569382e-05
+    }
+  ]
+}

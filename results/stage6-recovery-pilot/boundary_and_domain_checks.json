@@ -1,0 +1,65 @@
+{
+  "exact_m1_nesting": [
+    {
+      "context": 1,
+      "model": 2,
+      "max_q_nll_error": 0.0
+    },
+    {
+      "context": 1,
+      "model": 4,
+      "max_q_nll_error": 0.0
+    },
+    {
+      "context": 1,
+      "model": 5,
+      "max_q_nll_error": 0.0
+    },
+    {
+      "context": 2,
+      "model": 2,
+      "max_q_nll_error": 0.0
+    },
+    {
+      "context": 2,
+      "model": 4,
+      "max_q_nll_error": 5.551115123125783e-17
+    },
+    {
+      "context": 2,
+      "model": 5,
+      "max_q_nll_error": 1.1102230246251565e-16
+    }
+  ],
+  "unsupported_valid_two_option_histories": [
+    {
+      "model": 1,
+      "actions": [
+        1,
+        1
+      ],
+      "feedback": [
+        0,
+        1
+      ],
+      "reason": "this two-option contract requires both action labels 1 and 2",
+      "independent_scalar_nll": 1.3862943611198906
+    },
+    {
+      "model": 2,
+      "actions": [
+        1,
+        2
+      ],
+      "feedback": [
+        1,
+        1
+      ],
+      "reason": "C2 DualUpdate requires both observed outcomes",
+      "independent_scalar_nll": 2.820075191602918
+    }
+  ],
+  "kernel_modified": false,
+  "proposal": "Optional explicit known two-option/outcome domain could support these histories; this changes distributed unique-based source behavior and requires an explicit contract decision. No redraw is used.",
+  "limiting_generator_checks": "8 model/context beta=alpha=0 replays, uniform choice, unchanged Q, reversal endpoint checks passed separately."
+}

@@ -5,6 +5,7 @@ The arrays use assumed reader-scaled volts; calibration and original reference
 remain unverified. A success record does not authorize ICA training or epochs.
 """
 import argparse
+from backup_project import check_historical
 import csv
 import hashlib
 import json
@@ -115,11 +116,11 @@ def preflight():
     else:raise AssertionError('Invalid last-sample rounding accepted')
 
 
-def verify(project,out):
+def verify(project,out,restore_manifest=None):
     _,eeg,blocks,names,events,trials=inputs(project)
     manifest=json.loads((out/'manifest.json').read_text(encoding='utf-8'))
     assert manifest['channels']==names and manifest['blocks']==blocks
-    for src,stat in manifest['protected_input_stats'].items():assert file_stat(Path(src))==stat,src
+    check_historical(manifest['protected_input_stats'],project,restore_manifest)
     stored=read_rows(out/'events.tsv');assert len(stored)==len(events)
     for a,b in zip(stored,events):
         for key,value in b.items():assert a[key]==str(value),(key,a[key],value)
@@ -301,10 +302,10 @@ def run(project,out):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__);g=parser.add_mutually_exclusive_group(required=True)
-    g.add_argument('--run',action='store_true');g.add_argument('--verify',action='store_true');args=parser.parse_args()
+    g.add_argument('--run',action='store_true');g.add_argument('--verify',action='store_true');parser.add_argument("--restore-manifest",type=Path);args=parser.parse_args()
     project=Path(__file__).resolve().parent.parent;out=project/'data/derivatives/sub-s1/preprocessing_trial_v1'
     if args.run:run(project,out)
-    else:preflight();print(json.dumps(verify(project,out),indent=2))
+    else:preflight();print(json.dumps(verify(project,out,args.restore_manifest),indent=2))
 
 
 if __name__=='__main__':main()

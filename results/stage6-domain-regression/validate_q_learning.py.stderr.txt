@@ -1,0 +1,17 @@
+test_beta_zero_chance_likelihood (__main__.SyntheticC2Checks.test_beta_zero_chance_likelihood) ... ok
+test_boundary_and_interior_parameters (__main__.SyntheticC2Checks.test_boundary_and_interior_parameters) ... ok
+test_extreme_beta_stable_logs_without_probability_clipping (__main__.SyntheticC2Checks.test_extreme_beta_stable_logs_without_probability_clipping) ... ok
+test_hand_calculated_states_and_likelihood (__main__.SyntheticC2Checks.test_hand_calculated_states_and_likelihood) ... ok
+test_inactive_parameter_invariance_and_reductions (__main__.SyntheticC2Checks.test_inactive_parameter_invariance_and_reductions) ... ok
+test_input_preservation_and_repeated_call_reset (__main__.SyntheticC2Checks.test_input_preservation_and_repeated_call_reset) ... ok
+test_invalid_inputs_fail_without_repair (__main__.SyntheticC2Checks.test_invalid_inputs_fail_without_repair) ... ok
+test_m3_equal_product_and_zero_alpha_ridges (__main__.SyntheticC2Checks.test_m3_equal_product_and_zero_alpha_ridges) ... ok
+test_m3_overshoot_is_not_clipped (__main__.SyntheticC2Checks.test_m3_overshoot_is_not_clipped) ... ok
+test_observed_subsets_of_declared_domain (__main__.SyntheticC2Checks.test_observed_subsets_of_declared_domain) ... ok
+test_option_relabeling_and_context_shift (__main__.SyntheticC2Checks.test_option_relabeling_and_context_shift) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.420s
+
+OK
+

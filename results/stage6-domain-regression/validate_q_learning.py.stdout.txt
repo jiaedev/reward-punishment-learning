@@ -1,0 +1,53 @@
+{
+  "scope": "Synthetic source-equation validation only; no MATLAB runtime comparison or empirical application",
+  "status": "passed",
+  "parameter_order": [
+    "beta",
+    "alpha",
+    "gamma",
+    "kappa",
+    "lambda"
+  ],
+  "tolerance": {
+    "atol": 1e-12,
+    "rtol": 1e-12
+  },
+  "independent_reference": "80-digit Decimal exp/sum/log with independent C2 update transcription, plus hand-calculated state tables",
+  "test_methods": 11,
+  "failures": 0,
+  "errors": 0,
+  "decimal_comparisons_by_model": {
+    "1": 48,
+    "2": 48,
+    "3": 55,
+    "4": 48,
+    "5": 48
+  },
+  "maximum_absolute_reference_error_by_model": {
+    "1": 1.7763568394002505e-15,
+    "2": 7.105427357601002e-15,
+    "3": 3.552713678800501e-15,
+    "4": 7.105427357601002e-15,
+    "5": 8.881784197001252e-16
+  },
+  "m3_identifiability": "Equal alpha*lambda pairs give identical traces/log probabilities/NLL in the tested fixtures; structural ambiguity, not an optimizer result",
+  "stability": "Stable log-softmax; no state/probability clipping; beta=1000 is an out-of-fitting-range stress test; probabilities may underflow while log probabilities remain finite",
+  "kernel_domain": "Finite five-slot parameters; no fitting bounds enforced. C2 itself has no bounds. Declared two-option/binary-outcome domain; observed subsets allowed; M3 requires aligned positive finite intervals.",
+  "limitations": [
+    "O3 remains unresolved; C2 code equation is the approved numerical target",
+    "No actual arrays, fitting, optimizer, saved-fit comparison, recovery simulation or EEG analysis",
+    "C1/P1 fitting bounds and empirical assumptions remain separately gated"
+  ],
+  "source": {
+    "dataset": "ds004295",
+    "version": "1.0.0",
+    "file": "code/Q_learning.m",
+    "sha256": "c34cd9ae66e933100579ee7d3a9b234a444963533d7e7467d3801fce6e984451"
+  },
+  "python": "3.11.17",
+  "numpy": "2.4.6",
+  "code_sha256_lf": {
+    "scripts/validate_q_learning.py": "443ff7a0185e9827ddcc84ec1199b1e891edaeaab63ba0f83f9e24e1facec51f",
+    "scripts/q_learning.py": "34875ccb2b3c47feb9da364e91b60940f3fff878a7cd8fa7285d39def06679a6"
+  }
+}

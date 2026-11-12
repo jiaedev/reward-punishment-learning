@@ -1,0 +1,918 @@
+{
+  "scope": "1600 synthetic histories; no empirical expansion; M3 excluded",
+  "root_seed": 20261111,
+  "repetitions": 20,
+  "trials": 280,
+  "models": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "points": [
+    {
+      "model": 1,
+      "context": 1,
+      "point": 0,
+      "active": [
+        3.471928413726172,
+        0.8284427745196024
+      ],
+      "role": "sub-s1 anchor"
+    },
+    {
+      "model": 1,
+      "context": 1,
+      "point": 1,
+      "active": [
+        0.5,
+        0.1
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 1,
+      "point": 2,
+      "active": [
+        0.5,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 1,
+      "point": 3,
+      "active": [
+        0.5,
+        0.9
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 1,
+      "point": 4,
+      "active": [
+        4.0,
+        0.1
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 1,
+      "point": 5,
+      "active": [
+        4.0,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 1,
+      "point": 6,
+      "active": [
+        4.0,
+        0.9
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 1,
+      "point": 7,
+      "active": [
+        9.0,
+        0.1
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 1,
+      "point": 8,
+      "active": [
+        9.0,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 1,
+      "point": 9,
+      "active": [
+        9.0,
+        0.9
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 0,
+      "active": [
+        5.044674919185589,
+        0.5233344423953057
+      ],
+      "role": "sub-s1 anchor"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 1,
+      "active": [
+        0.5,
+        0.1
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 2,
+      "active": [
+        0.5,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 3,
+      "active": [
+        0.5,
+        0.9
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 4,
+      "active": [
+        4.0,
+        0.1
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 5,
+      "active": [
+        4.0,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 6,
+      "active": [
+        4.0,
+        0.9
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 7,
+      "active": [
+        9.0,
+        0.1
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 8,
+      "active": [
+        9.0,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 1,
+      "context": 2,
+      "point": 9,
+      "active": [
+        9.0,
+        0.9
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 0,
+      "active": [
+        4.11181764938491,
+        0.691772440725488,
+        0.27583539709784227
+      ],
+      "role": "sub-s1 anchor"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 1,
+      "active": [
+        0.5,
+        0.1,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 2,
+      "active": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 3,
+      "active": [
+        0.5,
+        0.9,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 4,
+      "active": [
+        4.0,
+        0.1,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 5,
+      "active": [
+        4.0,
+        0.5,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 6,
+      "active": [
+        4.0,
+        0.9,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 7,
+      "active": [
+        9.0,
+        0.1,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 8,
+      "active": [
+        9.0,
+        0.5,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 1,
+      "point": 9,
+      "active": [
+        9.0,
+        0.9,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 0,
+      "active": [
+        6.983243420816348,
+        0.39185600455393993,
+        0.312899295979555
+      ],
+      "role": "sub-s1 anchor"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 1,
+      "active": [
+        0.5,
+        0.1,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 2,
+      "active": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 3,
+      "active": [
+        0.5,
+        0.9,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 4,
+      "active": [
+        4.0,
+        0.1,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 5,
+      "active": [
+        4.0,
+        0.5,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 6,
+      "active": [
+        4.0,
+        0.9,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 7,
+      "active": [
+        9.0,
+        0.1,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 8,
+      "active": [
+        9.0,
+        0.5,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 2,
+      "context": 2,
+      "point": 9,
+      "active": [
+        9.0,
+        0.9,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 0,
+      "active": [
+        3.718815705782607,
+        0.8526108303936158,
+        1.0
+      ],
+      "role": "sub-s1 anchor"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 1,
+      "active": [
+        0.5,
+        0.1,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 2,
+      "active": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 3,
+      "active": [
+        0.5,
+        0.9,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 4,
+      "active": [
+        4.0,
+        0.1,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 5,
+      "active": [
+        4.0,
+        0.5,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 6,
+      "active": [
+        4.0,
+        0.9,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 7,
+      "active": [
+        9.0,
+        0.1,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 8,
+      "active": [
+        9.0,
+        0.5,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 1,
+      "point": 9,
+      "active": [
+        9.0,
+        0.9,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 0,
+      "active": [
+        4.830908314567114,
+        0.6208950091428196,
+        0.3701738311209575
+      ],
+      "role": "sub-s1 anchor"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 1,
+      "active": [
+        0.5,
+        0.1,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 2,
+      "active": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 3,
+      "active": [
+        0.5,
+        0.9,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 4,
+      "active": [
+        4.0,
+        0.1,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 5,
+      "active": [
+        4.0,
+        0.5,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 6,
+      "active": [
+        4.0,
+        0.9,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 7,
+      "active": [
+        9.0,
+        0.1,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 8,
+      "active": [
+        9.0,
+        0.5,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 4,
+      "context": 2,
+      "point": 9,
+      "active": [
+        9.0,
+        0.9,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 0,
+      "active": [
+        3.901320775719496,
+        0.8766024004653653,
+        0.7485142964832404
+      ],
+      "role": "sub-s1 anchor"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 1,
+      "active": [
+        0.5,
+        0.1,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 2,
+      "active": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 3,
+      "active": [
+        0.5,
+        0.9,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 4,
+      "active": [
+        4.0,
+        0.1,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 5,
+      "active": [
+        4.0,
+        0.5,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 6,
+      "active": [
+        4.0,
+        0.9,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 7,
+      "active": [
+        9.0,
+        0.1,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 8,
+      "active": [
+        9.0,
+        0.5,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 1,
+      "point": 9,
+      "active": [
+        9.0,
+        0.9,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 0,
+      "active": [
+        4.899915764825286,
+        0.6292154462355275,
+        0.21907408307311188
+      ],
+      "role": "sub-s1 anchor"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 1,
+      "active": [
+        0.5,
+        0.1,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 2,
+      "active": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 3,
+      "active": [
+        0.5,
+        0.9,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 4,
+      "active": [
+        4.0,
+        0.1,
+        0.5
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 5,
+      "active": [
+        4.0,
+        0.5,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 6,
+      "active": [
+        4.0,
+        0.9,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 7,
+      "active": [
+        9.0,
+        0.1,
+        0.95
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 8,
+      "active": [
+        9.0,
+        0.5,
+        0.05
+      ],
+      "role": "dispersed"
+    },
+    {
+      "model": 5,
+      "context": 2,
+      "point": 9,
+      "active": [
+        9.0,
+        0.9,
+        0.5
+      ],
+      "role": "dispersed"
+    }
+  ],
+  "schedules": {
+    "REW": [
+      82,
+      150,
+      225
+    ],
+    "PUN": [
+      86,
+      160,
+      223
+    ]
+  },
+  "assumptions": [
+    "Anonymous A initially .7 / B .3; independent chosen-option Bernoulli outcomes",
+    "C2 actual updates; no reversal reset; no inferred physical shape identity"
+  ],
+  "optimizer_options": {
+    "maxiter": 10000,
+    "maxfun": 20000,
+    "ftol": 1e-10,
+    "gtol": 1e-06,
+    "eps": 1e-08,
+    "maxls": 20,
+    "maxcor": 10
+  },
+  "workers_are_execution_only": true,
+  "seed_rule": "[20261111,6,generating_model,context,point,repeat,stream,fitting_model]",
+  "pilot_inclusion": "Point0 repeats0..4 reference historical files after exact sequence/trace/seed/options/selected-NLL checks",
+  "domain_change": "Allowed actions 1/2 and raw outcomes 0/1; observed subsets accepted; numerical update body unchanged",
+  "software": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "sources": {
+    "scripts\\recovery_full.py": "570ed18a6270a68eafc571c088cc86fb32e856e3f66ee0a547b5176b0c2d34bd",
+    "scripts\\recovery_pilot.py": "bbe8e72a7aabe599c0276fcab1dc88a5c75a08ecd2735b6a952d73adc0c5b57c",
+    "scripts\\q_learning.py": "66e1d276625f0010280368af7fd7bf0ccffcfc929665dee17dda7fffb66d1715",
+    "scripts\\fit_q_learning.py": "a6e47e397b2193abeef9e9f355ffe48a3d5b8341915c7ddf156c46dfcb414b03",
+    "scripts\\fit_sub_s1_trial.py": "664a86d1ff7414089c4b10aa7157e81c66ad58000b56679ff4902ef2ea80a125",
+    "scripts\\validate_q_learning.py": "bab50aac4d4c0aee1a29500d3f9755a363e907fad8c227d594b1835f6046100c",
+    "results\\stage6-sub-s1-trial-v2\\summary.json": "94b38cb9d2564c5f179be538f04c7523535d5db528b613506ed22c5e5ba38ccd",
+    "results\\stage6-recovery-pilot\\manifest.json": "a97ba313fcf685b1c081f20c0e2144aedce103e9bffd3d98e251d4a0f701c020",
+    "results\\stage6-domain-regression\\verification.json": "4573486951f8495b84bbc06053b8a1a846925ad9a43625fc7c1da3ed333f2f1b"
+  }
+}

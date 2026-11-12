@@ -4,6 +4,7 @@ Only the six-channel, eighteen-frequency core ROI is saved. No trial exclusion,
 ICA/filter change, broadband TFR, or cohort-level inference is implemented.
 """
 import argparse
+from backup_project import check_historical
 import hashlib
 import json
 from pathlib import Path
@@ -196,7 +197,7 @@ def full(out, epochs, metadata, qc, channels, taper, baseline, roi):
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--phase',choices=['pilot','full'],required=True);args=parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--phase',choices=['pilot','full'],required=True);parser.add_argument("--restore-manifest",type=Path);args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent;base=root/'data/derivatives/sub-s1';ep=base/'feedback_epochs_v1';clean=base/'analysis_ica_cleaned_v1'
     target=base/'fmtheta_trial_v1';out=target/args.phase
     if out.exists():raise FileExistsError('Refusing to overwrite existing FMtheta phase')
@@ -222,7 +223,7 @@ def main():
         pilot(out,epochs,continuous,metadata,qc,channels,manifest,taper,baseline,roi)
     else:full(out,epochs,metadata,qc,channels,taper,baseline,roi)
     assert all([Path(p).stat().st_size,Path(p).stat().st_mtime_ns]==v for p,v in protected.items())
-    assert all([Path(p).stat().st_size,Path(p).stat().st_mtime_ns]==v for p,v in native.items())
+    check_historical(native,root,args.restore_manifest)
     dump(out/'input_preservation.json',dict(prior_inputs_unchanged_by_size_mtime=True,originals_unchanged_by_size_mtime=True))
 
 

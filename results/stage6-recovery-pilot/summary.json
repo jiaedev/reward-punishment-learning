@@ -1,0 +1,3145 @@
+{
+  "sequences": [
+    {
+      "sequence": "G1_C1_R0",
+      "generating_model": 1,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.4343189001083374,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 106.386046263981,
+          "aic": 216.772092527962,
+          "bic": 224.0416717343005
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.751281299861148,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 105.407293856356,
+          "aic": 216.814587712712,
+          "bic": 227.71895652221977
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.607845599995926,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 106.38604626398094,
+          "aic": 218.7720925279619,
+          "bic": 229.67646133746965
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7716228000354022,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 106.38604626398094,
+          "aic": 218.7720925279619,
+          "bic": 229.67646133746965
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.471928413726172,
+          0.8284427745196024
+        ],
+        "estimated_active": [
+          3.914615358976117,
+          0.8961690432923014
+        ],
+        "parameter_error": [
+          0.4426869452499447,
+          0.06772626877269905
+        ],
+        "q_rmse": 0.037702983747460755,
+        "pe_rmse": 0.04005838527991035,
+        "probability_rmse": 0.025404430568665325
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G1_C1_R1",
+      "generating_model": 1,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8642883999273181,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 104.45732958529115,
+          "aic": 212.9146591705823,
+          "bic": 220.1842383769208
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.110687900101766,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 104.45698629914733,
+          "aic": 214.91397259829466,
+          "bic": 225.81834140780242
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.530960900010541,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 104.45732958529115,
+          "aic": 214.9146591705823,
+          "bic": 225.81902798009006
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.4813751000910997,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 104.45732958529115,
+          "aic": 214.9146591705823,
+          "bic": 225.81902798009006
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.471928413726172,
+          0.8284427745196024
+        ],
+        "estimated_active": [
+          3.921019636854501,
+          0.8793613811759685
+        ],
+        "parameter_error": [
+          0.44909122312832883,
+          0.05091860665636616
+        ],
+        "q_rmse": 0.024438208735049826,
+        "pe_rmse": 0.027392640202594687,
+        "probability_rmse": 0.01823556380985335
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G1_C1_R2",
+      "generating_model": 1,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.6330101999919862,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 120.87429589426254,
+          "aic": 245.7485917885251,
+          "bic": 253.0181709948636
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1137332001235336,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 120.87335516186683,
+          "aic": 247.74671032373365,
+          "bic": 258.6510791332414
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.216157300164923,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 120.2557821029935,
+          "aic": 246.511564205987,
+          "bic": 257.4159330154948
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3167594000697136,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 120.19062049696151,
+          "aic": 246.38124099392303,
+          "bic": 257.28560980343076
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.471928413726172,
+          0.8284427745196024
+        ],
+        "estimated_active": [
+          2.95439479503579,
+          0.9105563997109819
+        ],
+        "parameter_error": [
+          -0.5175336186903823,
+          0.08211362519137955
+        ],
+        "q_rmse": 0.044090232242844994,
+        "pe_rmse": 0.046944076737985035,
+        "probability_rmse": 0.038087061104380565
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G1_C1_R3",
+      "generating_model": 1,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7116706999950111,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 114.66706757917514,
+          "aic": 233.33413515835028,
+          "bic": 240.60371436468878
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.4722166999708861,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 114.61097646376471,
+          "aic": 235.22195292752943,
+          "bic": 246.1263217370372
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0901700998656452,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 114.66706757917515,
+          "aic": 235.3341351583503,
+          "bic": 246.23850396785807
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.303313700016588,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 114.66706757917515,
+          "aic": 235.3341351583503,
+          "bic": 246.23850396785807
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.471928413726172,
+          0.8284427745196024
+        ],
+        "estimated_active": [
+          3.6325658779086263,
+          0.7595628044425904
+        ],
+        "parameter_error": [
+          0.16063746418245417,
+          -0.06887997007701196
+        ],
+        "q_rmse": 0.04033345782367546,
+        "pe_rmse": 0.039738081459649556,
+        "probability_rmse": 0.02233135963411309
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G1_C1_R4",
+      "generating_model": 1,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7723981000017375,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 118.87776173041948,
+          "aic": 241.75552346083896,
+          "bic": 249.02510266717746
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 2.058388500008732,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 117.52052059762684,
+          "aic": 241.04104119525368,
+          "bic": 251.94541000476144
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.375506800133735,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 118.64100319631028,
+          "aic": 243.28200639262056,
+          "bic": 254.18637520212832
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0157000001054257,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 118.67491398636422,
+          "aic": 243.34982797272843,
+          "bic": 254.2541967822362
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.471928413726172,
+          0.8284427745196024
+        ],
+        "estimated_active": [
+          2.6788167794016937,
+          0.9555398777202765
+        ],
+        "parameter_error": [
+          -0.7931116343244784,
+          0.12709710320067413
+        ],
+        "q_rmse": 0.07736041393216767,
+        "pe_rmse": 0.0731671881732066,
+        "probability_rmse": 0.04896774252302227
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G1_C2_R0",
+      "generating_model": 1,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7526821999344975,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 80.1342169315478,
+          "aic": 164.2684338630956,
+          "bic": 171.5380130694341
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.4930646000429988,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 79.29791148007811,
+          "aic": 164.59582296015623,
+          "bic": 175.50019176966399
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3903952999971807,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 80.13421693154778,
+          "aic": 166.26843386309557,
+          "bic": 177.17280267260332
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.300547500140965,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 80.1342169315478,
+          "aic": 166.2684338630956,
+          "bic": 177.17280267260335
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          5.044674919185589,
+          0.5233344423953057
+        ],
+        "estimated_active": [
+          5.119794657513841,
+          0.6249660497926207
+        ],
+        "parameter_error": [
+          0.0751197383282527,
+          0.10163160739731503
+        ],
+        "q_rmse": 0.047426669193116215,
+        "pe_rmse": 0.052663061266957675,
+        "probability_rmse": 0.03621057400185135
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G1_C2_R1",
+      "generating_model": 1,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7230402999557555,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 99.0538838888832,
+          "aic": 202.1077677777664,
+          "bic": 209.37734698410492
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.4367702000308782,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 99.05388388888332,
+          "aic": 204.10776777776664,
+          "bic": 215.0121365872744
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.599720099940896,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 99.05388388888322,
+          "aic": 204.10776777776644,
+          "bic": 215.0121365872742
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.5487935000564903,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 99.05388388888322,
+          "aic": 204.10776777776644,
+          "bic": 215.0121365872742
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          5.044674919185589,
+          0.5233344423953057
+        ],
+        "estimated_active": [
+          4.835920712707152,
+          0.6440849377574986
+        ],
+        "parameter_error": [
+          -0.2087542064784369,
+          0.12075049536219296
+        ],
+        "q_rmse": 0.056369307262160544,
+        "pe_rmse": 0.06273794606948215,
+        "probability_rmse": 0.04239509310958838
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G1_C2_R2",
+      "generating_model": 1,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.9350697000045329,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 75.49555094268345,
+          "aic": 154.9911018853669,
+          "bic": 162.2606810917054
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0795630000066012,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 75.49555094268344,
+          "aic": 156.99110188536687,
+          "bic": 167.89547069487463
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3407695000059903,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 75.4450997264421,
+          "aic": 156.8901994528842,
+          "bic": 167.79456826239195
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.698564700083807,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 75.47365639400428,
+          "aic": 156.94731278800856,
+          "bic": 167.85168159751632
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          5.044674919185589,
+          0.5233344423953057
+        ],
+        "estimated_active": [
+          5.32265363116262,
+          0.4970731606995998
+        ],
+        "parameter_error": [
+          0.27797871197703117,
+          -0.026261281695705907
+        ],
+        "q_rmse": 0.01164872594786973,
+        "pe_rmse": 0.01337275893271218,
+        "probability_rmse": 0.012700417795708003
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G1_C2_R3",
+      "generating_model": 1,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.643506099935621,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 113.87119382441618,
+          "aic": 231.74238764883236,
+          "bic": 239.01196685517087
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0093444001395255,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 113.87119382441624,
+          "aic": 233.74238764883248,
+          "bic": 244.64675645834023
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.9362419999670237,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 113.8711938244162,
+          "aic": 233.7423876488324,
+          "bic": 244.64675645834015
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2736369001213461,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 113.87119382441618,
+          "aic": 233.74238764883236,
+          "bic": 244.64675645834012
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          5.044674919185589,
+          0.5233344423953057
+        ],
+        "estimated_active": [
+          3.410083396548598,
+          0.513393026324514
+        ],
+        "parameter_error": [
+          -1.6345915226369905,
+          -0.009941416070791687
+        ],
+        "q_rmse": 0.004588656226250434,
+        "pe_rmse": 0.005208388203437901,
+        "probability_rmse": 0.05981499391545326
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G1_C2_R4",
+      "generating_model": 1,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7933044999372214,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 103.67883521239898,
+          "aic": 211.35767042479796,
+          "bic": 218.62724963113646
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.139277699869126,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 103.67883521239898,
+          "aic": 213.35767042479796,
+          "bic": 224.26203923430572
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 2.111198600148782,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 102.77057269169833,
+          "aic": 211.54114538339667,
+          "bic": 222.44551419290443
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.6708007999695837,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 102.65471956845721,
+          "aic": 211.30943913691442,
+          "bic": 222.21380794642218
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          5.044674919185589,
+          0.5233344423953057
+        ],
+        "estimated_active": [
+          4.536403428911278,
+          0.47335706823388063
+        ],
+        "parameter_error": [
+          -0.5082714902743106,
+          -0.04997737416142506
+        ],
+        "q_rmse": 0.02578898938658892,
+        "pe_rmse": 0.025129772692070243,
+        "probability_rmse": 0.027332718361940976
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          5
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C1_R0",
+      "generating_model": 2,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7422989001497626,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 110.50907207681126,
+          "aic": 225.01814415362253,
+          "bic": 232.28772335996103
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.9877572001423687,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 106.32028932088868,
+          "aic": 218.64057864177735,
+          "bic": 229.5449474512851
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2467207999434322,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 108.85763108275174,
+          "aic": 223.71526216550347,
+          "bic": 234.61963097501123
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.5516584999859333,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 109.26573131412334,
+          "aic": 224.5314626282467,
+          "bic": 235.43583143775444
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.11181764938491,
+          0.691772440725488,
+          0.27583539709784227
+        ],
+        "estimated_active": [
+          3.7951774840126835,
+          0.49540496320250044,
+          0.29647416589020315
+        ],
+        "parameter_error": [
+          -0.31664016537222617,
+          -0.1963674775229876,
+          0.020638768792360873
+        ],
+        "q_rmse": 0.07735707296101338,
+        "pe_rmse": 0.08486060554925046,
+        "probability_rmse": 0.08272857447708482
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C1_R1",
+      "generating_model": 2,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.62190549983643,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 113.1129257421354,
+          "aic": 230.2258514842708,
+          "bic": 237.4954306906093
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1906407000496984,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 98.18476970592714,
+          "aic": 202.36953941185428,
+          "bic": 213.27390822136203
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.9245723998174071,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 110.91049795161821,
+          "aic": 227.82099590323642,
+          "bic": 238.72536471274418
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1085520000196993,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 112.3434144426286,
+          "aic": 230.6868288852572,
+          "bic": 241.59119769476496
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.11181764938491,
+          0.691772440725488,
+          0.27583539709784227
+        ],
+        "estimated_active": [
+          3.5846141551428468,
+          0.7087570256368532,
+          0.48115382943638657
+        ],
+        "parameter_error": [
+          -0.5272034942420629,
+          0.01698458491136512,
+          0.2053184323385443
+        ],
+        "q_rmse": 0.06742085744940202,
+        "pe_rmse": 0.07565668736840114,
+        "probability_rmse": 0.06041073641216407
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C1_R2",
+      "generating_model": 2,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.6675518001429737,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 108.12748907994137,
+          "aic": 220.25497815988274,
+          "bic": 227.52455736622125
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2832132000476122,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 98.24526293626545,
+          "aic": 202.4905258725309,
+          "bic": 213.39489468203865
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.5409846999682486,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 107.62810025548154,
+          "aic": 221.25620051096308,
+          "bic": 232.16056932047084
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.413632000098005,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 107.80797279349301,
+          "aic": 221.61594558698602,
+          "bic": 232.52031439649377
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.11181764938491,
+          0.691772440725488,
+          0.27583539709784227
+        ],
+        "estimated_active": [
+          4.36192951298315,
+          0.6089374831760773,
+          0.35871051280936406
+        ],
+        "parameter_error": [
+          0.25011186359824045,
+          -0.08283495754941073,
+          0.08287511571152179
+        ],
+        "q_rmse": 0.04020759650501333,
+        "pe_rmse": 0.04323983710381952,
+        "probability_rmse": 0.02298989896837588
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C1_R3",
+      "generating_model": 2,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.5826228000223637,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 113.16606616776647,
+          "aic": 230.33213233553295,
+          "bic": 237.60171154187145
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3179104998707771,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 103.0403050043146,
+          "aic": 212.0806100086292,
+          "bic": 222.98497881813697
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1098443001974374,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 110.27317586764036,
+          "aic": 226.54635173528072,
+          "bic": 237.45072054478848
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1140114001464099,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 111.50027660497143,
+          "aic": 229.00055320994286,
+          "bic": 239.90492201945062
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.11181764938491,
+          0.691772440725488,
+          0.27583539709784227
+        ],
+        "estimated_active": [
+          3.9538595334782074,
+          0.6546489157701085,
+          0.31542835989529133
+        ],
+        "parameter_error": [
+          -0.15795811590670228,
+          -0.03712352495537952,
+          0.03959296279744906
+        ],
+        "q_rmse": 0.01911599547299999,
+        "pe_rmse": 0.019772306022847623,
+        "probability_rmse": 0.012675709621861517
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C1_R4",
+      "generating_model": 2,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.6038821002002805,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 117.26343762533548,
+          "aic": 238.52687525067097,
+          "bic": 245.79645445700947
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.7546746998559684,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 95.46448009389616,
+          "aic": 196.9289601877923,
+          "bic": 207.83332899730007
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.6596089999657124,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 104.82673209298873,
+          "aic": 215.65346418597747,
+          "bic": 226.55783299548523
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.989306400064379,
+          "boundary_parameters": [
+            "alpha"
+          ],
+          "restarts": 0,
+          "nll": 105.83532395346259,
+          "aic": 217.67064790692518,
+          "bic": 228.57501671643294
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.11181764938491,
+          0.691772440725488,
+          0.27583539709784227
+        ],
+        "estimated_active": [
+          3.8542229073466063,
+          0.7599243075985296,
+          0.37281925828095447
+        ],
+        "parameter_error": [
+          -0.25759474203830335,
+          0.06815186687304153,
+          0.0969838611831122
+        ],
+        "q_rmse": 0.04670763282371271,
+        "pe_rmse": 0.04973040596250409,
+        "probability_rmse": 0.05695409836183061
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C2_R0",
+      "generating_model": 2,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8693186000455171,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 82.74957225845264,
+          "aic": 169.4991445169053,
+          "bic": 176.7687237232438
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.9333666998427361,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 76.24264168360949,
+          "aic": 158.48528336721898,
+          "bic": 169.38965217672674
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1909870998933911,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 82.74957225845264,
+          "aic": 171.4991445169053,
+          "bic": 182.40351332641305
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.294773800065741,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 82.74957225845264,
+          "aic": 171.4991445169053,
+          "bic": 182.40351332641305
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          6.983243420816348,
+          0.39185600455393993,
+          0.312899295979555
+        ],
+        "estimated_active": [
+          7.042207977689062,
+          0.24087128814127703,
+          1.0
+        ],
+        "parameter_error": [
+          0.058964556872713736,
+          -0.1509847164126629,
+          0.687100704020445
+        ],
+        "q_rmse": 0.09098484584093008,
+        "pe_rmse": 0.09379644929512693,
+        "probability_rmse": 0.029352084738928905
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C2_R1",
+      "generating_model": 2,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7665202000644058,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 73.74164381411023,
+          "aic": 151.48328762822047,
+          "bic": 158.75286683455897
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.412185699911788,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 69.59939996386544,
+          "aic": 145.19879992773087,
+          "bic": 156.10316873723863
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2020519999787211,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 73.74164381411023,
+          "aic": 153.48328762822047,
+          "bic": 164.38765643772823
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2387341000139713,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 73.74164381411023,
+          "aic": 153.48328762822047,
+          "bic": 164.38765643772823
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          6.983243420816348,
+          0.39185600455393993,
+          0.312899295979555
+        ],
+        "estimated_active": [
+          6.1642546351246486,
+          0.3770669237648003,
+          0.23296648079542423
+        ],
+        "parameter_error": [
+          -0.8189887856916993,
+          -0.014789080789139653,
+          -0.07993281518413078
+        ],
+        "q_rmse": 0.01921182735882171,
+        "pe_rmse": 0.01796722045775194,
+        "probability_rmse": 0.032319922183503144
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C2_R2",
+      "generating_model": 2,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8728819000534713,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 64.42823453704196,
+          "aic": 132.85646907408392,
+          "bic": 140.12604828042242
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3330192000139505,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 57.93442476409203,
+          "aic": 121.86884952818406,
+          "bic": 132.77321833769182
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.656935199862346,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 63.76084725567805,
+          "aic": 133.5216945113561,
+          "bic": 144.42606332086385
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.6553395001683384,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 63.9360957955118,
+          "aic": 133.87219159102358,
+          "bic": 144.77656040053134
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          6.983243420816348,
+          0.39185600455393993,
+          0.312899295979555
+        ],
+        "estimated_active": [
+          7.948603435342993,
+          0.2763559616922798,
+          0.5703555618110224
+        ],
+        "parameter_error": [
+          0.9653600145266452,
+          -0.11550004286166016,
+          0.2574562658314674
+        ],
+        "q_rmse": 0.050538178420395735,
+        "pe_rmse": 0.056276997347055664,
+        "probability_rmse": 0.04310341965436099
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C2_R3",
+      "generating_model": 2,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.6883678999729455,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 89.86434172697538,
+          "aic": 183.72868345395077,
+          "bic": 190.99826266028927
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.4303915000054985,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 82.10973708417168,
+          "aic": 170.21947416834337,
+          "bic": 181.12384297785113
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1351604999508709,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 89.86434172697537,
+          "aic": 185.72868345395074,
+          "bic": 196.6330522634585
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3074502998497337,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 89.86434172697537,
+          "aic": 185.72868345395074,
+          "bic": 196.6330522634585
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          6.983243420816348,
+          0.39185600455393993,
+          0.312899295979555
+        ],
+        "estimated_active": [
+          6.5401160734354455,
+          0.40811463498276573,
+          0.31748637862289114
+        ],
+        "parameter_error": [
+          -0.4431273473809023,
+          0.016258630428825804,
+          0.004587082643336127
+        ],
+        "q_rmse": 0.007181826004208955,
+        "pe_rmse": 0.007983071987479273,
+        "probability_rmse": 0.013780470966451781
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G2_C2_R4",
+      "generating_model": 2,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.913461800199002,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 78.48608225429308,
+          "aic": 160.97216450858616,
+          "bic": 168.24174371492467
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.639160699909553,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 71.1634798174491,
+          "aic": 148.3269596348982,
+          "bic": 159.23132844440596
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.312039599986747,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 76.04389981746061,
+          "aic": 158.08779963492123,
+          "bic": 168.99216844442898
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.7796638999134302,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 76.62804978757893,
+          "aic": 159.25609957515786,
+          "bic": 170.16046838466562
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          6.983243420816348,
+          0.39185600455393993,
+          0.312899295979555
+        ],
+        "estimated_active": [
+          6.623410361842929,
+          0.3962455484052488,
+          0.22567675759258113
+        ],
+        "parameter_error": [
+          -0.3598330589734191,
+          0.0043895438513088525,
+          -0.08722253838697389
+        ],
+        "q_rmse": 0.02143873818981211,
+        "pe_rmse": 0.016129197947168387,
+        "probability_rmse": 0.026527913443085024
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          2
+        ],
+        "bic": [
+          2
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C1_R0",
+      "generating_model": 4,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8120887000113726,
+          "boundary_parameters": [
+            "alpha"
+          ],
+          "restarts": 0,
+          "nll": 108.50578551905357,
+          "aic": 221.01157103810715,
+          "bic": 228.28115024444566
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7348245999310166,
+          "boundary_parameters": [
+            "alpha",
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 108.50578551905357,
+          "aic": 223.01157103810715,
+          "bic": 233.9159398476149
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3692836000118405,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 102.27563933041267,
+          "aic": 210.55127866082535,
+          "bic": 221.4556474703331
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1161970000248402,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 102.99089707817697,
+          "aic": 211.98179415635394,
+          "bic": 222.8861629658617
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.718815705782607,
+          0.8526108303936158,
+          1.0
+        ],
+        "estimated_active": [
+          3.463609166549786,
+          0.8901098724344526,
+          0.9489194121794953
+        ],
+        "parameter_error": [
+          -0.2552065392328209,
+          0.03749904204083676,
+          -0.05108058782050473
+        ],
+        "q_rmse": 0.018215263791419342,
+        "pe_rmse": 0.022200435661507843,
+        "probability_rmse": 0.021126929889956854
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          4
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C1_R1",
+      "generating_model": 4,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.6354912000242621,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 149.87204674013185,
+          "aic": 303.7440934802637,
+          "bic": 311.0136726866022
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.066453600069508,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 147.9604716376841,
+          "aic": 301.9209432753682,
+          "bic": 312.8253120848759
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2931546999607235,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 128.18758275453857,
+          "aic": 262.37516550907714,
+          "bic": 273.27953431858487
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3586812999565154,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 129.84887895825588,
+          "aic": 265.69775791651176,
+          "bic": 276.6021267260195
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.718815705782607,
+          0.8526108303936158,
+          1.0
+        ],
+        "estimated_active": [
+          2.7390396391915295,
+          0.855075557382108,
+          1.0
+        ],
+        "parameter_error": [
+          -0.9797760665910773,
+          0.002464726988492205,
+          0.0
+        ],
+        "q_rmse": 0.0011652938953450377,
+        "pe_rmse": 0.0013637068126572628,
+        "probability_rmse": 0.03582908752331563
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          4
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C1_R2",
+      "generating_model": 4,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.9438541999552399,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 107.2271767995625,
+          "aic": 218.454353599125,
+          "bic": 225.7239328054635
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2870251000858843,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 107.20972008632818,
+          "aic": 220.41944017265635,
+          "bic": 231.3238089821641
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.121909499866888,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 101.39963165472332,
+          "aic": 208.79926330944664,
+          "bic": 219.7036321189544
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0965109998360276,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 100.12949191196657,
+          "aic": 206.25898382393314,
+          "bic": 217.1633526334409
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.718815705782607,
+          0.8526108303936158,
+          1.0
+        ],
+        "estimated_active": [
+          3.805244321712507,
+          0.8227527868643512,
+          0.8070310364951173
+        ],
+        "parameter_error": [
+          0.08642861592990014,
+          -0.02985804352926469,
+          -0.19296896350488268
+        ],
+        "q_rmse": 0.024976866754828058,
+        "pe_rmse": 0.024557963244895814,
+        "probability_rmse": 0.023445075778357718
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          5
+        ],
+        "bic": [
+          5
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C1_R3",
+      "generating_model": 4,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8529031998477876,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 120.44019725457296,
+          "aic": 244.88039450914593,
+          "bic": 252.14997371548444
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.5475419000722468,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 113.53167792164655,
+          "aic": 233.0633558432931,
+          "bic": 243.96772465280085
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2566392999142408,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 107.60870955092322,
+          "aic": 221.21741910184645,
+          "bic": 232.1217879113542
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3726913998834789,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 109.53444080244185,
+          "aic": 225.0688816048837,
+          "bic": 235.97325041439146
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.718815705782607,
+          0.8526108303936158,
+          1.0
+        ],
+        "estimated_active": [
+          3.2083849461740224,
+          0.8557555658528527,
+          1.0
+        ],
+        "parameter_error": [
+          -0.5104307596085844,
+          0.0031447354592368804,
+          0.0
+        ],
+        "q_rmse": 0.0013945723249369065,
+        "pe_rmse": 0.0016706189457047689,
+        "probability_rmse": 0.01634575163510029
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          4
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C1_R4",
+      "generating_model": 4,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0109888999722898,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 100.54269634436952,
+          "aic": 205.08539268873903,
+          "bic": 212.35497189507754
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 2.3947632999625057,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 100.15537305454393,
+          "aic": 206.31074610908786,
+          "bic": 217.21511491859562
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.837682800134644,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 90.61235175230732,
+          "aic": 187.22470350461464,
+          "bic": 198.1290723141224
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.354455899912864,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 91.67493778160463,
+          "aic": 189.34987556320925,
+          "bic": 200.254244372717
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.718815705782607,
+          0.8526108303936158,
+          1.0
+        ],
+        "estimated_active": [
+          4.287435392384199,
+          0.855870175411124,
+          1.0
+        ],
+        "parameter_error": [
+          0.5686196866015925,
+          0.0032593450175081307,
+          0.0
+        ],
+        "q_rmse": 0.001438355455594501,
+        "pe_rmse": 0.0018407492978491187,
+        "probability_rmse": 0.01239551146517234
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          4
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C2_R0",
+      "generating_model": 4,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.986132400110364,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 111.44157474453394,
+          "aic": 226.88314948906788,
+          "bic": 234.15272869540638
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.272366899996996,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 104.79491190067955,
+          "aic": 215.5898238013591,
+          "bic": 226.49419261086686
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.275504400022328,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 91.63197876796619,
+          "aic": 189.26395753593238,
+          "bic": 200.16832634544014
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.3583255000412464,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 91.83514812999647,
+          "aic": 189.67029625999294,
+          "bic": 200.5746650695007
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.830908314567114,
+          0.6208950091428196,
+          0.3701738311209575
+        ],
+        "estimated_active": [
+          3.7617770713048877,
+          0.5626731835517528,
+          0.8620509091043559
+        ],
+        "parameter_error": [
+          -1.069131243262226,
+          -0.05822182559106681,
+          0.4918770779833984
+        ],
+        "q_rmse": 0.04964116013180259,
+        "pe_rmse": 0.04320025042229998,
+        "probability_rmse": 0.03815645766057548
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          4
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C2_R1",
+      "generating_model": 4,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.068706199992448,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 93.06999718863082,
+          "aic": 190.13999437726164,
+          "bic": 197.40957358360015
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.543013900052756,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 89.60573890181742,
+          "aic": 185.21147780363484,
+          "bic": 196.1158466131426
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.859694099985063,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 86.9534943739206,
+          "aic": 179.9069887478412,
+          "bic": 190.81135755734897
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 2.0990444000344723,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 87.42715941263282,
+          "aic": 180.85431882526564,
+          "bic": 191.7586876347734
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.830908314567114,
+          0.6208950091428196,
+          0.3701738311209575
+        ],
+        "estimated_active": [
+          4.961820804997026,
+          0.6813763159775456,
+          0.1465370982591488
+        ],
+        "parameter_error": [
+          0.13091249042991215,
+          0.06048130683472597,
+          -0.22363673286180868
+        ],
+        "q_rmse": 0.052243845782469454,
+        "pe_rmse": 0.04610426470454153,
+        "probability_rmse": 0.044288988505851716
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          4
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C2_R2",
+      "generating_model": 4,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0424320998135954,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 73.36003789654933,
+          "aic": 150.72007579309866,
+          "bic": 157.98965499943716
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.670166299911216,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 73.36003789654934,
+          "aic": 152.7200757930987,
+          "bic": 163.62444460260645
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.213983800029382,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 62.08310269616557,
+          "aic": 130.16620539233114,
+          "bic": 141.0705742018389
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.520606999984011,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 63.414881943716225,
+          "aic": 132.82976388743245,
+          "bic": 143.7341326969402
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.830908314567114,
+          0.6208950091428196,
+          0.3701738311209575
+        ],
+        "estimated_active": [
+          5.366675002578995,
+          0.5739938264326114,
+          1.0
+        ],
+        "parameter_error": [
+          0.535766688011881,
+          -0.046901182710208156,
+          0.6298261688790425
+        ],
+        "q_rmse": 0.031556233100181304,
+        "pe_rmse": 0.025946087293179636,
+        "probability_rmse": 0.03785946000322954
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          4
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C2_R3",
+      "generating_model": 4,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8150464000646025,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 81.90349387177058,
+          "aic": 167.80698774354116,
+          "bic": 175.07656694987966
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.5788938999176025,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 80.8567585127138,
+          "aic": 167.7135170254276,
+          "bic": 178.61788583493535
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.4609705000184476,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 74.26977126233776,
+          "aic": 154.5395425246755,
+          "bic": 165.44391133418327
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1369725000113249,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 74.68314116196974,
+          "aic": 155.3662823239395,
+          "bic": 166.27065113344725
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.830908314567114,
+          0.6208950091428196,
+          0.3701738311209575
+        ],
+        "estimated_active": [
+          5.636615176716775,
+          0.5947236460408932,
+          0.27652539598798437
+        ],
+        "parameter_error": [
+          0.8057068621496617,
+          -0.02617136310192636,
+          -0.0936484351329731
+        ],
+        "q_rmse": 0.017190533901932047,
+        "pe_rmse": 0.01593079884947639,
+        "probability_rmse": 0.024707386990044017
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          4
+        ]
+      }
+    },
+    {
+      "sequence": "G4_C2_R4",
+      "generating_model": 4,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7626173000317067,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 100.02355719683874,
+          "aic": 204.04711439367748,
+          "bic": 211.31669360001598
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.907238099956885,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 100.02355719683875,
+          "aic": 206.0471143936775,
+          "bic": 216.95148320318526
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0423359000124037,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 99.78474034300318,
+          "aic": 205.56948068600636,
+          "bic": 216.47384949551412
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.7429783998522907,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 99.84081371213637,
+          "aic": 205.68162742427273,
+          "bic": 216.5859962337805
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.830908314567114,
+          0.6208950091428196,
+          0.3701738311209575
+        ],
+        "estimated_active": [
+          4.253252101226708,
+          0.6049914222215836,
+          0.1499233801050041
+        ],
+        "parameter_error": [
+          -0.577656213340406,
+          -0.015903586921235946,
+          -0.22025045101595336
+        ],
+        "q_rmse": 0.028014662204145946,
+        "pe_rmse": 0.02531812477663038,
+        "probability_rmse": 0.033561546526403446
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C1_R0",
+      "generating_model": 5,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8068439001217484,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 128.96503232727952,
+          "aic": 261.93006465455903,
+          "bic": 269.19964386089754
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.1552083999849856,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 127.41178531659514,
+          "aic": 260.8235706331903,
+          "bic": 271.727939442698
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.4209549999795854,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 121.17165979878851,
+          "aic": 248.34331959757702,
+          "bic": 259.24768840708475
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.084034499945119,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 119.11244926088803,
+          "aic": 244.22489852177605,
+          "bic": 255.1292673312838
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.901320775719496,
+          0.8766024004653653,
+          0.7485142964832404
+        ],
+        "estimated_active": [
+          3.1884067579695814,
+          0.8761292169750948,
+          0.4058824922780663
+        ],
+        "parameter_error": [
+          -0.7129140177499145,
+          -0.000473183490270479,
+          -0.34263180420517414
+        ],
+        "q_rmse": 0.05042389021570571,
+        "pe_rmse": 0.04626726408140187,
+        "probability_rmse": 0.04273391146264642
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          5
+        ],
+        "bic": [
+          5
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C1_R1",
+      "generating_model": 5,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8031305000185966,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 122.87162727293813,
+          "aic": 249.74325454587625,
+          "bic": 257.01283375221476
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.5265240999870002,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 122.84439134107363,
+          "aic": 251.68878268214726,
+          "bic": 262.593151491655
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.5953198000788689,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 117.74908969604203,
+          "aic": 241.49817939208407,
+          "bic": 252.40254820159183
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.8555713000241667,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 115.6866588874571,
+          "aic": 237.3733177749142,
+          "bic": 248.27768658442196
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.901320775719496,
+          0.8766024004653653,
+          0.7485142964832404
+        ],
+        "estimated_active": [
+          3.237862610219941,
+          0.718112648749434,
+          0.6359770650786176
+        ],
+        "parameter_error": [
+          -0.6634581654995548,
+          -0.15848975171593127,
+          -0.1125372314046228
+        ],
+        "q_rmse": 0.06909555992758173,
+        "pe_rmse": 0.08549764969014098,
+        "probability_rmse": 0.04987950906570102
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          5
+        ],
+        "bic": [
+          5
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C1_R2",
+      "generating_model": 5,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0551678999327123,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 100.12965849633906,
+          "aic": 204.25931699267812,
+          "bic": 211.52889619901663
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.8374796998687088,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 100.12965849633906,
+          "aic": 206.25931699267812,
+          "bic": 217.16368580218588
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.7620418998412788,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 100.12692503726987,
+          "aic": 206.25385007453974,
+          "bic": 217.1582188840475
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.375097000040114,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 99.09715690561026,
+          "aic": 204.19431381122052,
+          "bic": 215.09868262072828
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.901320775719496,
+          0.8766024004653653,
+          0.7485142964832404
+        ],
+        "estimated_active": [
+          3.7157180056026697,
+          0.9744552772636572,
+          0.632403684669426
+        ],
+        "parameter_error": [
+          -0.18560277011682613,
+          0.09785287679829191,
+          -0.11611061181381443
+        ],
+        "q_rmse": 0.042474927539645255,
+        "pe_rmse": 0.05175803998774496,
+        "probability_rmse": 0.03988509414461519
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          5
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C1_R3",
+      "generating_model": 5,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8459588000550866,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 129.7585319326716,
+          "aic": 263.5170638653432,
+          "bic": 270.7866430716817
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0441891001537442,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 129.75853193267153,
+          "aic": 265.51706386534306,
+          "bic": 276.4214326748508
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2160636999178678,
+          "boundary_parameters": [
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 112.64838255752923,
+          "aic": 231.29676511505846,
+          "bic": 242.20113392456622
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.4165286000352353,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 109.34640010577917,
+          "aic": 224.69280021155834,
+          "bic": 235.5971690210661
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.901320775719496,
+          0.8766024004653653,
+          0.7485142964832404
+        ],
+        "estimated_active": [
+          3.710323503683367,
+          0.7411044109199167,
+          0.9238986518099483
+        ],
+        "parameter_error": [
+          -0.19099727203612904,
+          -0.13549798954544856,
+          0.17538435532670793
+        ],
+        "q_rmse": 0.06133393654101366,
+        "pe_rmse": 0.0760504587713009,
+        "probability_rmse": 0.048853790227071696
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          5
+        ],
+        "bic": [
+          5
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C1_R4",
+      "generating_model": 5,
+      "context": 1,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.9635775000788271,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 108.57404890946678,
+          "aic": 221.14809781893356,
+          "bic": 228.41767702527207
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.088878700044006,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 108.57404890946678,
+          "aic": 223.14809781893356,
+          "bic": 234.05246662844132
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.396475899964571,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 105.05375729156592,
+          "aic": 216.10751458313183,
+          "bic": 227.0118833926396
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.4907257999293506,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 104.675035727721,
+          "aic": 215.350071455442,
+          "bic": 226.25444026494975
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          3.901320775719496,
+          0.8766024004653653,
+          0.7485142964832404
+        ],
+        "estimated_active": [
+          3.8701629096442374,
+          0.8189957549735465,
+          0.44407179196844165
+        ],
+        "parameter_error": [
+          -0.0311578660752585,
+          -0.05760664549181882,
+          -0.30444250451479876
+        ],
+        "q_rmse": 0.03885189795094283,
+        "pe_rmse": 0.04522920666860857,
+        "probability_rmse": 0.030579247072648048
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          5
+        ],
+        "bic": [
+          5
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C2_R0",
+      "generating_model": 5,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.149910300038755,
+          "boundary_parameters": [
+            "beta"
+          ],
+          "restarts": 0,
+          "nll": 50.488712943462644,
+          "aic": 104.97742588692529,
+          "bic": 112.2470050932638
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 3.110821000067517,
+          "boundary_parameters": [
+            "beta"
+          ],
+          "restarts": 0,
+          "nll": 50.39597872973614,
+          "aic": 106.79195745947229,
+          "bic": 117.69632626898003
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.8285271001514047,
+          "boundary_parameters": [
+            "beta",
+            "gamma"
+          ],
+          "restarts": 0,
+          "nll": 49.68787072086941,
+          "aic": 105.37574144173882,
+          "bic": 116.28011025124657
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 2.303701699944213,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 50.24300236388686,
+          "aic": 106.48600472777372,
+          "bic": 117.39037353728146
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.899915764825286,
+          0.6292154462355275,
+          0.21907408307311188
+        ],
+        "estimated_active": [
+          9.85228026857353,
+          0.8091495968594418,
+          0.07636521482728623
+        ],
+        "parameter_error": [
+          4.952364503748244,
+          0.17993415062391427,
+          -0.14270886824582565
+        ],
+        "q_rmse": 0.06572022488707473,
+        "pe_rmse": 0.08772079184626574,
+        "probability_rmse": 0.03175743311635933
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C2_R1",
+      "generating_model": 5,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.6500997999683022,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 89.84259466056358,
+          "aic": 183.68518932112715,
+          "bic": 190.95476852746566
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.5639631999656558,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 89.84259466056363,
+          "aic": 185.68518932112727,
+          "bic": 196.58955813063503
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0601512000430375,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 82.8528377359298,
+          "aic": 171.7056754718596,
+          "bic": 182.61004428136735
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.0986765997949988,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 83.43134083616596,
+          "aic": 172.86268167233192,
+          "bic": 183.76705048183968
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.899915764825286,
+          0.6292154462355275,
+          0.21907408307311188
+        ],
+        "estimated_active": [
+          4.377838318477112,
+          0.4959602928910532,
+          0.2839066395383612
+        ],
+        "parameter_error": [
+          -0.5220774463481739,
+          -0.1332551533444743,
+          0.06483255646524932
+        ],
+        "q_rmse": 0.055515866876320534,
+        "pe_rmse": 0.07198538497900568,
+        "probability_rmse": 0.04493318750468759
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          4
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C2_R2",
+      "generating_model": 5,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.8692310999613255,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 91.07801071696801,
+          "aic": 186.15602143393602,
+          "bic": 193.42560064027452
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.8355403998866677,
+          "boundary_parameters": [
+            "kappa"
+          ],
+          "restarts": 0,
+          "nll": 91.07801071696804,
+          "aic": 188.15602143393608,
+          "bic": 199.06039024344383
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.9472207999788225,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 88.72920320180425,
+          "aic": 183.4584064036085,
+          "bic": 194.36277521311627
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.435631399974227,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 88.73280816762156,
+          "aic": 183.4656163352431,
+          "bic": 194.36998514475087
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.899915764825286,
+          0.6292154462355275,
+          0.21907408307311188
+        ],
+        "estimated_active": [
+          5.284478481231272,
+          0.6663264928008715,
+          0.12614676025022414
+        ],
+        "parameter_error": [
+          0.38456271640598594,
+          0.03711104656534403,
+          -0.09292732282288774
+        ],
+        "q_rmse": 0.022603409545527763,
+        "pe_rmse": 0.023924304817738322,
+        "probability_rmse": 0.02125777021266733
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          4
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C2_R3",
+      "generating_model": 5,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.9978706000838429,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 77.57528154426606,
+          "aic": 159.15056308853212,
+          "bic": 166.42014229487063
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.7967741000466049,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 76.58272228850791,
+          "aic": 159.16544457701582,
+          "bic": 170.06981338652358
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 1.2796786001417786,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 76.64245747438531,
+          "aic": 159.28491494877062,
+          "bic": 170.18928375827838
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.811651400057599,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 77.24401023162619,
+          "aic": 160.48802046325238,
+          "bic": 171.39238927276014
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.899915764825286,
+          0.6292154462355275,
+          0.21907408307311188
+        ],
+        "estimated_active": [
+          4.884031163626136,
+          0.6711570303896386,
+          0.10428504391649537
+        ],
+        "parameter_error": [
+          -0.015884601199149806,
+          0.04194158415411109,
+          -0.1147890391566165
+        ],
+        "q_rmse": 0.02268750642924625,
+        "pe_rmse": 0.026976625133230774,
+        "probability_rmse": 0.02419676523498488
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          1
+        ],
+        "bic": [
+          1
+        ]
+      }
+    },
+    {
+      "sequence": "G5_C2_R4",
+      "generating_model": 5,
+      "context": 2,
+      "replay_status": "passed",
+      "fits": [
+        {
+          "model": 1,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.5240231000352651,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 65.17751338077865,
+          "aic": 134.3550267615573,
+          "bic": 141.6246059678958
+        },
+        {
+          "model": 2,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.9980638001579791,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 64.71544631762569,
+          "aic": 135.43089263525138,
+          "bic": 146.33526144475914
+        },
+        {
+          "model": 4,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7049837000668049,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 61.121145085783915,
+          "aic": 128.24229017156784,
+          "bic": 139.14665898107557
+        },
+        {
+          "model": 5,
+          "status": "finite_diagnostics_passed",
+          "elapsed_seconds": 0.7257713999133557,
+          "boundary_parameters": [],
+          "restarts": 0,
+          "nll": 60.55434040996518,
+          "aic": 127.10868081993036,
+          "bic": 138.01304962943811
+        }
+      ],
+      "recovery": {
+        "true_active": [
+          4.899915764825286,
+          0.6292154462355275,
+          0.21907408307311188
+        ],
+        "estimated_active": [
+          5.814240863473701,
+          0.5777263926053576,
+          0.36494331211917136
+        ],
+        "parameter_error": [
+          0.9143250986484155,
+          -0.05148905363016987,
+          0.14586922904605948
+        ],
+        "q_rmse": 0.02593621421753536,
+        "pe_rmse": 0.031308560314321936,
+        "probability_rmse": 0.04008191068747975
+      },
+      "comparison_status": "evaluable",
+      "winners": {
+        "aic": [
+          5
+        ],
+        "bic": [
+          5
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": 199.6580749999266,
+  "previous_results_preserved_by_size_mtime": true,
+  "full_recovery_executed": false
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "Researcher-authorized restricted sub-s1 C2 reproduction; not final scientific adoption",
+  "assumptions": [
+    "Actions 1/2 are supplied anonymous option indices, not independently validated shape identities",
+    "All 280 trials per task kept in supplied order; no practice/missing-response/trial exclusion",
+    "C2 decay equation; O3 retained; no original saved fit used as ground truth",
+    "M3 actual fitting withheld; no intervals supplied to any fit"
+  ],
+  "versions": {
+    "python": "3.11.17",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "seeds": "20261111 + 10*model + context; same policy as synthetic validation",
+  "baseline_options": {
+    "maxiter": 10000,
+    "maxfun": 20000,
+    "ftol": 1e-10,
+    "gtol": 1e-06,
+    "eps": 1e-08,
+    "maxls": 20,
+    "maxcor": 10
+  },
+  "quality_policy": "Describe software success, independently checked NLL, bounds, gradients and finite feasible probes separately. Resolution is numeric, not a research standard. At most two limited restarts per model/context with observed descent.",
+  "input_sha256": {
+    "trials.tsv": "609f20677f387e3db60a8963cad183ffa3bb7b55ecacff347f6ecdd4586ddd61",
+    "linked_trials.tsv": "a820b502e9c38cbdb01fb7e2d1da3a525960dbe29b73e8a8e8365fe0b0fc81a2",
+    "code/Data/RevEx1_behavioralData.mat": "57eb6f320cf835000d7db27c8f429af6bf1fd2a63f325e32020c949fd10f9dba",
+    "code/Q_learning.m": "c34cd9ae66e933100579ee7d3a9b234a444963533d7e7467d3801fce6e984451",
+    "code/RevEx1_modelfit.m": "1f0db0b2a5320c9dbf80237e02788b90edb7004dac1aa2a4df7cc59340ef17e2"
+  },
+  "code_sha256_lf": {
+    "scripts/fit_sub_s1_trial.py": "664a86d1ff7414089c4b10aa7157e81c66ad58000b56679ff4902ef2ea80a125",
+    "scripts/fit_q_learning.py": "a6e47e397b2193abeef9e9f355ffe48a3d5b8341915c7ddf156c46dfcb414b03",
+    "scripts/q_learning.py": "f5d885c22cedc9f1fe82309d7fc2e6e6a32888e23530471002b5a1b49a78f5fd",
+    "scripts/validate_q_learning.py": "cbd5cdca681148a73da59445033efc3b4d0c0799706b8438eddbe6713205dd66"
+  },
+  "prior_partial_run": {
+    "path": "results/stage6-sub-s1-trial",
+    "failure": "Independent Decimal helper required integer indices; action representation corrected without value changes",
+    "baseline_reuse": "Only matching input and kernel/optimizer hashes; all old files preserved"
+  }
+}

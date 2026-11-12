@@ -4,6 +4,7 @@ Uses only the existing ICA preparation. Training holds are not trial exclusions.
 The one selected mask/seed/variant is not a final scientific ICA specification.
 """
 import argparse
+from backup_project import check_historical
 import csv
 import hashlib
 import json
@@ -161,14 +162,14 @@ def plots(ica,z,aux,selection,psd,f,stats,candidates,info,out,scored):
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--run',action='store_true',required=True);parser.parse_args()
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--run',action='store_true',required=True);parser.add_argument("--restore-manifest",type=Path);args=parser.parse_args()
     project=Path(__file__).resolve().parent.parent;base=project/'data/derivatives/sub-s1/preprocessing_trial_v1';out=base.parent/'ica_trial_v1'
     if out.exists():raise FileExistsError('Refusing to overwrite existing ICA trial directory')
     manifest=json.loads((base/'manifest.json').read_text(encoding='utf-8'));validation=json.loads((base/'validation.json').read_text(encoding='utf-8'));qc=json.loads((base/'qc_summary.json').read_text(encoding='utf-8'))
     assert validation['status']=='technical_checks_passed_only' and manifest['channels'][-2:]==['EOG1','EOG2']
     protected={str(p):[p.stat().st_size,p.stat().st_mtime_ns] for p in base.iterdir() if p.is_file()}
     original_stats=manifest['protected_input_stats']
-    assert all([Path(p).stat().st_size,Path(p).stat().st_mtime_ns]==v for p,v in original_stats.items())
+    check_historical(original_stats,project,args.restore_manifest)
     x=np.load(base/'ica_input.npy',mmap_mode='r');assert x.shape==(66,2351104) and x.dtype==np.float64
     selection,holds,counts=choose_training(base,manifest,qc)
     data=np.concatenate([x[:64,r['output_start']:r['output_stop']] for r in selection],axis=1)
@@ -224,7 +225,7 @@ def main():
     probe=np.array(data[:,:4096]);assert np.allclose(sources(loaded,probe),sources(ica,probe),rtol=1e-5,atol=1e-7)
     assert loaded.exclude==[] and ica.exclude==[]
     assert protected=={p:[Path(p).stat().st_size,Path(p).stat().st_mtime_ns] for p in protected}
-    assert all([Path(p).stat().st_size,Path(p).stat().st_mtime_ns]==v for p,v in original_stats.items())
+    check_historical(original_stats,project,args.restore_manifest)
     result=dict(rank=rank,n_components=ica.n_components_,mne_reported_n_iter=int(ica.n_iter_),
          actual_last_logged_step=last['step'],last_weight_change=last['weight_change'],weight_change_converged=converged,
          restarts=len(trace.restarts),finite_matrices=True,pca_variance_ratio=float(ica.pca_explained_variance_[0]/ica.pca_explained_variance_[62]),

@@ -1,5 +1,6 @@
 """Apply the four authorized ICA exclusions to a new analysis copy; retain every trial."""
 import argparse
+from backup_project import check_historical
 import hashlib
 import json
 from pathlib import Path
@@ -26,7 +27,8 @@ def digest(path):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--run',action='store_true',required=True)
-    parser.parse_args()
+    parser.add_argument("--restore-manifest",type=Path)
+    args=parser.parse_args()
     root=Path(__file__).resolve().parent.parent
     base=root/'data/derivatives/sub-s1/preprocessing_trial_v1'
     fit=base.parent/'ica_trial_v1'
@@ -36,7 +38,7 @@ def main():
     old=json.loads((base/'manifest.json').read_text())
     assert json.loads((base/'validation.json').read_text())['status']=='technical_checks_passed_only'
     protected=stats([p for folder in [base,fit,review] for p in folder.iterdir() if p.is_file()])
-    assert all([Path(p).stat().st_size,Path(p).stat().st_mtime_ns]==v for p,v in old['protected_input_stats'].items())
+    check_historical(old['protected_input_stats'],root,args.restore_manifest)
     model_hash=digest(fit/'trial-ica.fif')
     ica=mne.preprocessing.read_ica(fit/'trial-ica.fif',verbose='ERROR')
     assert ica.exclude==[] and ica.n_components_==63 and ica.ch_names==old['channels'][:64]
@@ -190,7 +192,7 @@ def main():
             assert np.array_equal(y[64:,a:a+16],x[64:,a:a+16])
     assert ica.exclude==[] and digest(fit/'trial-ica.fif')==model_hash
     assert protected==stats([Path(p) for p in protected])
-    assert all([Path(p).stat().st_size,Path(p).stat().st_mtime_ns]==v for p,v in old['protected_input_stats'].items())
+    check_historical(old['protected_input_stats'],root,args.restore_manifest)
     write_json(out/'comparison_summary.json',dict(regular_feedback=summary,transient=transient,temporal_hf_median_change_pct=hf_summary,
         known_transient_feedback=next(r for r in effect if r['group']=='known_transient'),
         context_max_abs_power_change_pct=max(abs(r[k]) for r in effect for k in ['context_before_change_pct','context_after_change_pct']),
