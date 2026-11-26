@@ -55,7 +55,7 @@ Each dated snapshot contains `backup_manifest.json` and these groups:
 
 | Group | Contents | Restore destination |
 | --- | --- | --- |
-| `01-eeg-derivatives` | All existing sub-s1 derivatives, saved ICA/review, epochs, FMtheta and linkage/QC | Original project-relative paths under the new project |
+| `01-eeg-derivatives` | Existing participant EEG derivatives under `data/derivatives/sub-*`, including ICA, epochs, FMtheta and linkage/QC | Original project-relative paths under the new project |
 | `02-modeling-results` | All Stage 6 results, including full/pilot details and initial partial-run evidence | Original `results/stage6-*/` paths |
 | `03-project-snapshot` | Tracked files and nonignored uncommitted code/docs not already in groups 01/02 | Original project-relative paths; compare with clone before restoring |
 
@@ -65,7 +65,11 @@ and hashes of selected original inputs. Commit IDs and hashes do not prove
 scientific validity or historical execution. Settings and seeds remain in the
 referenced research manifests rather than being duplicated here.
 
-To create another snapshot, use a **new nonexistent destination**:
+The current command creates a full snapshot at a new destination. Stage 7
+approves incremental backups for future implementation. Keep existing snapshots
+and their manifests available for restoration.
+
+To create a full snapshot, use a **new nonexistent destination**:
 
 ```bash
 uv run --locked python scripts/backup_project.py create \

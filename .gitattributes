@@ -1,0 +1,13 @@
+# Preserve checkpoint evidence and executed script bytes for SHA-256 verification.
+/results/stage7b-sub-s1-predictive-check/** -text whitespace=cr-at-eol
+/results/stage7c-sub-s2-*/** -text whitespace=cr-at-eol
+/scripts/assess_sub_s2_removal.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/check_cohort_epoch_geometry.py -text whitespace=cr-at-eol
+/scripts/check_sub_s1_predictions.py -text whitespace=cr-at-eol
+/scripts/check_sub_s2_ica_seed.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/diagnose_sub_s2_ica.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/fit_sub_s2_ica.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/inventory_cohort.py -text whitespace=cr-at-eol
+/scripts/review_sub_s2_training.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/run_sub_s2_eeg_pilot.py -text whitespace=cr-at-eol
+/scripts/validate_clean_epochs.py -text whitespace=cr-at-eol,-blank-at-eof

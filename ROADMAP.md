@@ -1,6 +1,6 @@
 # Research Roadmap
 
-Plan reviewed: 2026-11-11.
+Plan reviewed: 2026-11-18.
 
 ## Purpose and maintenance
 
@@ -18,7 +18,7 @@ Update status from actual evidence. Dependencies apply to the analysis being att
 | 4 | [Behavioral-data and EEG-event linkage](#4-behavioral-data-and-eeg-event-linkage) | Digital linkage verified for sub-s1; use-specific questions open |
 | 5 | [Single-participant EEG preprocessing and quality review](#5-single-participant-eeg-preprocessing-and-quality-review) | Limited completion: single-participant technical workflow verified; final scientific trial use/cohort readiness pending |
 | 6 | [Reinforcement-learning model fitting and validation](#6-reinforcement-learning-model-fitting-and-validation) | Limited completion: restricted fits and full synthetic recovery executed; scientific-use limits retained |
-| 7 | [Full-cohort core replication](#7-full-cohort-core-replication) | Not implemented or executed |
+| 7 | [Full-cohort core replication](#7-full-cohort-core-replication) | Inventory, feedback crosswalk and sub-s1 predictive check executed; scientific replication pending |
 | 8 | [Exploratory individual differences and interpretation](#8-exploratory-individual-differences-and-interpretation) | Not implemented or executed |
 
 ## 1. Repository and Python environment
@@ -118,7 +118,14 @@ These are the original eleven work units, distinct from the eight project milest
 
 **Completion criteria:** the actual cohort and retained-trial counts are justified; execution is reproducible from recorded inputs, environment, and settings; outputs and checks are linked to mapping rows; original-versus-reproduced estimates and methodological differences are reported with uncertainty and limitations. Do not require a matching p value or effect direction as a condition of an honest completed replication attempt. Claims cover only the analyses actually attempted and validated.
 
-**Current status:** not implemented or executed. Final EEG trial adjudication and original-method disposition (including O7/O8) are carried forward from Stage 5 as prerequisites for scientific EEG use in this milestone; Stage 5 remains limited completion. Cohort correspondence and validated model procedures remain required. See the [EEG/cohort handoff](docs/methods_mapping.md#independent-modeling-and-cohort-prerequisites) and [model implementation gates](docs/methods_mapping.md#rl-model-specification-and-implementation-gates).
+**Current status:** 7A inventory and digital feedback crosswalk assessed. The [cohort evidence](docs/methods_mapping.md#cohort-inventory-and-analysis-readiness) covers 26 recordings and 23 linked behavioral cells. Expectation correspondence depends on task order. The [sub-s1 predictive check](docs/methods_mapping.md#sub-s1-fitted-model-predictive-check) is complete within 7B. Cohort fitting and individual trial adjudication are pending. Stage 7D scientific analyses have yet to begin.
+
+| Work unit | Inputs and work | Deliverable and completion criterion |
+| --- | --- | --- |
+| 7A. Inventory and correspondence | Compare events, metadata and candidate MAT cells by content. | Reproducible participant/task/feedback references and field-specific holds. Inventory complete within this scope. |
+| 7B. Behavioral adequacy and fitting readiness | Use saved sub-s1 fits for a task-order-aware predictive check. Review anonymous action coding, model scope and optimizer-quality policy before cohort fitting. | Sub-s1 observed/simulated summaries executed. Review model use before approving cohort scope and quality-labeled, keyed fits. |
+| 7C. EEG extension and QC | Use 7A feedback coordinates and participant-specific channel, block, ICA and artifact evidence. | [Metadata/epoch geometry preflight and QC plan](docs/methods_mapping.md#cohort-eeg-preprocessing-and-qc-readiness) complete. [Sub-s2 pre-ICA pilot](docs/methods_mapping.md#sub-s2-pre-ica-pilot) complete, including sub-s1 and sub-s8 regressions. [Sub-s2 training-window review](docs/methods_mapping.md#sub-s2-ica-training-data-review) complete. [Sub-s2 trial Infomax and component diagnostics](docs/methods_mapping.md#sub-s2-trial-infomax-and-component-diagnostics) complete. [Seed stability and temporary removal assessment](docs/methods_mapping.md#sub-s2-seed-stability-and-temporary-removal-assessment) complete. [Approved sub-s2 cleaning, epoch QC and pointwise FMtheta](docs/methods_mapping.md#sub-s2-approved-ica-cleaning-feedback-epochs-and-pointwise-fmtheta) technically verified. [Common processing and support-specific trial-use policy](docs/methods_mapping.md#approved-cohort-eeg-processing-and-trial-use-policy) approved. Cohort execution and individual trial adjudication pending. |
+| 7D. Core replication | Use eligible within-participant behavioral and EEG measures; model and self-report regressions have separate input gates. | Report original-versus-reproduced contrasts and uncertainty with analysis-specific denominators and limitations. |
 
 ## 8. Exploratory individual differences and interpretation
 
@@ -132,6 +139,6 @@ These are the original eleven work units, distinct from the eight project milest
 
 ## Immediate next work and update rule
 
-Review Stage 6 completion using the [full recovery evidence](docs/methods_mapping.md#full-synthetic-recovery-and-declared-domain-regression): define supported parameter/model uses, retain quality-pending cases and decide necessary behavioral adequacy checks before scientific adoption. No additional optimizer search is automatic. M3 restrictions remain. Carry final EEG trial policy and O7/O8 into Stage 7 without further Stage 5 processing now.
+Review the executed 7B diagnostics before authorizing cohort fitting or model-based EEG predictors. Prepare the common driver and run the approved sub-s3 and sub-s8 batch through technical checks and initial ICA review. Use verified feedback coordinates and retain the unresolved sub-s8 pause mapping for consumers that need it. Obtain participant-specific removal approval before transfer. Hold self-report PE where rating provenance is unresolved. Stage 5 and Stage 6 retain limited completion.
 
 After each authorized work unit, record methods, executed checks and decisions in Methods Mapping, then update this roadmap's status and README's public instructions where affected.

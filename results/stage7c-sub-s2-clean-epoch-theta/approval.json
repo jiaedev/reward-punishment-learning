@@ -1,0 +1,26 @@
+{
+  "participant": "sub-s2",
+  "pilot": "results/stage7c-sub-s2-pilot",
+  "preparation": "data/derivatives/sub-s2/stage7c_pilot_v1",
+  "model": "data/derivatives/sub-s2/stage7c_ica_v1/trial-ica.fif",
+  "fit": "results/stage7c-sub-s2-ica",
+  "assessment": "results/stage7c-sub-s2-removal-assessment/temporary_effects",
+  "derivative": "data/derivatives/sub-s2/stage7c_clean_epoch_theta_v1",
+  "public": "results/stage7c-sub-s2-clean-epoch-theta",
+  "seed": 20261110,
+  "model_sha256": "518971e9eb254050a50ab135665a62f8d7a1e78819148823fb35ce9d7bff9a12",
+  "remove": [
+    19,
+    23,
+    47,
+    49
+  ],
+  "tail_review": [
+    {
+      "task": "PUN",
+      "trial": 212,
+      "event_output": 995484,
+      "reason": "Held common recording disturbance overlaps epoch tail in native data; maximum follows epoch. Etiology unresolved."
+    }
+  ]
+}

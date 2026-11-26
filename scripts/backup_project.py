@@ -56,12 +56,28 @@ def check_historical(stats,project,manifest_path=None):
         assert sha(target)==entry["sha256"],target
 
 
+def eeg_derivative_files(project):
+    '''Collect existing participant derivatives with project-relative paths intact.'''
+    cache_directories = {".venv", ".cache", "__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache"}
+    temporary_suffixes = {".pyc", ".pyo", ".tmp", ".temp"}
+
+    return sorted(
+        path
+        for participant in (project / "data/derivatives").glob("sub-*")
+        if participant.is_dir()
+        for path in participant.rglob("*")
+        if path.is_file()
+        and cache_directories.isdisjoint(path.relative_to(participant).parts[:-1])
+        and path.suffix.lower() not in temporary_suffixes
+    )
+
+
 def create(destination):
     destination=destination.resolve()
     if destination.is_relative_to(ROOT):raise ValueError("Backup must be outside repository")
     if destination.exists():raise FileExistsError(destination)
     groups={g:[] for g in GROUPS}
-    groups[GROUPS[0]]=[p for p in (ROOT/"data/derivatives/sub-s1").rglob("*") if p.is_file()]
+    groups[GROUPS[0]]=eeg_derivative_files(ROOT)
     groups[GROUPS[1]]=[p for folder in (ROOT/"results").glob("stage6-*") for p in folder.rglob("*") if p.is_file()]
     existing=set(groups[GROUPS[0]]+groups[GROUPS[1]])
     candidates=git("ls-files","-z").split("\0")+git("ls-files","--others","--exclude-standard","-z").split("\0")

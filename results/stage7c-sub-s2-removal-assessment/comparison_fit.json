@@ -1,0 +1,24 @@
+{
+  "seed": 20261111,
+  "training_sha256": "79e3eece1c1c0b7d86a898d6be3c216900ae14e3f48c9ef6a7556ae7927dedc6",
+  "settings_sha256": "e228fcf9300dc8bd600d46ded2efd175ac6bc3b415ff0f975e0e8383d5b46423",
+  "model_sha256": "d17d78eca023d74b5653e7aff78fca9f031fb9bfb8c5f7654e403be6dcffa027",
+  "seconds": 98.86893360014074,
+  "last": {
+    "step": 219,
+    "learning_rate": 8.915325691581325e-10,
+    "weight_change": 9.710091881842095e-13,
+    "angle_deg": 53.33999806677806
+  },
+  "logged_steps": 221,
+  "restarts": [
+    "... lowering learning rate to 0.00108613\n... re-starting...",
+    "... lowering learning rate to 0.000977521\n... re-starting...",
+    "... lowering learning rate to 0.000879769\n... re-starting..."
+  ],
+  "n_iter": 500,
+  "converged": true,
+  "mne_version": "1.13.2",
+  "infomax_implementation": "C:\\repository\\reward-punishment-learning\\.venv\\Lib\\site-packages\\mne\\preprocessing\\infomax_.py",
+  "training_check": true
+}

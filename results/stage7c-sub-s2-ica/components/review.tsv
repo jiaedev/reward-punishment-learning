@@ -1,0 +1,64 @@
+component	review	rationale
+IC00	defer	Anterior slow activity with 0.13 theta power fraction; eye movements and mixed neural activity remain plausible. Auxiliary peaks provide weak timing support.
+IC01	defer	Anterior slow activity with 0.11 theta power fraction; eye movements and mixed neural activity remain plausible. Auxiliary peaks provide weak timing support.
+IC02	retain provisionally	Map peaks at T7; theta fraction 0.16, fast fraction 0.09. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC03	retain provisionally	Map peaks at Fp2; theta fraction 0.20, fast fraction 0.13. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC04	retain provisionally	Map peaks at POz; theta fraction 0.20, fast fraction 0.05. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC05	retain provisionally	Map peaks at Pz; theta fraction 0.24, fast fraction 0.06. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC06	retain provisionally	Map peaks at P3; theta fraction 0.21, fast fraction 0.05. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC07	defer	Localized CP5 maximum (single-channel map share 0.96); the time course and spectrum do not resolve contact vs mixed signal.
+IC08	retain provisionally	Map peaks at PO8; theta fraction 0.13, fast fraction 0.09. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC09	defer	Regional or focal map peaking at AF8 and fast power fraction 0.39; inspect bursts and electrode specificity before widening the priority comparison.
+IC10	defer	Recurrent sharp source deflections track both auxiliary peaks; posterior Iz maximum and unknown wiring prevent ocular or cardiac attribution.
+IC11	retain provisionally	Map peaks at P10; theta fraction 0.16, fast fraction 0.16. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC12	defer	Auxiliary association with a mixed spatial pattern (peak Fp2); signed correlation and event-aligned contrast alone cannot identify its source.
+IC13	defer	Regional or focal map peaking at Fp2 and fast power fraction 0.39; inspect bursts and electrode specificity before widening the priority comparison.
+IC14	retain provisionally	Map peaks at F3; theta fraction 0.13, fast fraction 0.22. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC15	defer	Regional or focal map peaking at AF7 and fast power fraction 0.37; inspect bursts and electrode specificity before widening the priority comparison.
+IC16	defer	Localized C1 maximum (single-channel map share 0.93); the time course and spectrum do not resolve contact vs mixed signal.
+IC17	defer	Auxiliary association with a mixed spatial pattern (peak PO7); signed correlation and event-aligned contrast alone cannot identify its source.
+IC18	defer	Localized Oz maximum (single-channel map share 0.98); the time course and spectrum do not resolve contact vs mixed signal.
+IC19	priority removal review	Focal lateral map peaking at F8, fast training waveform and broad high-frequency power (0.59); muscle/electrode contributions remain unresolved.
+IC20	retain provisionally	Map peaks at F8; theta fraction 0.10, fast fraction 0.17. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC21	retain provisionally	Map peaks at P10; theta fraction 0.15, fast fraction 0.15. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC22	defer	Regional or focal map peaking at F7 and fast power fraction 0.29; inspect bursts and electrode specificity before widening the priority comparison.
+IC23	priority removal review	Focal lateral map peaking at FC5, fast training waveform and broad high-frequency power (0.60); muscle/electrode contributions remain unresolved.
+IC24	defer	Regional or focal map peaking at F4 and fast power fraction 0.37; inspect bursts and electrode specificity before widening the priority comparison.
+IC25	retain provisionally	Map peaks at P7; theta fraction 0.15, fast fraction 0.13. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC26	retain provisionally	Map peaks at CP4; theta fraction 0.21, fast fraction 0.10. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC27	defer	Regional or focal map peaking at F5 and fast power fraction 0.44; inspect bursts and electrode specificity before widening the priority comparison.
+IC28	defer	Localized P9 maximum (single-channel map share 0.71); the time course and spectrum do not resolve contact vs mixed signal.
+IC29	retain provisionally	Map peaks at Fp2; theta fraction 0.12, fast fraction 0.14. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC30	retain provisionally	Map peaks at AF8; theta fraction 0.12, fast fraction 0.23. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC31	defer	Regional or focal map peaking at F6 and fast power fraction 0.40; inspect bursts and electrode specificity before widening the priority comparison.
+IC32	retain provisionally	Map peaks at CP3; theta fraction 0.12, fast fraction 0.17. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC33	defer	Regional or focal map peaking at FT7 and fast power fraction 0.31; inspect bursts and electrode specificity before widening the priority comparison.
+IC34	retain provisionally	Map peaks at Fp2; theta fraction 0.10, fast fraction 0.26. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC35	retain provisionally	Map peaks at FC3; theta fraction 0.13, fast fraction 0.26. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC36	retain provisionally	Map peaks at C4; theta fraction 0.10, fast fraction 0.31. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC37	retain provisionally	Map peaks at AF8; theta fraction 0.12, fast fraction 0.21. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC38	defer	Regional or focal map peaking at Fpz and fast power fraction 0.46; inspect bursts and electrode specificity before widening the priority comparison.
+IC39	retain provisionally	Map peaks at FC4; theta fraction 0.16, fast fraction 0.18. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC40	defer	Regional or focal map peaking at AF4 and fast power fraction 0.48; inspect bursts and electrode specificity before widening the priority comparison.
+IC41	retain provisionally	Map peaks at AF7; theta fraction 0.09, fast fraction 0.20. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC42	defer	Regional or focal map peaking at Fp1 and fast power fraction 0.36; inspect bursts and electrode specificity before widening the priority comparison.
+IC43	defer	Localized P5 maximum (single-channel map share 0.54); the time course and spectrum do not resolve contact vs mixed signal.
+IC44	defer	Regional or focal map peaking at P10 and fast power fraction 0.43; inspect bursts and electrode specificity before widening the priority comparison.
+IC45	retain provisionally	Map peaks at AF8; theta fraction 0.11, fast fraction 0.24. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC46	retain provisionally	Map peaks at FCz; theta fraction 0.14, fast fraction 0.17. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC47	priority removal review	Focal lateral map peaking at T8, fast training waveform and broad high-frequency power (0.46); muscle/electrode contributions remain unresolved.
+IC48	defer	Localized O1 maximum (single-channel map share 0.86); the time course and spectrum do not resolve contact vs mixed signal.
+IC49	priority removal review	Focal lateral map peaking at FC6, fast training waveform and broad high-frequency power (0.51); muscle/electrode contributions remain unresolved.
+IC50	retain provisionally	Map peaks at C3; theta fraction 0.16, fast fraction 0.11. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC51	defer	Localized C6 maximum (single-channel map share 0.60); the time course and spectrum do not resolve contact vs mixed signal.
+IC52	retain provisionally	Map peaks at C5; theta fraction 0.09, fast fraction 0.31. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC53	defer	Auxiliary association with a mixed spatial pattern (peak P6); signed correlation and event-aligned contrast alone cannot identify its source.
+IC54	retain provisionally	Map peaks at POz; theta fraction 0.11, fast fraction 0.17. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC55	defer	Regional or focal map peaking at TP7 and fast power fraction 0.37; inspect bursts and electrode specificity before widening the priority comparison.
+IC56	defer	Localized CP6 maximum (single-channel map share 0.77); the time course and spectrum do not resolve contact vs mixed signal.
+IC57	retain provisionally	Map peaks at FC1; theta fraction 0.12, fast fraction 0.19. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC58	defer	Regional or focal map peaking at P8 and fast power fraction 0.37; inspect bursts and electrode specificity before widening the priority comparison.
+IC59	retain provisionally	Map peaks at P3; theta fraction 0.13, fast fraction 0.13. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC60	retain provisionally	Map peaks at CP3; theta fraction 0.12, fast fraction 0.22. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC61	retain provisionally	Map peaks at PO3; theta fraction 0.11, fast fraction 0.22. Current spatial, spectral and timing evidence gives insufficient justification for subtraction.
+IC62	defer	Localized CP2 maximum (single-channel map share 0.59); the time course and spectrum do not resolve contact vs mixed signal.
