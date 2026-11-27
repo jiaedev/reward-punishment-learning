@@ -1,0 +1,21 @@
+{
+  "participant": "sub-s26",
+  "archive_trials": 560,
+  "files": 10,
+  "bytes": 2050225029,
+  "manifest_sha256": "83d68cac9a3d5162b6adeec4cf080f70da3b2cd6b2f472566e86a8ca45ddba5a",
+  "endpoint_review_sha256": "74203d3c664104e389d4f5c70de5ff431a058c25b478ad427f9e7bf2ad6e70b4",
+  "checks": [
+    "approval and comparative hashes",
+    "saved array hashes, shapes and axes",
+    "native source stat and small hashes",
+    "auxiliary samples",
+    "feedback centers",
+    "masked rejoin keys",
+    "power ratio recalculation",
+    "held step",
+    "backup collection"
+  ],
+  "max_power_ratio_error_db": 0.0,
+  "trial_decisions": 0
+}

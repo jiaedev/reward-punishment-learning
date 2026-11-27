@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "last": {
+    "step": 198,
+    "learning_rate": 7.221413810180874e-10,
+    "weight_change": 9.293828008589255e-13,
+    "angle_deg": 54.85340055211343
+  },
+  "weight_change_converged": true,
+  "fit_seconds": 97.32184779993258,
+  "restarts": 5,
+  "reported_n_iter": 500,
+  "probes": {
+    "training": {
+      "reconstruction_max_abs_v": 7.047314121155779e-19,
+      "reload_relative_max_error": 0.0
+    },
+    "held_0": {
+      "reconstruction_max_abs_v": 1.3552527156068805e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_1": {
+      "reconstruction_max_abs_v": 6.420509740187597e-19,
+      "reload_relative_max_error": 0.0
+    },
+    "held_2": {
+      "reconstruction_max_abs_v": 1.1384122811097797e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_3": {
+      "reconstruction_max_abs_v": 9.75781955236954e-19,
+      "reload_relative_max_error": 0.0
+    },
+    "held_4": {
+      "reconstruction_max_abs_v": 9.385125055577648e-19,
+      "reload_relative_max_error": 0.0
+    }
+  },
+  "model_sha256": "897f6b875356acb52fd5adbd90015b19dd020f6eef321fc6356d006c40274df6",
+  "exclusions": []
+}

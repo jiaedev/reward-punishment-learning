@@ -1,0 +1,10 @@
+{
+  "sub-s3": {
+    "derivative": "data/derivatives/sub-s3/stage7c_batch_v1",
+    "public": "results/stage7c-first-batch/sub-s3"
+  },
+  "sub-s8": {
+    "derivative": "data/derivatives/sub-s8/stage7c_batch_v1",
+    "public": "results/stage7c-first-batch/sub-s8"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "participant": "sub-s11",
+  "candidates": [
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    15,
+    28
+  ],
+  "rationale": {
+    "2": "F6 lateral topography and sustained broadband fast activity.",
+    "3": "Focal FC6 loading and sustained broadband activity.",
+    "5": "Highly localized FC5 map and broadband burst train.",
+    "6": "F5-centered lateral map and repeated broadband fast activity.",
+    "8": "T7-centered temporal map and fast bursts with broad spectral support.",
+    "9": "T8-centered temporal map and recurring broadband bursts.",
+    "15": "Focal FT8 map and sustained broadband fast activity.",
+    "28": "Focal TP8 map and recurring bursts of broadband activity."
+  },
+  "reason": "",
+  "model_sha256": "35d055d7f38cafdc12c0df2323b79fc87a9583e7312d9f892de35a6772fb657e"
+}

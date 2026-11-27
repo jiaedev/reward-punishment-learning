@@ -1,0 +1,47 @@
+{
+  "status": "complete_endpoint_decisions_pending",
+  "participants": [
+    {
+      "participant": "sub-s4",
+      "validated_post_ica": "results/stage7c-batch-2/sub-s4/endpoint_qc",
+      "completed_endpoint_review": "results/stage7c-batch-2/sub-s4/endpoint_qc",
+      "retained_trials": 560,
+      "exact_prior_fmtheta_match": true,
+      "files_and_axes_verified": true,
+      "grouped_mask_and_local_key_verified": true,
+      "derivative_bytes": 2116181971,
+      "derivative_file_count": 10,
+      "backup_discovery_verified": true,
+      "earlier_partial_review_retained": false
+    },
+    {
+      "participant": "sub-s11",
+      "validated_post_ica": "results/stage7c-batch-2/sub-s11/endpoint_qc",
+      "completed_endpoint_review": "results/stage7c-batch-2/sub-s11/endpoint_qc/review-complete",
+      "retained_trials": 560,
+      "exact_prior_fmtheta_match": true,
+      "files_and_axes_verified": true,
+      "grouped_mask_and_local_key_verified": true,
+      "derivative_bytes": 1998603241,
+      "derivative_file_count": 11,
+      "backup_discovery_verified": true,
+      "earlier_partial_review_retained": true
+    },
+    {
+      "participant": "sub-s22",
+      "validated_post_ica": "results/stage7c-batch-2/sub-s22/endpoint_qc",
+      "completed_endpoint_review": "results/stage7c-batch-2/sub-s22/endpoint_qc/review-complete",
+      "retained_trials": 560,
+      "exact_prior_fmtheta_match": true,
+      "files_and_axes_verified": true,
+      "grouped_mask_and_local_key_verified": true,
+      "derivative_bytes": 2155397294,
+      "derivative_file_count": 11,
+      "backup_discovery_verified": true,
+      "earlier_partial_review_retained": true
+    }
+  ],
+  "total_derivative_bytes": 6270182506,
+  "recovery": "Two endpoint-only reruns used review-complete after fixing NumPy integer JSON encoding. Partial review artifacts are retained and superseded.",
+  "final_trial_exclusions": []
+}

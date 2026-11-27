@@ -1,0 +1,39 @@
+{
+  "participant": "sub-s16",
+  "candidates": [
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    24,
+    30,
+    34
+  ],
+  "rationale": {
+    "5": "Focal C5 dipole with repeated sharp fast deflections and little theta.",
+    "6": "Focal FC5 dipole and dense broadband activity across the displayed window.",
+    "7": "Focal right TP8 projection with intermittent rapid bursts and low theta.",
+    "9": "Focal left FT7 projection with a conspicuous short burst and weak auxiliary alignment. Assess its broader power contribution.",
+    "11": "Focal F6 projection with a strong fast burst and minimal theta.",
+    "12": "Focal right FC6 dipole with repeated sharp fast activity.",
+    "14": "Highly focal left T7 map with sustained rapid activity and little theta.",
+    "15": "Focal CP5 dipole and repeated rapid deflections with little theta. Low-frequency auxiliary coupling does not assign a source.",
+    "16": "Focal left lateral C3 dipole with frequent repeated fast deflections.",
+    "17": "Focal AF8 map with a pronounced fast burst and limited auxiliary alignment.",
+    "18": "Highly focal right T8 projection with persistent fast activity and minimal theta.",
+    "20": "Highly focal TP7 projection with dense fast deflections and a broadband spectrum.",
+    "24": "Focal right C6 dipole with an isolated rapid burst and a fast-dominated spectrum.",
+    "30": "Focal right posterior PO8 map with abrupt fast events and minimal theta.",
+    "34": "Focal right posterior-lateral CP6 dipole with sustained rapid activity and little theta."
+  },
+  "reason": "",
+  "model_sha256": "6e18e2a73c01d178cf60f60cd2f143917c3fb1934a08b24cb65e8dd60acc2663"
+}

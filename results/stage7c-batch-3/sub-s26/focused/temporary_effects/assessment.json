@@ -1,0 +1,151 @@
+{
+  "effects": {
+    "joint": {
+      "delta_db": {
+        "mean": 0.0106585316521979,
+        "median": 0.010024511856093432,
+        "q05": -0.5141216380099547,
+        "q95": 0.5313423276597634,
+        "min": -1.0335843170065848,
+        "max": 1.0357191440985893
+      },
+      "median_abs_delta_db": 0.20678277054590488,
+      "p95_abs_delta_db": 0.6267781012682778,
+      "abs_delta_over_1db_descriptive": 2,
+      "roi_power_pct": {
+        "mean": -0.9353014848100195,
+        "median": -0.7534122672668786,
+        "q05": -7.85133901331145,
+        "q95": 5.136692486708324,
+        "min": -15.791366843933963,
+        "max": 10.448421923589502
+      },
+      "baseline_power_pct": {
+        "mean": -1.1954519258124323,
+        "median": -1.3411825046679093,
+        "q05": -7.974622311042823,
+        "q95": 5.9153516776887285,
+        "min": -15.118890538380626,
+        "max": 18.417302290452643
+      },
+      "pooled_lateral_hf_pct": -27.44819006588498,
+      "target_channel_hf_pct": {
+        "TP7": -91.4131781403303,
+        "AF7": -66.31958626647835,
+        "F5": -83.64059579642974,
+        "AF4": -46.97248940595404,
+        "C5": -67.97834948571187
+      },
+      "roi_welch_theta_pct": -0.763292875813204,
+      "extreme_trials": [
+        {
+          "task": "REW",
+          "trial": 66,
+          "delta_db": 1.0357191440985893,
+          "post_log_change": 0.2088054553338452,
+          "base_log_change": -0.8269136887647477
+        },
+        {
+          "task": "REW",
+          "trial": 136,
+          "delta_db": -1.0335843170065848,
+          "post_log_change": -0.9271941475287804,
+          "base_log_change": 0.10639016947779112
+        },
+        {
+          "task": "PUN",
+          "trial": 185,
+          "delta_db": -0.9918420506581558,
+          "post_log_change": -0.016472749738667858,
+          "base_log_change": 0.9753693009194677
+        },
+        {
+          "task": "PUN",
+          "trial": 249,
+          "delta_db": -0.9275994038334066,
+          "post_log_change": -0.22388311911130643,
+          "base_log_change": 0.7037162847221197
+        },
+        {
+          "task": "PUN",
+          "trial": 276,
+          "delta_db": 0.8625595999621698,
+          "post_log_change": 0.15546294549878326,
+          "base_log_change": -0.7070966544633848
+        }
+      ]
+    }
+  },
+  "held_burst": {},
+  "pun212": {},
+  "late_77_samples_zero_probe_delta_db": {},
+  "api_max_abs_error_v": 6.572975670693371e-19,
+  "model_sha256": "7baf1e9d71118480d3d5e176a2a4df57ef35180efc96cd4b3380a7b3235015d2",
+  "removed_components": [
+    14,
+    16,
+    20,
+    24,
+    32,
+    36
+  ],
+  "script_sha256": "673b3e26f500837272d9aa6f860fc73bd206f2eabc7edb0f07ad4afc0d37e259",
+  "input_file_size_bytes": 1241653376,
+  "input_mtime_ns": 1795673941302154800,
+  "source_coordinates_sha256": "6f884f62bf4c4c0fd88b1dc3fdc66099b0128d3b432aeb3eaf1ebaf50e33c022",
+  "wavelet_frequencies": [
+    4.18,
+    4.4,
+    4.62,
+    4.84,
+    5.06,
+    5.28,
+    5.5,
+    5.72,
+    5.94,
+    6.16,
+    6.38,
+    6.6,
+    6.82,
+    7.04,
+    7.26,
+    7.48,
+    7.7,
+    7.92
+  ],
+  "roi": [
+    "Fz",
+    "F1",
+    "F2",
+    "FCz",
+    "FC1",
+    "FC2"
+  ],
+  "lateral": [
+    "F8",
+    "FC5",
+    "T8",
+    "FC6",
+    "FT7",
+    "FT8",
+    "T7",
+    "TP7",
+    "TP8"
+  ],
+  "signal_units": "reader-scaled; acquisition calibration unknown",
+  "welch": "2 s Hann, 50% overlap, mean over all complete feedback epochs; fast = 30-45 plus 55-90 Hz",
+  "power_pct": "Percent change in arithmetic mean Morlet power per trial; FMtheta uses mean log-ratio over channels, bins and ROI times.",
+  "taper": "20 samples per edge; 52-sample time-domain baseline; 7 cycles; implicit zero extension",
+  "power_baseline_indices_inclusive": [
+    615,
+    665
+  ],
+  "roi_indices_inclusive": [
+    896,
+    1024
+  ],
+  "max_wavelet_half_samples": 682,
+  "all_trials": 560,
+  "persisted_cleaned_data": false,
+  "final_exclusions": []
+}

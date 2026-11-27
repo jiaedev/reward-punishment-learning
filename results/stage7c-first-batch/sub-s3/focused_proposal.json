@@ -1,0 +1,11 @@
+{
+  "participant": "sub-s3",
+  "candidates": [
+    10,
+    19,
+    30,
+    43
+  ],
+  "reason": "Defer IC09 and IC21 after PUN 169 baseline sensitivity; examine the remaining four jointly.",
+  "model_sha256": "19a6b04f9af76756fe8d095b22f4539a3f39fb6e3360a58bdc2a813b4a0ae35c"
+}

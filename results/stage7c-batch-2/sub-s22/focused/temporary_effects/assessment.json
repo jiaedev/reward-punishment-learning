@@ -1,0 +1,152 @@
+{
+  "effects": {
+    "joint": {
+      "delta_db": {
+        "mean": 0.034555891944427,
+        "median": 0.03489684262052484,
+        "q05": -0.23279901817400275,
+        "q95": 0.30673085627785945,
+        "min": -0.4564031486713045,
+        "max": 0.5683859723718747
+      },
+      "median_abs_delta_db": 0.10788008081645906,
+      "p95_abs_delta_db": 0.34349048333053617,
+      "abs_delta_over_1db_descriptive": 0,
+      "roi_power_pct": {
+        "mean": 0.089137915347838,
+        "median": 0.21106695777856066,
+        "q05": -3.597723040714487,
+        "q95": 3.361073381803266,
+        "min": -7.42619846910908,
+        "max": 6.516942161809025
+      },
+      "baseline_power_pct": {
+        "mean": -0.5635351388205198,
+        "median": -0.4503280686251665,
+        "q05": -4.372445923465888,
+        "q95": 2.94972746543995,
+        "min": -7.898163726376706,
+        "max": 7.757951517753625
+      },
+      "pooled_lateral_hf_pct": -67.99354194050082,
+      "target_channel_hf_pct": {
+        "T8": -92.63536273930096,
+        "T7": -81.68680425462661,
+        "TP7": -86.4091753582771,
+        "F8": -60.22544184115692,
+        "FT8": -63.78514778738757,
+        "FC6": -72.63248402034021
+      },
+      "roi_welch_theta_pct": -0.08980172489408966,
+      "extreme_trials": [
+        {
+          "task": "PUN",
+          "trial": 232,
+          "delta_db": 0.5683859723718747,
+          "post_log_change": 0.16612285377536296,
+          "base_log_change": -0.4022631185964798
+        },
+        {
+          "task": "PUN",
+          "trial": 80,
+          "delta_db": 0.5567580687898597,
+          "post_log_change": 0.25203054750615195,
+          "base_log_change": -0.30472752128369507
+        },
+        {
+          "task": "REW",
+          "trial": 116,
+          "delta_db": 0.537125893279609,
+          "post_log_change": 0.0762741467222412,
+          "base_log_change": -0.4608517465573527
+        },
+        {
+          "task": "PUN",
+          "trial": 146,
+          "delta_db": 0.49280009491927945,
+          "post_log_change": 0.09874409801177819,
+          "base_log_change": -0.3940559969074968
+        },
+        {
+          "task": "REW",
+          "trial": 153,
+          "delta_db": 0.49094846003807424,
+          "post_log_change": 0.24397018907990287,
+          "base_log_change": -0.24697827095820912
+        }
+      ]
+    }
+  },
+  "held_burst": {},
+  "pun212": {},
+  "late_77_samples_zero_probe_delta_db": {},
+  "api_max_abs_error_v": 5.692061405548898e-19,
+  "model_sha256": "bf64c27cb29308eb5969f9386ba7d10bd14ba1e217082b6d1cf118dd2b4b1640",
+  "removed_components": [
+    7,
+    11,
+    16,
+    20,
+    23,
+    33
+  ],
+  "script_sha256": "673b3e26f500837272d9aa6f860fc73bd206f2eabc7edb0f07ad4afc0d37e259",
+  "input_file_size_bytes": 1346814080,
+  "input_mtime_ns": 1795671915426548800,
+  "source_coordinates_sha256": "0e8b85e971ace256e31a8fe58d9a6d899249783d4e1ce730a49f2e4b8af056c9",
+  "wavelet_frequencies": [
+    4.18,
+    4.4,
+    4.62,
+    4.84,
+    5.06,
+    5.28,
+    5.5,
+    5.72,
+    5.94,
+    6.16,
+    6.38,
+    6.6,
+    6.82,
+    7.04,
+    7.26,
+    7.48,
+    7.7,
+    7.92
+  ],
+  "roi": [
+    "Fz",
+    "F1",
+    "F2",
+    "FCz",
+    "FC1",
+    "FC2"
+  ],
+  "lateral": [
+    "F8",
+    "FC5",
+    "T8",
+    "FC6",
+    "FT7",
+    "FT8",
+    "T7",
+    "TP7",
+    "TP8"
+  ],
+  "signal_units": "reader-scaled; acquisition calibration unknown",
+  "welch": "2 s Hann, 50% overlap, mean over all complete feedback epochs; fast = 30-45 plus 55-90 Hz",
+  "power_pct": "Percent change in arithmetic mean Morlet power per trial; FMtheta uses mean log-ratio over channels, bins and ROI times.",
+  "taper": "20 samples per edge; 52-sample time-domain baseline; 7 cycles; implicit zero extension",
+  "power_baseline_indices_inclusive": [
+    615,
+    665
+  ],
+  "roi_indices_inclusive": [
+    896,
+    1024
+  ],
+  "max_wavelet_half_samples": 682,
+  "all_trials": 560,
+  "persisted_cleaned_data": false,
+  "final_exclusions": []
+}

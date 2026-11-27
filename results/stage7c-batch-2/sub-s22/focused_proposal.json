@@ -1,0 +1,21 @@
+{
+  "participant": "sub-s22",
+  "candidates": [
+    7,
+    11,
+    16,
+    20,
+    23,
+    33
+  ],
+  "rationale": {
+    "7": "Highly focal T8 map with repeated narrow spikes and broadband spectral excess.",
+    "11": "Lateral T7 map and intermittent fast activity with broad spectral content.",
+    "16": "Focal TP7 map with repeating narrow spikes and broad fast power.",
+    "20": "F8-centered lateral map and repeated stereotyped spikes with broad spectral power.",
+    "23": "Focal FT8 map and repeated sharp broadband deflections.",
+    "33": "Focal FC6 loading and broadband fast activity."
+  },
+  "reason": "Defer anterior IC00 after pronounced within-trial baseline/ROI changes and weak aggregate lateral benefit. Compare the six focal fast components jointly.",
+  "model_sha256": "bf64c27cb29308eb5969f9386ba7d10bd14ba1e217082b6d1cf118dd2b4b1640"
+}

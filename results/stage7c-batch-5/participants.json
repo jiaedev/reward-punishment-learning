@@ -1,0 +1,18 @@
+{
+  "sub-s12": {
+    "derivative": "data/derivatives/sub-s12/stage7c_batch_v5",
+    "public": "results/stage7c-batch-5/sub-s12"
+  },
+  "sub-s15": {
+    "derivative": "data/derivatives/sub-s15/stage7c_batch_v5",
+    "public": "results/stage7c-batch-5/sub-s15"
+  },
+  "sub-s16": {
+    "derivative": "data/derivatives/sub-s16/stage7c_batch_v5",
+    "public": "results/stage7c-batch-5/sub-s16"
+  },
+  "sub-s23": {
+    "derivative": "data/derivatives/sub-s23/stage7c_batch_v5",
+    "public": "results/stage7c-batch-5/sub-s23"
+  }
+}

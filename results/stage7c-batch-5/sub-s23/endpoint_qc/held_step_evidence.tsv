@@ -1,0 +1,2 @@
+task	trial	dominant_step_output	feedback_offset_s	block	channel	input_step_uveq	residual_step_uveq	overlaps_early_envelope	overlaps_display_envelope	overlaps_epoch
+		10054		1	P9	241.5232329611091	3.209713456484405	False	False	False

@@ -1,0 +1,38 @@
+{
+  "participant": "sub-s19",
+  "model": "data/derivatives/sub-s19/stage7c_batch_v3/ica/trial-ica.fif",
+  "model_sha256": "013d3f3d7218a16bccc928869e13e7015688392ec56a7f4fa8f4508fb10ab241",
+  "seed": 20261110,
+  "remove": [
+    30,
+    36,
+    40,
+    42,
+    45,
+    47,
+    53,
+    54
+  ],
+  "additional_reviewed_components_retained": [],
+  "derivative": "data/derivatives/sub-s19/stage7c_batch_v3/post_ica",
+  "public": "results/stage7c-batch-3/sub-s19/endpoint_qc",
+  "pilot": "results/stage7c-batch-3/sub-s19/prepare",
+  "fit": "results/stage7c-batch-3/sub-s19/ica",
+  "preparation": "data/derivatives/sub-s19/stage7c_batch_v3/prepare",
+  "assessment": "results/stage7c-batch-3/sub-s19/temporary_effects",
+  "assessment_sha256": "8e846b2503a0503811a86c58f24b5d9ff53dca5f00b2a38b8fc009e90d5ec29e",
+  "decision_basis": "Researcher approved only the listed components after participant-specific diagnostic review. Source physiology remains unresolved.",
+  "residual_qc_limit": "Residual sharp activity requires endpoint review.",
+  "tail_review": [],
+  "context_review": [
+    {
+      "task": "PUN",
+      "trial": 164
+    },
+    {
+      "task": "PUN",
+      "trial": 25
+    }
+  ],
+  "trial_status": "All archived; endpoint decisions pending"
+}

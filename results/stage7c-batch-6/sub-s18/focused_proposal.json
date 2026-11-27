@@ -1,0 +1,31 @@
+{
+  "participant": "sub-s18",
+  "candidates": [
+    1,
+    3,
+    4,
+    6,
+    8,
+    11,
+    12,
+    14,
+    17,
+    38,
+    45
+  ],
+  "rationale": {
+    "1": "Highly focal AF8 component with sustained fast activity and weak auxiliary alignment.",
+    "3": "Focal left T7 map and dense repeated fast deflections.",
+    "4": "Focal F6 dipole with sustained rapid fluctuations and negligible theta.",
+    "6": "Focal F8 dipole with repeated fast activity across the trace.",
+    "8": "Focal AF4 dipole with dense rapid deflections; inspect preservation of nearby theta.",
+    "11": "Focal T8 map with recurrent broadband fast activity.",
+    "12": "Focal left FT7 projection, repeated abrupt fast fluctuations and little theta.",
+    "14": "Focal right FC6 map with intermittent broadband bursts.",
+    "17": "Focal FC5 map and recurrent rapid deflections with negligible theta.",
+    "38": "Focal lateral C5 dipole with repeated fast activity.",
+    "45": "Focal P7 map with intermittent sharp deflections and high fast-power fraction."
+  },
+  "reason": "Retain IC09, IC18, IC21 and IC23 in a focused comparison. IC21 and IC18 heavily contribute to the REW 181 ROI/baseline shift, with an anterior projection. IC09 contributes a substantial baseline increase on PUN 260. IC23 produces sizeable baseline and ROI shifts and comparatively weak local benefit at T7 alongside IC03. This comparison checks the remaining sources as one joint subset.",
+  "model_sha256": "b7ce92ac8ecaa4eb27f67160c4a085a6bf85071773bf8fb1003336564a4c638c"
+}

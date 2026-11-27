@@ -1,0 +1,4 @@
+block	window_start	window_stop	dominant_step_sample	channel	original_step_uveq	step_at_same_channel_and_sample_uveq	max_remaining_step_in_window_uveq	max_remaining_step_sample	max_remaining_step_channel	max_remaining_trial_keys	max_remaining_feedback_offsets_s	max_remaining_baseline_bins	max_remaining_roi_bins	direct_epoch_overlap	direct_early_envelope_overlap	feedback_relative_s_at_epoch_overlap	direct_full_display_envelope_overlap	baseline_bin_counts_at_center	early_roi_bin_counts_at_center
+1	334848	338944	338334	F1	635.2081422525639	684.2953003562901	684.2953003562901	338334	F1	REW 65	-0.785156	REW 65: 18	REW 65: 6	REW 65	REW 65	-0.785156	REW 65	REW 65: 18	REW 65: 6
+2	1186304	1190400	1188809	F3	215.32075780883974	211.6673404441281	211.6673404441281	1188809	F3										
+3	1335296	1339392	1335305	FC4	151.73079426257812	14.745956578603012	138.96033172283052	1335314	C3										

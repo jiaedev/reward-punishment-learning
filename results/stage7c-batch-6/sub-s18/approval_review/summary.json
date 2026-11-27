@@ -1,0 +1,119 @@
+{
+  "status": "researcher_approval_pending",
+  "recommend_remove": [
+    1,
+    3,
+    4,
+    6,
+    8,
+    11,
+    12,
+    14,
+    17,
+    38,
+    45
+  ],
+  "model_sha256": "b7ce92ac8ecaa4eb27f67160c4a085a6bf85071773bf8fb1003336564a4c638c",
+  "assessment_sha256": "dcf5cd3ad4d5d9d2561e8067d38114b23e99fe4c7536030cf19b5e6163a6a05e",
+  "paired_sha256": "c44e94b7985f116d2434298fb2d20c19638ca519f0172c8d4d44496141364cda",
+  "initial_assessment_sha256": "7934032491dd362b8dde1cba35f52435a3b2ca02da3ad3561c977bc44808f8fd",
+  "training_settings_sha256": "90e50be959253c6db5159eaa3e370fdbb9b640590e5efeaacdd6951ad203ea3b",
+  "iteration_trace_sha256": "bf94caffa9a0c152e8a1e4cd21b173c56ad67f91eecd60dbe9408ad28e0821d4",
+  "fixed_seed": 20261110,
+  "internal_restart_log": [
+    "... lowering learning rate to 0.00108613\n... re-starting...",
+    "... lowering learning rate to 0.000977521\n... re-starting..."
+  ],
+  "final_step": {
+    "step": 138,
+    "learning_rate": 8.915325691581325e-10,
+    "weight_change": 8.016159788859019e-13,
+    "angle_deg": 64.4410047664412
+  },
+  "reconstruction_and_reload_probes": {
+    "training": {
+      "reconstruction_max_abs_v": 3.9979955110402976e-19,
+      "reload_relative_max_error": 0.0
+    },
+    "held_0": {
+      "reconstruction_max_abs_v": 4.6349642873755315e-18,
+      "reload_relative_max_error": 0.0
+    }
+  },
+  "component_stability_scope": "Archived maps, time courses, spectra and auxiliary evidence support the focal fast-source proposal. Seed-to-seed agreement was not assessed.",
+  "archive_trial_count": 560,
+  "signed_fmtheta_distribution": {
+    "mean": -0.00912166015875016,
+    "median": -0.018650083238420212,
+    "q05": -0.47344929429592336,
+    "q95": 0.514653474898479,
+    "min": -0.8825396852245824,
+    "max": 1.1240631093959457
+  },
+  "p95_absolute_db": 0.5820364837710267,
+  "pooled_lateral_fast_power_change_pct": -83.85695969894974,
+  "median_prenormalization_power_pct": {
+    "roi": -0.27794516697269844,
+    "baseline": 0.027913538906287894
+  },
+  "maximum_case": {
+    "task": "REW",
+    "trial": 87,
+    "delta_db": 1.1240631093959457,
+    "post_log_change": 0.9040562911215204,
+    "base_log_change": -0.22000681827438484
+  },
+  "maximum_case_prenormalization_power_change_pct": {
+    "roi": 8.390954530741435,
+    "baseline": -4.913466685421053
+  },
+  "maximum_case_recomputed_error_db": 0.0,
+  "largest_individual_contributors": [
+    {
+      "component": "IC03",
+      "peak_channel": "T7",
+      "artifact_evidence": "Focal left T7 map and dense repeated fast deflections.",
+      "peak_channel_fast_power_change_pct": -88.99174629106645,
+      "aux1_r": "0.07380092515780917",
+      "aux2_r": "0.00222734682397795",
+      "roi_theta_fraction": "0.00538959724460386",
+      "single_p95_abs_fmtheta_db": 0.3164651131197847,
+      "single_max_abs_fmtheta_db": 0.5476280198406087,
+      "single_max_case": "PUN 184",
+      "target_roi_log_change_db": 0.22794218215008755,
+      "target_baseline_log_change_db": -0.1755670906072595,
+      "target_fmtheta_change_db": 0.40350927275734705
+    },
+    {
+      "component": "IC04",
+      "peak_channel": "F6",
+      "artifact_evidence": "Focal F6 dipole with sustained rapid fluctuations and negligible theta.",
+      "peak_channel_fast_power_change_pct": -85.43166242613982,
+      "aux1_r": "-0.023120623171610066",
+      "aux2_r": "0.019170574136354864",
+      "roi_theta_fraction": "0.0091364013824738",
+      "single_p95_abs_fmtheta_db": 0.28118020146771244,
+      "single_max_abs_fmtheta_db": 0.5358542373899793,
+      "single_max_case": "REW 176",
+      "target_roi_log_change_db": 0.363972633623618,
+      "target_baseline_log_change_db": -0.035788374108989274,
+      "target_fmtheta_change_db": 0.39976100773260725
+    },
+    {
+      "component": "IC11",
+      "peak_channel": "T8",
+      "artifact_evidence": "Focal T8 map with recurrent broadband fast activity.",
+      "peak_channel_fast_power_change_pct": -88.44728859742573,
+      "aux1_r": "0.07422858656620046",
+      "aux2_r": "0.021163746429427397",
+      "roi_theta_fraction": "0.01241679621549212",
+      "single_p95_abs_fmtheta_db": 0.2066618515290276,
+      "single_max_abs_fmtheta_db": 0.32726933765664157,
+      "single_max_case": "PUN 270",
+      "target_roi_log_change_db": 0.03864342477010041,
+      "target_baseline_log_change_db": -0.06748925974204667,
+      "target_fmtheta_change_db": 0.10613268451214708
+    }
+  ],
+  "residual_step_evidence": "results/stage7c-batch-6/sub-s18/held_step_review.tsv"
+}

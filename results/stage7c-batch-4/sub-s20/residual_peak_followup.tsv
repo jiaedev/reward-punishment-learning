@@ -1,0 +1,5 @@
+block	window_start	window_stop	original_peak_sample	residual_peak_sample	residual_peak_channel	residual_peak_reader_uveq	trial_keys	relative_s	baseline_support_bin_counts	early_roi_support_bin_counts
+1	11264	15360	13200	13200	F8	127.26020512031705				
+3	1272320	1276416	1275459	1275469	T8	232.17640727249585				
+4	2385408	2389504	2387545	2387541	F8	213.84963967117278	PUN 257	-0.755859	PUN 257: 18	PUN 257: 7
+5	2471424	2475520	2475292	2475289	F8	223.10037659755403				

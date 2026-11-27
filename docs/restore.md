@@ -51,13 +51,15 @@ or OS policy failures must be resolved as environment issues, not data changes.
 ## External backup groups
 
 The external top-level directory is `reward-punishment-learning-backup`.
-Each dated snapshot contains `backup_manifest.json` and these groups:
+Each new snapshot contains `backup_manifest.json` and the following groups. Earlier manifests remain readable.
 
 | Group | Contents | Restore destination |
 | --- | --- | --- |
 | `01-eeg-derivatives` | Existing participant EEG derivatives under `data/derivatives/sub-*`, including ICA, epochs, FMtheta and linkage/QC | Original project-relative paths under the new project |
 | `02-modeling-results` | All Stage 6 results, including full/pilot details and initial partial-run evidence | Original `results/stage6-*/` paths |
-| `03-project-snapshot` | Tracked files and nonignored uncommitted code/docs not already in groups 01/02 | Original project-relative paths; compare with clone before restoring |
+| `03-project-snapshot` | Tracked and nonignored files outside the dedicated groups | Original project-relative paths |
+| `04-stage7c-detail` | Local diagnostic and duplicate evidence in categories C and D of the [curation inventory](stage7c-artifact-selection.json) | Original `results/stage7c-*/` paths |
+| `05-private-qc` | Local sampling plan and rejoin information plus the external blinded reviewer packet | Restore the local records to their project-relative paths and the `reviewer-packet/` files to a separate review folder |
 
 The manifest records the backup-time commit/dirty state, source and destination
 paths, per-file sizes/SHA-256, dataset provenance, references to saved settings,
@@ -73,10 +75,11 @@ To create a full snapshot, use a **new nonexistent destination**:
 
 ```bash
 uv run --locked python scripts/backup_project.py create \
-  --destination C:/repository/reward-punishment-learning-backup/snapshot-NEW
+  --destination C:/repository/reward-punishment-learning-backup/snapshot-NEW \
+  --pilot-packet "D:/research-work/Stage 7C Blinded QC Pilot"
 ```
 
-The tool checks space before copying, creates exclusive copies, verifies copied
+Provide the external packet path when the private pilot records are present. Keep the private QC group outside any public distribution or shared reviewer folder. The tool checks space before copying, creates exclusive copies, verifies copied
 content and checks that source size/mtime did not change. It never backs up raw
 OpenNeuro files, `.venv`, Git internals or `config.local.json`. The original
 dataset files referenced in the manifest are hashed read-only, not copied.
@@ -94,8 +97,7 @@ uv run --locked python scripts/backup_project.py verify \
 ## Restore saved state
 
 Work in a fresh clone at the recorded code version. Copy each group's contents
-to the new project root, preserving relative paths. The three groups assign each
-project path once. Existing files require comparison: keep identical files,
+to the original project-relative location, or to the separate reviewer folder for entries marked `packet_path`. Each project path is assigned once. Existing files require comparison. Keep identical files,
 stop on differing content, and do not merge incompatible runs or overwrite
 existing outputs. This guide does not provide a force-copy/automatic restore
 command.
@@ -107,6 +109,7 @@ uv run --locked python scripts/backup_project.py verify \
   --manifest C:/backup/snapshot/backup_manifest.json \
   --project-root D:/projects/reward-punishment-learning \
   --data-root D:/research-data/ds004295 \
+  --pilot-packet "D:/research-work/Stage 7C Blinded QC Pilot" \
   --report C:/backup/snapshot/restored-verification-NEW.json
 ```
 
@@ -133,6 +136,12 @@ current-run mutation checks. A new FMtheta pilot/full pair must use consistent
 code; a historical pilot is not automatically approved for changed code.
 Restoration tests do not authorize ICA fitting, new preprocessing or trial
 decisions.
+
+## Public result checks and full EEG audit
+
+A public checkout supports inspection and reaggregation of committed trial tables, QC summaries, approval metadata and selected diagnostic figures. Start with the [cohort inventory](../results/stage7c-qc-handoff-final/inventory.json) and its [participant QC table](../results/stage7c-qc-handoff-final/review_load_by_participant.tsv). The next limited analysis will publish a compact keyed table. The sub-s1 and sub-s2 compatibility sensitivity inputs currently live in their local handoff derivatives.
+
+The inventory and approvals also refer to saved signals, component models, rejoin keys and temporary comparison tables. The two truncated initial support-case JSON records for sub-s11 and sub-s22 are preserved with the local evidence. Their valid `review-complete/` records are public. For the full archived audit, restore the pinned OpenNeuro version and the local snapshot groups to their recorded project-relative paths, then verify their hashes. The cohort audit driver verifies those detailed inputs and writes a fresh output directory. It refuses an existing output directory. For a fresh audit run, use a separate restored checkout that leaves the generated destination `results/stage7c-qc-handoff-final/` absent. Keep that historical directory in the original checkout and snapshot. The driver reads the earlier 21-person handoff and the completed participant records. Private pilot identifiers remain confined to the private backup and review workflow. The checkpoint tested collection and path resolution. Snapshot copying and restoration are separate future operations.
 
 ## Published results and new recovery runs
 

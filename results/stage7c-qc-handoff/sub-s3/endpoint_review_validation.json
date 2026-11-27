@@ -1,0 +1,74 @@
+{
+  "participant": "sub-s3",
+  "status": "presentation_only_regrouping",
+  "trial_count": 560,
+  "trial_source": "results/stage7c-first-batch/sub-s3/endpoint_qc/trial_qc_fmtheta.tsv",
+  "original_masked_table": {
+    "path": "results/stage7c-first-batch/sub-s3/endpoint_qc/endpoint_review_blinded.tsv",
+    "sha256": "516d22f57554797803b5e678a490bb1182486e593dde5e7e082d91db901f3dc0"
+  },
+  "original_review": {
+    "path": "results/stage7c-first-batch/sub-s3/endpoint_qc/endpoint_review_validation.json",
+    "sha256": "f469f4ba47367795dbe3c350d558a94cc342bbf3caf0de36011208725e36b339"
+  },
+  "original_key": {
+    "path": "data/derivatives/sub-s3/stage7c_batch_v1/post_ica/endpoint_review_key.tsv",
+    "sha256": "a2bd0ea84d13a3a58704086b03ee18729c2e9e6eee4541c9741f1ab070304b67"
+  },
+  "review_key_relative": "data/derivatives/sub-s3/stage7c_batch_v1/post_ica/endpoint_review_key.tsv",
+  "sensitivity": {
+    "baseline53_db": {
+      "median_abs_db": 0.010513341766382411,
+      "max_abs_db": 0.04973454045765635
+    },
+    "six_bin_phase_0_db": {
+      "median_abs_db": 0.3168955208914782,
+      "max_abs_db": 1.3634781308244257
+    },
+    "six_bin_phase_1_db": {
+      "median_abs_db": 0.07358380424758226,
+      "max_abs_db": 0.48344688260106006
+    },
+    "six_bin_phase_2_db": {
+      "median_abs_db": 0.3170147602447678,
+      "max_abs_db": 1.3232503498316603
+    }
+  },
+  "endpoint_counts": [
+    {
+      "endpoint": "early_fmtheta",
+      "technical_unavailable": 0,
+      "recommend_include": 437,
+      "recommend_exclude": 0,
+      "hold": 123
+    },
+    {
+      "endpoint": "late_tfr",
+      "technical_unavailable": 0,
+      "recommend_include": 437,
+      "recommend_exclude": 0,
+      "hold": 123
+    },
+    {
+      "endpoint": "pe_eeg",
+      "technical_unavailable": 0,
+      "recommend_include": 0,
+      "recommend_exclude": 0,
+      "hold": 560
+    }
+  ],
+  "grouped_profile_counts": {
+    "amplitude+step+hf+anterior|late_supported": 2,
+    "amplitude+step+hf|late_supported": 51,
+    "amplitude+step|late_supported": 5,
+    "amplitude|late_supported": 4,
+    "edge|late_supported": 7,
+    "hf|late_supported": 3,
+    "low_baseline|late_supported": 4,
+    "none|late_supported": 438,
+    "step+hf|late_supported": 26,
+    "step+low_baseline|late_supported": 1,
+    "step|late_supported": 19
+  },
+  "final_trial_exclusions": []
+}

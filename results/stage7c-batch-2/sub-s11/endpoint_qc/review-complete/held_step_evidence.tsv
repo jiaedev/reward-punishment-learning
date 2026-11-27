@@ -1,0 +1,2 @@
+task	trial	dominant_step_output	feedback_offset_s	block	channel	input_step_uveq	residual_step_uveq	overlaps_early_envelope	overlaps_display_envelope	overlaps_epoch
+REW	154	655830	1.1875	1	F1	301.50922464618964	287.63913484367754	True	True	True

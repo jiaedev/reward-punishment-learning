@@ -1,0 +1,2 @@
+block	window_start	window_stop	dominant_step_sample	channel	original_step_uveq	step_at_same_channel_and_sample_uveq	max_remaining_step_in_window_uveq	direct_epoch_overlap	direct_early_envelope_overlap	feedback_relative_s_at_epoch_overlap	direct_full_display_envelope_overlap
+2	800768	804864	804039	FC5	214.77417360372212	206.0624907261064	206.0624907261064	PUN 164	PUN 164	-1.322266	PUN 164

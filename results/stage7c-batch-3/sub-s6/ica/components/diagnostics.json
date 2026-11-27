@@ -1,0 +1,70 @@
+{
+  "model_sha256": "19874ac28ebe91f6a8ce72459732b7903fafb04c222e1bab9c6588b0ccc8d85a",
+  "script_sha256": "e4db0b8a408d5f816beb81c011c81ab53e87e3facd1ce34f508ec3525480dc48",
+  "n_components": 63,
+  "training_windows": 32,
+  "auxiliary_events": [
+    {
+      "aux": 1,
+      "median": -7.04879340006998e-05,
+      "threshold_above_median_abs_v": 0.0003433095416049455,
+      "count": 139,
+      "windows": 32,
+      "by_task": {
+        "PUN": 69,
+        "REW": 70
+      }
+    },
+    {
+      "aux": 2,
+      "median": -2.7102937531244035e-07,
+      "threshold_above_median_abs_v": 5.468675191770868e-05,
+      "count": 48,
+      "windows": 25,
+      "by_task": {
+        "PUN": 25,
+        "REW": 23
+      }
+    }
+  ],
+  "event_method": "Separate 1-10 Hz filtered EOG1/2 absolute deflections relative to pooled median (>3 scaled MAD, >=0.35 s apart). Within each window use 2-6 s with an extra 0.25 s event guard. Events may coincide across auxiliaries. No blink or heartbeat labels.",
+  "event_delta": "Unfiltered source absolute training-z excursion around events: mean over +/-25 samples less mean over both 26-sample flanks at +/-0.20-0.25 s. Diagnostic without independent validation.",
+  "eog_r": "1-10 Hz, 2 s trimmed per edge, pooled, fitted scalp data vs auxiliaries outside ICA.",
+  "power": "Window-wise 2 s Hann Welch, 50% overlap. Integrated fractions relative to 1-100 Hz; HF = 30-45 + 55-90 Hz.",
+  "frontal": [
+    "Fp1",
+    "Fpz",
+    "Fp2",
+    "AF7",
+    "AF3",
+    "AFz",
+    "AF4",
+    "AF8"
+  ],
+  "temporal": [
+    "FT7",
+    "FT8",
+    "T7",
+    "T8",
+    "TP7",
+    "TP8"
+  ],
+  "held_output_intervals": [
+    [
+      900096,
+      904192
+    ],
+    [
+      1957888,
+      1961984
+    ],
+    [
+      2350592,
+      2354688
+    ]
+  ],
+  "peak_scaling": "Held interval max absolute source deviation from its training mean / training SD.",
+  "training_trace": "Window with RMS closest to component median across windows.",
+  "component_exclusions": [],
+  "trial_exclusions": []
+}

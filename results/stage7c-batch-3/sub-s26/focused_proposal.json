@@ -1,0 +1,21 @@
+{
+  "participant": "sub-s26",
+  "candidates": [
+    14,
+    16,
+    20,
+    24,
+    32,
+    36
+  ],
+  "rationale": {
+    "14": "Focal posterior temporal TP7 source with recurrent fast transients.",
+    "16": "Focal anterior-lateral AF7 map and repeated fast bursts.",
+    "20": "Focal frontal F5 dipole and episodic rapid activity.",
+    "24": "Focal F5 map with repeated fast activity.",
+    "32": "Focal AF4 map with a short broadband burst.",
+    "36": "Focal lateral C5 map and variable fast activity."
+  },
+  "reason": "Hold IC04. Its focal Fp1 source reduces local fast power, but it dominates the wider FMtheta shifts in the initial comparison. REW 272 changed by -1.820 dB with this component alone (log ROI -0.737 dB and log baseline +1.083 dB). Compare the other six as a conservative combination.",
+  "model_sha256": "7baf1e9d71118480d3d5e176a2a4df57ef35180efc96cd4b3380a7b3235015d2"
+}

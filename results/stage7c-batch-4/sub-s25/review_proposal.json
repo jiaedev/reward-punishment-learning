@@ -1,0 +1,37 @@
+{
+  "participant": "sub-s25",
+  "candidates": [
+    2,
+    3,
+    9,
+    15,
+    19,
+    20,
+    22,
+    23,
+    30,
+    33,
+    38,
+    41,
+    47,
+    48
+  ],
+  "rationale": {
+    "2": "Focal Fpz anterior map and dense fast activity with very little theta.",
+    "3": "Focal right anterior Fp2 dipole with repeated rapid deflections and minimal theta.",
+    "9": "Focal right AF8 map with frequent rapid deflections and negligible auxiliary coupling.",
+    "15": "Focal left posterior O1 map and repeated rapid activity, weak auxiliary association.",
+    "19": "Highly focal F5 dipole and persistent broadband fast activity with very little theta.",
+    "20": "Focal right posterior O2 map with repeated fast deflections and little auxiliary alignment.",
+    "22": "Focal right T8 map with recurrent fast activity across the representative window.",
+    "23": "Focal left FT7 map with repeated sharp fast bursts.",
+    "30": "Focal right posterior-lateral CP6 dipole with recurring rapid activity and little theta.",
+    "33": "Focal C6 right lateral dipole, high broadband power and intermittent fast bursts. Check residual lower-frequency effects.",
+    "38": "Right FC6 dipole with dense recurrent fast activity and little theta.",
+    "41": "Focal F6 dipole and intermittent broadband bursts.",
+    "47": "Focal left C5 dipole with recurrent abrupt bursts and a mixed spectrum. Check baseline and early ROI preservation.",
+    "48": "Focal right FC4 dipole with rapid repeated activity and weak auxiliary relatedness."
+  },
+  "reason": "",
+  "model_sha256": "16a40929d1f7b862497a7e38b9bd7fc683908960d36043e155e249924000c275"
+}

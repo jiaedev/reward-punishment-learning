@@ -1,0 +1,142 @@
+{
+  "effects": {
+    "joint": {
+      "delta_db": {
+        "mean": -0.6186419474959004,
+        "median": -0.3450735456037478,
+        "q05": -3.194243538697157,
+        "q95": 1.4508549321979565,
+        "min": -5.395348930471869,
+        "max": 4.164758752977944
+      },
+      "median_abs_delta_db": 0.776328787650277,
+      "p95_abs_delta_db": 3.359880058244469,
+      "abs_delta_over_1db_descriptive": 239,
+      "roi_power_pct": {
+        "mean": -12.37086332837923,
+        "median": -5.648288804238743,
+        "q05": -58.56857457702705,
+        "q95": 27.814036518281917,
+        "min": -76.14731623829154,
+        "max": 100.06188778237303
+      },
+      "baseline_power_pct": {
+        "mean": -0.46708149373561614,
+        "median": 0.9303661632630744,
+        "q05": -19.002496646628597,
+        "q95": 11.36779598317709,
+        "min": -65.89474048427152,
+        "max": 51.40290243907151
+      },
+      "pooled_lateral_hf_pct": -0.31539957336775837,
+      "target_channel_hf_pct": {
+        "AF7": -54.89584377366402
+      },
+      "roi_welch_theta_pct": -7.49228094929435,
+      "extreme_trials": [
+        {
+          "task": "PUN",
+          "trial": 149,
+          "delta_db": -5.395348930471869,
+          "post_log_change": -5.2704525917641405,
+          "base_log_change": 0.1248963387077282
+        },
+        {
+          "task": "PUN",
+          "trial": 255,
+          "delta_db": -5.101914890023207,
+          "post_log_change": -4.879228763168712,
+          "base_log_change": 0.22268612685451217
+        },
+        {
+          "task": "REW",
+          "trial": 17,
+          "delta_db": -5.07839005190484,
+          "post_log_change": -4.948865747242749,
+          "base_log_change": 0.12952430466206977
+        },
+        {
+          "task": "REW",
+          "trial": 181,
+          "delta_db": -5.045644714254387,
+          "post_log_change": -4.840968238807349,
+          "base_log_change": 0.20467647544703027
+        },
+        {
+          "task": "REW",
+          "trial": 197,
+          "delta_db": -4.9457540510493825,
+          "post_log_change": -4.726409891783561,
+          "base_log_change": 0.21934415926578765
+        }
+      ]
+    }
+  },
+  "held_burst": {},
+  "pun212": {},
+  "late_77_samples_zero_probe_delta_db": {},
+  "api_max_abs_error_v": 4.1335207826009857e-19,
+  "model_sha256": "96b1a2d6c6984f0ea86ae7784d39288fb46b958753391770815573520aa1c970",
+  "removed_components": [
+    0
+  ],
+  "script_sha256": "673b3e26f500837272d9aa6f860fc73bd206f2eabc7edb0f07ad4afc0d37e259",
+  "input_file_size_bytes": 1298964608,
+  "input_mtime_ns": 1795676888355981500,
+  "source_coordinates_sha256": "569b4d74b067f6c47957e5692f4a9c62d61c190e5ca3faa9a45c4e922fbfeb90",
+  "wavelet_frequencies": [
+    4.18,
+    4.4,
+    4.62,
+    4.84,
+    5.06,
+    5.28,
+    5.5,
+    5.72,
+    5.94,
+    6.16,
+    6.38,
+    6.6,
+    6.82,
+    7.04,
+    7.26,
+    7.48,
+    7.7,
+    7.92
+  ],
+  "roi": [
+    "Fz",
+    "F1",
+    "F2",
+    "FCz",
+    "FC1",
+    "FC2"
+  ],
+  "lateral": [
+    "F8",
+    "FC5",
+    "T8",
+    "FC6",
+    "FT7",
+    "FT8",
+    "T7",
+    "TP7",
+    "TP8"
+  ],
+  "signal_units": "reader-scaled; acquisition calibration unknown",
+  "welch": "2 s Hann, 50% overlap, mean over all complete feedback epochs; fast = 30-45 plus 55-90 Hz",
+  "power_pct": "Percent change in arithmetic mean Morlet power per trial; FMtheta uses mean log-ratio over channels, bins and ROI times.",
+  "taper": "20 samples per edge; 52-sample time-domain baseline; 7 cycles; implicit zero extension",
+  "power_baseline_indices_inclusive": [
+    615,
+    665
+  ],
+  "roi_indices_inclusive": [
+    896,
+    1024
+  ],
+  "max_wavelet_half_samples": 682,
+  "all_trials": 560,
+  "persisted_cleaned_data": false,
+  "final_exclusions": []
+}

@@ -1,0 +1,6 @@
+task	trial	early_fmtheta	late_tfr	early_reason	late_reason	clearance_samples	context_delta_db	flags	fitted_db	initial_proposal_delta_db	transfer_delta_db	log_baseline_change_db	log_roi_change_db
+REW	146	hold	hold	amplitude; edge	amplitude; edge	469	-2.0957614799144153e-07	amplitude edge	3.836540793715249		0.0726811852030238	0.015129224215442605	0.0878104094184664
+REW	280	hold	hold	edge	edge	459	-4.164856541422068e-06	edge	-2.462250067496349		0.05741148083812586	-0.026491499780888716	0.03091998105720961
+PUN	25	hold	hold	hf; designated review case	hf; designated review case	123914	-5.123534059237045e-07	hf	-5.289382995950361		0.37264509749944885	-0.1435631638769479	0.2290819336224672
+PUN	164	hold	hold	amplitude; step; hf; designated review case; dominant step in a reviewed recording interval overlaps this endpoint	amplitude; step; hf; designated review case; dominant step in a reviewed recording interval overlaps this endpoint	528019	-2.9636643854580313e-06	amplitude step hf	2.797081097855318		0.06824499222388614	-0.04515351803591727	0.02309147418795021
+PUN	280	hold	hold	step; edge	step; edge	459	3.630623419681456e-07	step edge	-4.28263254181543		-0.10809166889722466	0.06165139738695302	-0.04644027151026364

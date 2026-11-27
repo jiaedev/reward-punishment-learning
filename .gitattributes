@@ -11,3 +11,56 @@
 /scripts/review_sub_s2_training.py -text whitespace=cr-at-eol,-blank-at-eof
 /scripts/run_sub_s2_eeg_pilot.py -text whitespace=cr-at-eol
 /scripts/validate_clean_epochs.py -text whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve bytes of cohort validation records and associated execution code.
+/results/stage7c-batch-2/** -text whitespace=cr-at-eol
+/results/stage7c-batch-3/** -text whitespace=cr-at-eol
+/results/stage7c-batch-4/** -text whitespace=cr-at-eol
+/results/stage7c-batch-5/** -text whitespace=cr-at-eol
+/results/stage7c-batch-6/** -text whitespace=cr-at-eol
+/results/stage7c-first-batch/** -text whitespace=cr-at-eol
+/results/stage7c-qc-handoff/** -text whitespace=cr-at-eol
+/results/stage7c-qc-handoff-final/** -text whitespace=cr-at-eol
+/scripts/prepare_blinded_qc_pilot.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/prepare_cohort_qc_handoff.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/review_cohort_ica.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/review_eeg_endpoints.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/run_cohort_eeg.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/verify_final_cohort_qc.py -text whitespace=cr-at-eol,-blank-at-eof
+
+# Empty final TSV fields are part of these generated validation records.
+/results/stage7c-batch-2/sub-s11/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-2/sub-s22/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-2/sub-s22/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-2/sub-s4/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-2/sub-s4/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-3/sub-s13/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-3/sub-s13/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-3/sub-s19/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-3/sub-s26/approval_review/candidate_evidence.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-3/sub-s26/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-3/sub-s26/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-3/sub-s6/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-4/sub-s10/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-4/sub-s14/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-4/sub-s14/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-4/sub-s14/residual_peak_followup.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-4/sub-s20/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-4/sub-s20/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-4/sub-s20/residual_peak_followup.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-4/sub-s25/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-5/sub-s12/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-5/sub-s15/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-5/sub-s15/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-5/sub-s16/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-5/sub-s16/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-5/sub-s23/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-5/sub-s23/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-6/sub-s17/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-6/sub-s17/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-6/sub-s18/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-6/sub-s18/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-6/sub-s21/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-6/sub-s21/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-6/sub-s24/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7c-batch-6/sub-s24/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol

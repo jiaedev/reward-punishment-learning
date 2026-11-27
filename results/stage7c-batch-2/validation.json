@@ -1,0 +1,82 @@
+{
+  "participants": [
+    {
+      "participant": "sub-s4",
+      "model_sha256": "ae34159382c9e22df57842cc22158ebd98c59b90540dfbcffcd508b276429df8",
+      "proposed_removal": [
+        9,
+        19,
+        35,
+        38,
+        52,
+        56
+      ],
+      "recommendation_source": "results/stage7c-batch-2/sub-s4/temporary_effects/assessment.json",
+      "assessment_sha256": "b0e8c506e6756ec4afa614705f8281654429741b5e1502e9d23af791fab1fd0d",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "REW",
+        "trial": "133",
+        "absolute_difference_db": 1.4876988529977098e-14
+      },
+      "derivative_files": 7,
+      "derivative_bytes": 2615524388,
+      "public_review_pages": 9,
+      "state": "awaiting_researcher_ica_removal_approval"
+    },
+    {
+      "participant": "sub-s11",
+      "model_sha256": "35d055d7f38cafdc12c0df2323b79fc87a9583e7312d9f892de35a6772fb657e",
+      "proposed_removal": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        15,
+        28
+      ],
+      "recommendation_source": "results/stage7c-batch-2/sub-s11/temporary_effects/assessment.json",
+      "assessment_sha256": "94b4345e02747af1bfa0764e037ef3363b0c3f5550ec1d7cc343e91ce3e99017",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "REW",
+        "trial": "36",
+        "absolute_difference_db": 1.021405182655144e-14
+      },
+      "derivative_files": 7,
+      "derivative_bytes": 2380327156,
+      "public_review_pages": 9,
+      "state": "awaiting_researcher_ica_removal_approval"
+    },
+    {
+      "participant": "sub-s22",
+      "model_sha256": "bf64c27cb29308eb5969f9386ba7d10bd14ba1e217082b6d1cf118dd2b4b1640",
+      "proposed_removal": [
+        7,
+        11,
+        16,
+        20,
+        23,
+        33
+      ],
+      "recommendation_source": "results/stage7c-batch-2/sub-s22/focused/temporary_effects/assessment.json",
+      "assessment_sha256": "fae290aab1c8f7138642ba8544683fd54978458faba8981dbfada577c2505438",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "PUN",
+        "trial": "232",
+        "absolute_difference_db": 4.884981308350689e-15
+      },
+      "derivative_files": 7,
+      "derivative_bytes": 2693922206,
+      "public_review_pages": 9,
+      "state": "awaiting_researcher_ica_removal_approval"
+    }
+  ],
+  "first_seed": 20261110,
+  "branch_hashes_and_trial_geometry_verified": true,
+  "backup_discovery_verified": true,
+  "final_removals": []
+}

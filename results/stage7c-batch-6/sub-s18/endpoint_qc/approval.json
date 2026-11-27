@@ -1,0 +1,43 @@
+{
+  "participant": "sub-s18",
+  "model": "data/derivatives/sub-s18/stage7c_batch_v6/ica/trial-ica.fif",
+  "model_sha256": "b7ce92ac8ecaa4eb27f67160c4a085a6bf85071773bf8fb1003336564a4c638c",
+  "seed": 20261110,
+  "remove": [
+    1,
+    3,
+    4,
+    6,
+    8,
+    11,
+    12,
+    14,
+    17,
+    38,
+    45
+  ],
+  "additional_reviewed_components_retained": [
+    0
+  ],
+  "derivative": "data/derivatives/sub-s18/stage7c_batch_v6/post_ica",
+  "public": "results/stage7c-batch-6/sub-s18/endpoint_qc",
+  "pilot": "results/stage7c-batch-6/sub-s18/prepare",
+  "fit": "results/stage7c-batch-6/sub-s18/ica",
+  "preparation": "data/derivatives/sub-s18/stage7c_batch_v6/prepare",
+  "assessment": "results/stage7c-batch-6/sub-s18/focused/temporary_effects",
+  "assessment_sha256": "dcf5cd3ad4d5d9d2561e8067d38114b23e99fe4c7536030cf19b5e6163a6a05e",
+  "paired_trials_sha256": "c44e94b7985f116d2434298fb2d20c19638ca519f0172c8d4d44496141364cda",
+  "component_review_sha256": "f6b8b5f32468204768eb71b8f9e5c93cf0e5153ef2c9cfefe5deee84516eec9b",
+  "focused_review_sha256": "cf4f8ac8652608c82dba7d5bfb7c2c22a35b56cfd15ad4a37885cdc1413243c0",
+  "candidate_evidence_sha256": "10fbfcb670a3b3202489846b5c5f4ac59324a9d58c3fcd0aed29cc80efb3d75e",
+  "decision_basis": "Researcher approved the focused set and retained every unlisted component. Source physiology and between-seed stability remain unresolved.",
+  "residual_qc_limit": "IC00 retained. Residual ocular activity, recording disturbances and filter spread remain possible.",
+  "tail_review": [],
+  "context_review": [
+    {
+      "task": "REW",
+      "trial": 87
+    }
+  ],
+  "trial_status": "All archived. Endpoint decisions pending."
+}

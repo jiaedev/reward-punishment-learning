@@ -1,0 +1,13 @@
+{
+  "status": "awaiting_participant_removal_approval",
+  "model_sha256": "ae34159382c9e22df57842cc22158ebd98c59b90540dfbcffcd508b276429df8",
+  "candidates": [
+    9,
+    19,
+    35,
+    38,
+    52,
+    56
+  ],
+  "assessment_sha256": "b0e8c506e6756ec4afa614705f8281654429741b5e1502e9d23af791fab1fd0d"
+}

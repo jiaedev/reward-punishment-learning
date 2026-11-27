@@ -1,0 +1,6 @@
+block	window_start	window_stop	dominant_step_sample	channel	original_step_uveq	step_at_same_channel_and_sample_uveq	max_remaining_step_in_window_uveq	direct_epoch_overlap	direct_early_envelope_overlap	feedback_relative_s_at_epoch_overlap	direct_full_display_envelope_overlap	baseline_bin_counts_at_center	early_roi_bin_counts_at_center
+6	1425920	1430016	1428385	C5	194.71155620454832	158.3961036310595	158.64388211026917						
+9	2194432	2198528	2197172	FC5	159.92463794195896	17.64869937874529	88.52733230935853						
+1	207872	211968	210085	FC5	110.67224662682605	24.517577547547603	99.9439501732						
+2	634368	638464	635819	C5	175.1488670340546	115.35467963850967	115.35467963850967						
+4	1100800	1104896	1103543	C5	184.78959707594157	150.7282361041631	150.7282361041631	PUN 233		+2.554688	PUN 233	PUN 233: 0	PUN 233: 0

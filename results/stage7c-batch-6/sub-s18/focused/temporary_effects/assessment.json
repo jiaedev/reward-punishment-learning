@@ -1,0 +1,162 @@
+{
+  "effects": {
+    "joint": {
+      "delta_db": {
+        "mean": -0.00912166015875016,
+        "median": -0.018650083238420212,
+        "q05": -0.47344929429592336,
+        "q95": 0.514653474898479,
+        "min": -0.8825396852245824,
+        "max": 1.1240631093959457
+      },
+      "median_abs_delta_db": 0.18564457271086698,
+      "p95_abs_delta_db": 0.5820364837710267,
+      "abs_delta_over_1db_descriptive": 1,
+      "roi_power_pct": {
+        "mean": -0.21510884084729598,
+        "median": -0.27794516697269844,
+        "q05": -6.294336396530853,
+        "q95": 5.9550025987983055,
+        "min": -11.900755948187758,
+        "max": 17.173257081506677
+      },
+      "baseline_power_pct": {
+        "mean": 0.10046342903861412,
+        "median": 0.027913538906287894,
+        "q05": -6.8525170704712135,
+        "q95": 7.383436320078723,
+        "min": -16.272453326312743,
+        "max": 14.571974616113748
+      },
+      "pooled_lateral_hf_pct": -83.85695969894974,
+      "target_channel_hf_pct": {
+        "AF8": -90.26486911986473,
+        "T7": -89.90801935932117,
+        "F6": -92.34867685705828,
+        "F8": -89.21868586555216,
+        "AF4": -65.56368122391744,
+        "T8": -90.64179097538235,
+        "FT7": -89.47575817940432,
+        "FC6": -90.51962964218367,
+        "FC5": -82.5806281387441,
+        "C5": -74.57211547090945,
+        "P7": -51.02083012201013
+      },
+      "roi_welch_theta_pct": -0.12325451236683271,
+      "extreme_trials": [
+        {
+          "task": "REW",
+          "trial": 87,
+          "delta_db": 1.1240631093959457,
+          "post_log_change": 0.9040562911215204,
+          "base_log_change": -0.22000681827438484
+        },
+        {
+          "task": "REW",
+          "trial": 140,
+          "delta_db": 0.970558110992743,
+          "post_log_change": -0.1849306170527285,
+          "base_log_change": -1.1554887280454693
+        },
+        {
+          "task": "REW",
+          "trial": 187,
+          "delta_db": -0.8825396852245824,
+          "post_log_change": -0.5759291628319403,
+          "base_log_change": 0.30661052239264563
+        },
+        {
+          "task": "REW",
+          "trial": 93,
+          "delta_db": 0.8636743663434706,
+          "post_log_change": 0.30106317700453644,
+          "base_log_change": -0.562611189338952
+        },
+        {
+          "task": "PUN",
+          "trial": 210,
+          "delta_db": -0.8571357559099495,
+          "post_log_change": -0.5818974185257417,
+          "base_log_change": 0.2752383373841951
+        }
+      ]
+    }
+  },
+  "held_burst": {},
+  "pun212": {},
+  "late_77_samples_zero_probe_delta_db": {},
+  "api_max_abs_error_v": 8.131516293641283e-19,
+  "model_sha256": "b7ce92ac8ecaa4eb27f67160c4a085a6bf85071773bf8fb1003336564a4c638c",
+  "removed_components": [
+    1,
+    3,
+    4,
+    6,
+    8,
+    11,
+    12,
+    14,
+    17,
+    38,
+    45
+  ],
+  "script_sha256": "673b3e26f500837272d9aa6f860fc73bd206f2eabc7edb0f07ad4afc0d37e259",
+  "input_file_size_bytes": 1254899840,
+  "input_mtime_ns": 1795740625481124900,
+  "source_coordinates_sha256": "8d132b50fec0039e3c47afd98d9cb24ddd2434077a675d212dd26620f18cfc8f",
+  "wavelet_frequencies": [
+    4.18,
+    4.4,
+    4.62,
+    4.84,
+    5.06,
+    5.28,
+    5.5,
+    5.72,
+    5.94,
+    6.16,
+    6.38,
+    6.6,
+    6.82,
+    7.04,
+    7.26,
+    7.48,
+    7.7,
+    7.92
+  ],
+  "roi": [
+    "Fz",
+    "F1",
+    "F2",
+    "FCz",
+    "FC1",
+    "FC2"
+  ],
+  "lateral": [
+    "F8",
+    "FC5",
+    "T8",
+    "FC6",
+    "FT7",
+    "FT8",
+    "T7",
+    "TP7",
+    "TP8"
+  ],
+  "signal_units": "reader-scaled; acquisition calibration unknown",
+  "welch": "2 s Hann, 50% overlap, mean over all complete feedback epochs; fast = 30-45 plus 55-90 Hz",
+  "power_pct": "Percent change in arithmetic mean Morlet power per trial; FMtheta uses mean log-ratio over channels, bins and ROI times.",
+  "taper": "20 samples per edge; 52-sample time-domain baseline; 7 cycles; implicit zero extension",
+  "power_baseline_indices_inclusive": [
+    615,
+    665
+  ],
+  "roi_indices_inclusive": [
+    896,
+    1024
+  ],
+  "max_wavelet_half_samples": 682,
+  "all_trials": 560,
+  "persisted_cleaned_data": false,
+  "final_exclusions": []
+}

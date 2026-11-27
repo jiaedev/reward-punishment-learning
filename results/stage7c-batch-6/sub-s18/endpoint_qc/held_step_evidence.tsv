@@ -1,0 +1,2 @@
+task	trial	dominant_step_output	feedback_offset_s	block	channel	input_step_uveq	residual_step_uveq	overlaps_early_envelope	overlaps_display_envelope	overlaps_epoch
+		58195		1	FT8	624.791381299578	264.6577956749544	False	False	False

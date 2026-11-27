@@ -1,0 +1,74 @@
+{
+  "model_sha256": "bf64c27cb29308eb5969f9386ba7d10bd14ba1e217082b6d1cf118dd2b4b1640",
+  "script_sha256": "e4db0b8a408d5f816beb81c011c81ab53e87e3facd1ce34f508ec3525480dc48",
+  "n_components": 63,
+  "training_windows": 32,
+  "auxiliary_events": [
+    {
+      "aux": 1,
+      "median": -5.998584799903245e-05,
+      "threshold_above_median_abs_v": 0.00022454422600223255,
+      "count": 111,
+      "windows": 32,
+      "by_task": {
+        "PUN": 54,
+        "REW": 57
+      }
+    },
+    {
+      "aux": 2,
+      "median": 1.0548169906111252e-06,
+      "threshold_above_median_abs_v": 4.0394764042596436e-05,
+      "count": 76,
+      "windows": 30,
+      "by_task": {
+        "PUN": 44,
+        "REW": 32
+      }
+    }
+  ],
+  "event_method": "Separate 1-10 Hz filtered EOG1/2 absolute deflections relative to pooled median (>3 scaled MAD, >=0.35 s apart). Within each window use 2-6 s with an extra 0.25 s event guard. Events may coincide across auxiliaries. No blink or heartbeat labels.",
+  "event_delta": "Unfiltered source absolute training-z excursion around events: mean over +/-25 samples less mean over both 26-sample flanks at +/-0.20-0.25 s. Diagnostic without independent validation.",
+  "eog_r": "1-10 Hz, 2 s trimmed per edge, pooled, fitted scalp data vs auxiliaries outside ICA.",
+  "power": "Window-wise 2 s Hann Welch, 50% overlap. Integrated fractions relative to 1-100 Hz; HF = 30-45 + 55-90 Hz.",
+  "frontal": [
+    "Fp1",
+    "Fpz",
+    "Fp2",
+    "AF7",
+    "AF3",
+    "AFz",
+    "AF4",
+    "AF8"
+  ],
+  "temporal": [
+    "FT7",
+    "FT8",
+    "T7",
+    "T8",
+    "TP7",
+    "TP8"
+  ],
+  "held_output_intervals": [
+    [
+      1057280,
+      1061376
+    ],
+    [
+      1906176,
+      1910272
+    ],
+    [
+      2341376,
+      2345472
+    ],
+    [
+      2487808,
+      2491904
+    ]
+  ],
+  "peak_scaling": "Held interval max absolute source deviation from its training mean / training SD.",
+  "training_trace": "Window with RMS closest to component median across windows.",
+  "component_exclusions": [],
+  "trial_exclusions": []
+}

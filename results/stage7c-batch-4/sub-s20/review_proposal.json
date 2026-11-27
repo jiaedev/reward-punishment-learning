@@ -1,0 +1,33 @@
+{
+  "participant": "sub-s20",
+  "candidates": [
+    5,
+    12,
+    20,
+    22,
+    27,
+    29,
+    31,
+    32,
+    34,
+    40,
+    44,
+    46
+  ],
+  "rationale": {
+    "5": "Focal right posterior P10 projection with sustained irregular fast activity and high-frequency dominated spectrum.",
+    "12": "Focal FC5 dipole with recurrent high-frequency activity and limited theta.",
+    "20": "Focal TP7 dipole with intermittent rapid activity and weak auxiliary coupling.",
+    "22": "Left posterior-temporal TP7 projection with repeated isolated sharp spikes and a broad spectrum. The source type remains unresolved.",
+    "27": "Focal lateral FT8 map and recurrent rapid irregular activity.",
+    "29": "Focal right TP8 map with repeated bursts and broad fast power; evaluate the remaining low-frequency contribution.",
+    "31": "Focal F6 dipole with recurrent broadband activity and little auxiliary association.",
+    "32": "Focally asymmetric AF3 dipole with dense fast activity and minimal theta.",
+    "34": "Focal right AF4 dipole with sustained broadband activity.",
+    "40": "Focal T8 projection and repeated fast activity with limited auxiliary alignment.",
+    "44": "Focal right FC6 dipole with recurring rapid activity and weak auxiliary association.",
+    "46": "Focal Fpz map with intermittent fast bursts. Inspect early ROI and baseline preservation."
+  },
+  "reason": "",
+  "model_sha256": "0c8c848fbf2c732d07fc09a0a6784359cfd1fa41a2f7384e270f722c31ba9a57"
+}

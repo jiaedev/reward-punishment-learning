@@ -4,8 +4,8 @@
 
 An independent cognitive neuroscience research project investigating reward gain and punishment avoidance learning using publicly available behavioral and EEG data.
 
-- **Replication:** reproduce the original study's behavioral, reinforcement-learning, and EEG analyses where the available data and methods permit, documenting differences and reproducibility limits.
-- **Exploratory Research:** investigate individual differences in learning and their relationships with behavioral performance and feedback-related frontal midline theta (FMtheta), after validating the data and model estimates.
+- **Technical reproduction** covers digital feedback linkage, reinforcement-learning implementation and model recovery, and cohort EEG processing through trial-level frontal midline theta (FMtheta).
+- **Limited group comparison** examines whether the feedback-valence difference in early FMtheta differs between the reward and punishment tasks. Individual-difference analyses remain future work.
 
 Developing a new reinforcement-learning model is outside the current scope.
 
@@ -13,9 +13,7 @@ Developing a new reinforcement-learning model is outside the current scope.
 
 - To what extent can the original behavioral, reinforcement-learning, and EEG analyses be reproduced?
 - What methodological differences arise between the original analyses and a Python reproduction?
-- How might estimated individual reinforcement-learning parameters, such as learning rate (α) and inverse temperature (β), differ between reward gain and punishment avoidance learning, and how might they relate to behavioral performance and feedback-related FMtheta within each task?
-
-The individual-difference question is provisional and exploratory. Specific hypotheses, measures, and statistical methods will be determined after data and model validation. Parameter-estimation reliability and comparability across tasks remain to be validated. Associations will not be interpreted as causal or confirmatory findings.
+- How does the early FMtheta valence difference vary between the two learning tasks under the prespecified Python measurement and sensitivity analyses?
 
 ## Original Study & Dataset
 
@@ -27,13 +25,7 @@ The [Methods Mapping](docs/methods_mapping.md#participant-reconciliation) record
 
 ## Methodology Overview
 
-The **planned replication**, guided by the original study, comprises:
-
-- **Behavioral analysis:** establish trial identities, choices, feedback, expectations, and reaction times; reproduce the specified performance and adjustment measures.
-- **Reinforcement learning:** fit established Q-learning candidates to estimate parameters, expected values, and prediction errors. Numerical checks and model validation are planned before using estimates for individual differences.
-- **EEG analysis:** implement justified preprocessing and EEG epochs time-locked to feedback; measure FMtheta using time-frequency analysis; reproduce the original feedback-valence effects and regression analyses relating model-derived prediction errors to FMtheta; document differences between the Python implementation and the original analysis methods.
-
-The **proposed extension** examines relationships between supported learning parameters, behavioral measures, and FMtheta. Its analysis choices depend on the validated replication inputs and results. Detailed original methods, implementation gaps, and proposed departures are distinguished in the [Methods Mapping](docs/methods_mapping.md).
+The workflow links feedback records to trial identities, validates Q-learning models using synthetic recovery and a participant-level predictive check, and computes trial-level FMtheta from feedback-locked epochs. The group comparison uses four condition means per participant and fixed QC and method sensitivity checks. Detailed implementation evidence and remaining methodological differences are recorded in the [Methods Mapping](docs/methods_mapping.md).
 
 ## Research Workflow
 
@@ -108,8 +100,8 @@ All 560 trials are shown without final exclusions. Crosses indicate the prior si
 
 The [public snapshot](results/stage5-sub-s1/) contains actual saved outputs, the fitted ICA model and small technical records; it excludes large signal arrays. [Provenance](results/stage5-sub-s1/provenance.json) connects every file to its original local output, hash, generation code and methodological evidence. ICA dossiers and assessments retain their historical pre-approval status; subsequent trial cleaning removed IC04/05/07/15 and retained IC00/01. Their diagnostic band-power plots are distinct from the Morlet/dB FMtheta estimates above.
 
-The Stage 7 checkpoint covers digital feedback linkage for 23 recordings (12,880 events), a fitted-model predictive check for sub-s1, and technical EEG validation through FMtheta for sub-s2. See the [linkage inventory](docs/methods_mapping.md#cohort-inventory-and-analysis-readiness), [predictive check](results/stage7b-sub-s1-predictive-check/report.json), [sub-s2 ICA atlas](results/stage7c-sub-s2-ica/components/component_atlas.pdf), [epoch QC figure](results/stage7c-sub-s2-clean-epoch-theta/epoch_qc.png) and [validation and provenance](results/stage7c-sub-s2-clean-epoch-theta/validation.json). The [approved cohort policy](docs/methods_mapping.md#approved-cohort-eeg-processing-and-trial-use-policy) governs the upcoming batch. Final trial adjudication and cohort scientific analyses are pending.
+The Stage 7 checkpoint covers digital feedback linkage for 23 recordings (12,880 events), a fitted-model predictive check for sub-s1, and technical EEG validation through FMtheta for sub-s2. See the [linkage inventory](docs/methods_mapping.md#cohort-inventory-and-analysis-readiness), [predictive check](results/stage7b-sub-s1-predictive-check/report.json), [sub-s2 ICA atlas](results/stage7c-sub-s2-ica/components/component_atlas.pdf), [epoch QC figure](results/stage7c-sub-s2-clean-epoch-theta/epoch_qc.png) and [validation and provenance](results/stage7c-sub-s2-clean-epoch-theta/validation.json). The [cohort technical handoff](results/stage7c-qc-handoff-final/inventory.json) covers epoch and signal-processing checks for all 23 linked participants, together with provisional QC and trial-level FMtheta. The [approved limited comparison](docs/methods_mapping.md#approved-limited-valencefmtheta-comparison) is pending. Manual trial adjudication, cohort modeling and the individual-difference extension are deferred. See the [restoration guide](docs/restore.md#public-result-checks-and-full-eeg-audit) for the public checks and detailed audit requirements.
 
 Reproduction is constrained by unresolved variable/channel definitions, paper-code modeling discrepancies, incomplete original EEG intermediates, and unavailable supporting material. See the [methodological issue register](docs/methods_mapping.md#open-issues-and-decision-register) for evidence and implications.
 
-As analyses become available, this section will compare original and reproduced results, methodological differences, uncertainty, and limitations. Additional individual-difference findings will be reported separately as exploratory research.
+The approved group comparison will report the interaction estimate, uncertainty and sensitivity results alongside the relevant methodological differences.

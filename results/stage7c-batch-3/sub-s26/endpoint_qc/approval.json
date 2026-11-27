@@ -1,0 +1,39 @@
+{
+  "participant": "sub-s26",
+  "model": "data/derivatives/sub-s26/stage7c_batch_v3/ica/trial-ica.fif",
+  "model_sha256": "7baf1e9d71118480d3d5e176a2a4df57ef35180efc96cd4b3380a7b3235015d2",
+  "seed": 20261110,
+  "remove": [
+    14,
+    16,
+    20,
+    24,
+    32,
+    36
+  ],
+  "additional_reviewed_components_retained": [
+    4
+  ],
+  "derivative": "data/derivatives/sub-s26/stage7c_batch_v3/post_ica",
+  "public": "results/stage7c-batch-3/sub-s26/endpoint_qc",
+  "pilot": "results/stage7c-batch-3/sub-s26/prepare",
+  "fit": "results/stage7c-batch-3/sub-s26/ica",
+  "preparation": "data/derivatives/sub-s26/stage7c_batch_v3/prepare",
+  "assessment": "results/stage7c-batch-3/sub-s26/focused/temporary_effects",
+  "assessment_sha256": "8083c8f15a225016c4b8a4776dcfa013afdec2af3366a31c53edca3aeedc1a94",
+  "additional_review_sha256": "eecf043dfdaae8a4ef8865e63b1162b709b466d5d905e75675ff48a107289fea",
+  "decision_basis": "Researcher approved the six-source focused comparison and retained IC04. Source physiology remains unresolved.",
+  "residual_qc_limit": "REW 66 baseline change requires endpoint review. The Fp2 held step center is outside saved epochs; wider filter spread remains unresolved.",
+  "tail_review": [],
+  "context_review": [
+    {
+      "task": "REW",
+      "trial": 66
+    },
+    {
+      "task": "REW",
+      "trial": 272
+    }
+  ],
+  "trial_status": "All archived; endpoint decisions pending"
+}

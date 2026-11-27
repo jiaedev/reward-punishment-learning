@@ -1,0 +1,2 @@
+block	window_start	window_stop	dominant_step_sample	channel	original_step_uveq	step_at_same_channel_and_sample_uveq	max_remaining_step_in_window_uveq	direct_epoch_overlap	direct_early_envelope_overlap	direct_full_display_envelope_overlap
+1	52224	56320	54617	F6	1213.467578424204	1214.7152697317752	1214.7152697317752			

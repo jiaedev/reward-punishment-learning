@@ -52,16 +52,17 @@ def auxiliary_events(filtered, standardized, selection):
     return summaries,profiles,contrasts,events
 
 
-def diagnostics():
-    out=PUBLIC/"components"
+def diagnostics(public=PUBLIC, model_path=LOCAL/"trial-ica.fif", signal_path=None, participant="sub-s2",
+                held_windows=None):
+    out=public/"components"
     if out.exists():
         raise FileExistsError(out)
-    checks=json.loads((PUBLIC/"fit_checks.json").read_text())
-    assert checks["model_sha256"]==sha(LOCAL/"trial-ica.fif")
-    selection=rows(PUBLIC/"training_windows.tsv")
-    settings=json.loads((PUBLIC/"settings.json").read_text())
-    ica=mne.preprocessing.read_ica(LOCAL/"trial-ica.fif",verbose="ERROR")
-    x=signal_input()
+    checks=json.loads((public/"fit_checks.json").read_text())
+    assert checks["model_sha256"]==sha(model_path)
+    selection=rows(public/"training_windows.tsv")
+    settings=json.loads((public/"settings.json").read_text())
+    ica=mne.preprocessing.read_ica(model_path,verbose="ERROR")
+    x=signal_input() if signal_path is None else np.load(signal_path,mmap_mode="r")
     full=matrix(x,selection)
     assert hashlib.sha256(full[:64].tobytes()).hexdigest()==settings["training_sha256"]
     assert ica.exclude==[] and ica.ch_names==settings["channels"]
@@ -91,8 +92,13 @@ def diagnostics():
     def held(a,b):
         assert not any(a<int(w["output_stop"]) and b>int(w["output_start"]) for w in selection)
         return np.abs((sources(ica,x[:64,a:b])-mu[:,None])/sd[:,None]).max(axis=1)
-    burst=held(995484-77,995484+78)
-    short=np.maximum(held(6*FS,10*FS),held(18*FS,22*FS))
+    if held_windows is None:
+        held_windows = [(995484-77, 995484+78), (6*FS,10*FS), (18*FS,22*FS)]
+    held_values = np.stack([held(a,b) for a,b in held_windows]) if held_windows else np.zeros((1,n))
+    burst=held_values[0]
+    short=held_values[1:].max(axis=0) if len(held_values)>1 else burst
+    if participant!="sub-s2":
+        write_json(public/"held_projections.json",dict(intervals=held_windows,peak_by_window_sd=held_values.tolist()))
     # For each component show a training window with typical RMS, with an absolute time label.
     rms=np.sqrt(np.mean(standardized**2,axis=2))
     representative=np.argmin(np.abs(rms-np.median(rms,axis=0)),axis=0)
@@ -118,7 +124,7 @@ def diagnostics():
         event_delta="Unfiltered source absolute training-z excursion around events: mean over +/-25 samples less mean over both 26-sample flanks at +/-0.20-0.25 s. Diagnostic without independent validation.",
         eog_r="1-10 Hz, 2 s trimmed per edge, pooled, fitted scalp data vs auxiliaries outside ICA.",
         power="Window-wise 2 s Hann Welch, 50% overlap. Integrated fractions relative to 1-100 Hz; HF = 30-45 + 55-90 Hz.",
-        frontal=FRONT,temporal=TEMP,burst_output=[995407,995562],short_output=[[3072,5120],[9216,11264]],
+        frontal=FRONT,temporal=TEMP,held_output_intervals=held_windows,
         peak_scaling="Held interval max absolute source deviation from its training mean / training SD.",
         training_trace="Window with RMS closest to component median across windows.",
         component_exclusions=[],trial_exclusions=[]))
@@ -126,11 +132,14 @@ def diagnostics():
     def draw_map(ax,ic):
         vmax=float(np.abs(maps[:,ic]).max())
         mne.viz.plot_topomap(maps[:,ic],ica.info,axes=ax,show=False,contours=0,vlim=(-vmax,vmax),sensors=False)
-    fig,axes=plt.subplots(7,9,figsize=(13,11),layout="constrained")
+    fig,axes=plt.subplots(int(np.ceil(n/9)),9,figsize=(13,11),layout="constrained")
     for ic,ax in enumerate(axes.flat):
+        if ic>=n:
+            ax.set_axis_off()
+            continue
         draw_map(ax,ic)
         ax.set_title(f"IC{ic:02d}  {stats[ic]['peak_channel']}",fontsize=9)
-    fig.suptitle("sub-s2 | 63 Infomax spatial maps · template positions · independent color scales")
+    fig.suptitle(f"{participant} | {n} Infomax spatial maps · template positions · independent color scales")
     fig.savefig(out/"topographies.png",dpi=145)
     plt.close(fig)
     with PdfPages(out/"component_atlas.pdf") as pdf:
@@ -154,12 +163,12 @@ def diagnostics():
                 d.set_xlabel(f"Seconds  |  r {corr[ic,0]:+.2f}, {corr[ic,1]:+.2f}",fontsize=8)
                 if j==0: d.legend(fontsize=7)
                 for ax in (b,c,d): ax.tick_params(labelsize=7)
-            fig.suptitle(f"sub-s2 | IC{start:02d}–IC{min(n-1,start+6):02d}   •   auxiliary-aligned mean |z|   •   no components removed")
+            fig.suptitle(f"{participant} | IC{start:02d}–IC{min(n-1,start+6):02d}   •   auxiliary-aligned mean |z|   •   no components removed")
             pdf.savefig(fig,dpi=110)
             plt.close(fig)
     fig,axs=plt.subplots(2,1,figsize=(10,6),layout="constrained")
     axs[0].bar(np.arange(n),burst,color="#35658c")
-    axs[0].set(ylabel="Peak |training SD|",xlabel="Sub-s2 component",title="Held common disturbance | ±150 ms around sample 995484")
+    axs[0].set(ylabel="Peak |training SD|",xlabel="Sub-s2 component",title="First held interval | source projection")
     axs[1].scatter(temporal,hf,c=front,cmap="viridis")
     for i in np.argsort(temporal*hf)[-5:]:
         axs[1].annotate(stats[i]["component"],(temporal[i],hf[i]),fontsize=8)

@@ -1,0 +1,4 @@
+endpoint	technical_unavailable	recommend_include	recommend_exclude	hold
+early_fmtheta	0	495	0	65
+late_tfr	0	495	0	65
+pe_eeg	0	0	0	560

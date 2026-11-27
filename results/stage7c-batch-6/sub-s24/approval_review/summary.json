@@ -1,0 +1,140 @@
+{
+  "status": "researcher_approval_pending",
+  "recommend_remove": [
+    18,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    30,
+    32,
+    33,
+    34,
+    36,
+    43
+  ],
+  "model_sha256": "897f6b875356acb52fd5adbd90015b19dd020f6eef321fc6356d006c40274df6",
+  "assessment_sha256": "8141fe17eacdf0e59ca26c0938080600976ede243bc045fd83b5cc3779ca3095",
+  "paired_sha256": "5981b8c115d53ef41ef1282f89d2507f0a2efe88f1088fc8726ed2b5a0f76f84",
+  "initial_assessment_sha256": "9a0b268a932973b853b4cde7467fe4b8816a21cc0a00e7663d3e9ab3b8344cea",
+  "training_settings_sha256": "b58bec2ae68749a35dcf871c130f661c77f55c2aee31a525adcc93692ce91c9c",
+  "iteration_trace_sha256": "7d6a735f6af15d67e0adf476d213990cdd408537610a60b85fbacbb14b96a303",
+  "fixed_seed": 20261110,
+  "internal_restart_log": [
+    "... lowering learning rate to 0.00108613\n... re-starting...",
+    "... lowering learning rate to 0.000977521\n... re-starting...",
+    "... lowering learning rate to 0.000879769\n... re-starting...",
+    "... lowering learning rate to 0.000791792\n... re-starting...",
+    "... lowering learning rate to 0.000712613\n... re-starting..."
+  ],
+  "final_step": {
+    "step": 198,
+    "learning_rate": 7.221413810180874e-10,
+    "weight_change": 9.293828008589255e-13,
+    "angle_deg": 54.85340055211343
+  },
+  "reconstruction_and_reload_probes": {
+    "training": {
+      "reconstruction_max_abs_v": 7.047314121155779e-19,
+      "reload_relative_max_error": 0.0
+    },
+    "held_0": {
+      "reconstruction_max_abs_v": 1.3552527156068805e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_1": {
+      "reconstruction_max_abs_v": 6.420509740187597e-19,
+      "reload_relative_max_error": 0.0
+    },
+    "held_2": {
+      "reconstruction_max_abs_v": 1.1384122811097797e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_3": {
+      "reconstruction_max_abs_v": 9.75781955236954e-19,
+      "reload_relative_max_error": 0.0
+    },
+    "held_4": {
+      "reconstruction_max_abs_v": 9.385125055577648e-19,
+      "reload_relative_max_error": 0.0
+    }
+  },
+  "component_stability_scope": "Archived maps, time courses, spectra and auxiliary evidence support the focal fast-source proposal. Seed-to-seed agreement was not assessed.",
+  "archive_trial_count": 560,
+  "signed_fmtheta_distribution": {
+    "mean": -0.011576371245560012,
+    "median": -0.013543073497226832,
+    "q05": -0.43046828107916996,
+    "q95": 0.4447323070474146,
+    "min": -1.2790618341371838,
+    "max": 0.940502152972261
+  },
+  "p95_absolute_db": 0.5358756097653634,
+  "pooled_lateral_fast_power_change_pct": -63.47636782537346,
+  "median_prenormalization_power_pct": {
+    "roi": -1.1703869144607804,
+    "baseline": -1.2163383595709676
+  },
+  "maximum_case": {
+    "task": "REW",
+    "trial": 206,
+    "delta_db": -1.2790618341371838,
+    "post_log_change": -1.0772567944639917,
+    "base_log_change": 0.20180503967320362
+  },
+  "maximum_case_prenormalization_power_change_pct": {
+    "roi": -18.41304981045009,
+    "baseline": 1.0914598578849466
+  },
+  "maximum_case_recomputed_error_db": 0.0,
+  "largest_individual_contributors": [
+    {
+      "component": "IC23",
+      "peak_channel": "F6",
+      "artifact_evidence": "Focal F6 map with dense ongoing fast activity.",
+      "peak_channel_fast_power_change_pct": -80.71425712562171,
+      "aux1_r": "0.05360474401906577",
+      "aux2_r": "-0.02106830810361889",
+      "roi_theta_fraction": "0.015389825109798538",
+      "single_p95_abs_fmtheta_db": 0.25542981976045137,
+      "single_max_abs_fmtheta_db": 0.3865785193007927,
+      "single_max_case": "PUN 89",
+      "target_roi_log_change_db": -0.19323276234523235,
+      "target_baseline_log_change_db": 0.18954193797706864,
+      "target_fmtheta_change_db": -0.382774700322301
+    },
+    {
+      "component": "IC25",
+      "peak_channel": "AF7",
+      "artifact_evidence": "Focal left AF7 projection with episodic fast bursts and little theta.",
+      "peak_channel_fast_power_change_pct": -68.58018708598705,
+      "aux1_r": "-0.06802568220637155",
+      "aux2_r": "-0.05342629722010573",
+      "roi_theta_fraction": "0.035935403198819396",
+      "single_p95_abs_fmtheta_db": 0.2950633397950487,
+      "single_max_abs_fmtheta_db": 0.642523318109062,
+      "single_max_case": "PUN 227",
+      "target_roi_log_change_db": -0.3355591808442284,
+      "target_baseline_log_change_db": -0.008291561447293816,
+      "target_fmtheta_change_db": -0.3272676193969346
+    },
+    {
+      "component": "IC33",
+      "peak_channel": "F8",
+      "artifact_evidence": "Focal F8 projection with abrupt isolated fast bursts.",
+      "peak_channel_fast_power_change_pct": -51.79006031491053,
+      "aux1_r": "0.06184663114691677",
+      "aux2_r": "0.00450299156399341",
+      "roi_theta_fraction": "0.03559123343962741",
+      "single_p95_abs_fmtheta_db": 0.2423977631362231,
+      "single_max_abs_fmtheta_db": 0.514374728762927,
+      "single_max_case": "REW 237",
+      "target_roi_log_change_db": -0.18497608848508662,
+      "target_baseline_log_change_db": 0.0935283890648293,
+      "target_fmtheta_change_db": -0.2785044775499159
+    }
+  ],
+  "residual_step_evidence": "results/stage7c-batch-6/sub-s24/held_step_review.tsv"
+}

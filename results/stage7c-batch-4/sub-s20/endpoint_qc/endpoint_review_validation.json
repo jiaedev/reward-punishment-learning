@@ -1,0 +1,91 @@
+{
+  "status": "recommendations_ready_researcher_adjudication_pending",
+  "trial_count": 560,
+  "preexisting_qc_flags": {
+    "any_review": 114,
+    "signal_review": 100,
+    "low_baseline": 12,
+    "edge": 6,
+    "fm_outlier": 0
+  },
+  "sensitivity": {
+    "baseline53_db": {
+      "median_abs_db": 0.011173736661581612,
+      "max_abs_db": 0.0625943713093875
+    },
+    "six_bin_phase_0_db": {
+      "median_abs_db": 0.2894507179597672,
+      "max_abs_db": 1.4440915687790827
+    },
+    "six_bin_phase_1_db": {
+      "median_abs_db": 0.07784840881322941,
+      "max_abs_db": 0.6451798619925819
+    },
+    "six_bin_phase_2_db": {
+      "median_abs_db": 0.3031570087419857,
+      "max_abs_db": 1.5212754145947067
+    }
+  },
+  "context_count": 8,
+  "max_abs_context_db": 8.988854048652684e-06,
+  "endpoint_counts": [
+    {
+      "endpoint": "early_fmtheta",
+      "technical_unavailable": 0,
+      "recommend_include": 445,
+      "recommend_exclude": 0,
+      "hold": 115
+    },
+    {
+      "endpoint": "late_tfr",
+      "technical_unavailable": 1,
+      "recommend_include": 445,
+      "recommend_exclude": 0,
+      "hold": 114
+    },
+    {
+      "endpoint": "pe_eeg",
+      "technical_unavailable": 0,
+      "recommend_include": 0,
+      "recommend_exclude": 0,
+      "hold": 560
+    }
+  ],
+  "masked_fields_omitted": [
+    "task",
+    "trial",
+    "feedback valence",
+    "PE",
+    "FMtheta value",
+    "condition effects"
+  ],
+  "review_key_relative": "data/derivatives/sub-s20/stage7c_batch_v4/post_ica/endpoint_review_key.tsv",
+  "review_group_order": "Existing signal, edge and baseline flag combination plus late support; ties by shuffled review ID.",
+  "grouped_profile_counts": {
+    "amplitude+step+anterior|late_supported": 1,
+    "amplitude+step+hf+low_baseline|late_supported": 1,
+    "amplitude+step+hf|late_supported": 14,
+    "amplitude+step|late_supported": 2,
+    "edge|late_support_missing": 1,
+    "edge|late_supported": 5,
+    "hf+low_baseline|late_supported": 2,
+    "hf|late_supported": 26,
+    "low_baseline|late_supported": 8,
+    "none|late_supported": 446,
+    "step+hf|late_supported": 28,
+    "step+low_baseline|late_supported": 1,
+    "step|late_supported": 25
+  },
+  "reviewers_use_key_only_after_masked_review": true,
+  "targeted_support_cases": [
+    {
+      "task": "PUN",
+      "trial": "257"
+    }
+  ],
+  "review_script_sha256": "22cc12648d8b9f15537ebd13bd3687bf7af4f644cf94688ed5f61e97dca21055",
+  "derivative_sha256_verified": "ec5c6748c1d9fa5a872fae3459e3975b5b1614d303a9d1648596485459ae3cf7",
+  "technical_late_rule": "Full planned theta display under same-block support. No late TFR was calculated.",
+  "prior_pilot_proxy_not_applied": true,
+  "final_trial_exclusions": []
+}

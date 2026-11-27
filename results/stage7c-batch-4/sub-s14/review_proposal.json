@@ -1,0 +1,27 @@
+{
+  "participant": "sub-s14",
+  "candidates": [
+    20,
+    21,
+    22,
+    24,
+    27,
+    28,
+    33,
+    37,
+    42
+  ],
+  "rationale": {
+    "20": "Focal T8 projection with persistent fast activity and minimal theta.",
+    "21": "Focal left FC5 dipole with repeated rapid deflections and a spectrum rising toward high frequencies.",
+    "22": "Focal T7 projection with sustained fast bursts and limited theta.",
+    "24": "Focal F5 dipole with recurrent rapid activity and limited auxiliary alignment.",
+    "27": "Focal right TP8 map with dense fast activity and weak auxiliary alignment.",
+    "28": "Focal left TP7 map with recurrent abrupt activity and broadband fast content.",
+    "33": "Focal right C6 dipole with bursts of rapid activity and low theta contribution.",
+    "37": "Focal AF3 map with recurrent broadband activity. Test frontal ROI and baseline preservation.",
+    "42": "Focal left posterior P7 dipole with repeated fast activity and weak auxiliary association."
+  },
+  "reason": "",
+  "model_sha256": "7fd0897479801be97fb898854dbae1b6ca8f1a301471e4872e6bd0fdc4fb4857"
+}

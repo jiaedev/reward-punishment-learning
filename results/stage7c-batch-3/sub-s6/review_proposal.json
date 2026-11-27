@@ -1,0 +1,25 @@
+{
+  "participant": "sub-s6",
+  "candidates": [
+    14,
+    15,
+    18,
+    21,
+    33,
+    35,
+    37,
+    39
+  ],
+  "rationale": {
+    "14": "Focal left lateral FC5 map with sustained fast activity and broad high-frequency power.",
+    "15": "Focal left temporal T7 map and variable fast bursts with little theta.",
+    "18": "Focal right frontal F6 map and persistent fast oscillations with little theta.",
+    "21": "Focal right temporal T8 map and sustained broadband activity.",
+    "33": "Left central-lateral C5 map and broadband fast activity with weak EOG alignment.",
+    "35": "Right central-lateral C6 map with fluctuating broadband activity and little theta.",
+    "37": "Focal right anterior AF4 map with burst-like fast activity and low theta contribution.",
+    "39": "Focal left posterior temporal TP7 map with intermittent fast activity and weak EOG alignment."
+  },
+  "reason": "",
+  "model_sha256": "19874ac28ebe91f6a8ce72459732b7903fafb04c222e1bab9c6588b0ccc8d85a"
+}

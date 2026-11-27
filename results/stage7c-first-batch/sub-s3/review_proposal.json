@@ -1,0 +1,20 @@
+{
+  "participant": "sub-s3",
+  "candidates": [
+    9,
+    10,
+    19,
+    21,
+    30,
+    43
+  ],
+  "rationale": {
+    "9": "Focal F7 map and sustained broadband fast activity.",
+    "10": "Focal FC5 map and broadband fast activity.",
+    "19": "Focal T8 map with short repeated spikes and broad power. Source unresolved.",
+    "21": "F6 focal map and broad fast power with recurring bursts. Held disturbances project broadly.",
+    "30": "Focal TP7 map with periodic sharp deflections and broad fast power. Source unresolved.",
+    "43": "Focal TP8 map with burst-like broadband activity."
+  },
+  "model_sha256": "19a6b04f9af76756fe8d095b22f4539a3f39fb6e3360a58bdc2a813b4a0ae35c"
+}

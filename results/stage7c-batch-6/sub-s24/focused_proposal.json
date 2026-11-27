@@ -1,0 +1,35 @@
+{
+  "participant": "sub-s24",
+  "candidates": [
+    18,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    30,
+    32,
+    33,
+    34,
+    36,
+    43
+  ],
+  "rationale": {
+    "18": "Highly focal left TP7 projection with repeated isolated sharp fast fluctuations.",
+    "20": "Focal F7 projection and recurrent broadband activity; inspect its slower contribution.",
+    "21": "Very focal right TP8 map with repeated sharp fast deflections and negligible theta.",
+    "23": "Focal F6 map with dense ongoing fast activity.",
+    "24": "Highly focal right T8 projection with bursts of rapid broadband activity.",
+    "25": "Focal left AF7 projection with episodic fast bursts and little theta.",
+    "26": "Focal left T7 map with rapid bouts and weak auxiliary alignment.",
+    "30": "Focal C6 dipole with intermittent sharp bursts and high fast-power fraction.",
+    "32": "Focal left FC5 dipole with a clear rapid transient and broadband power.",
+    "33": "Focal F8 projection with abrupt isolated fast bursts.",
+    "34": "Focal F5 map and short sharp bursts with little theta.",
+    "36": "Focal left C5 projection with rapid bouts and weak auxiliary alignment.",
+    "43": "Focal right AF4 dipole and recurrent sharp activity; test nearby ROI preservation."
+  },
+  "reason": "Retain IC05, IC14 and IC53 in the focused recommendation. IC05 gives large local benefit at O2 but strongly influences both baseline and early ROI on REW 27 and 242. The anterior IC14 and IC53 projections contribute much of the PUN 89 baseline change. Preserve the three mixed-impact sources while evaluating the other candidates once as a joint subset.",
+  "model_sha256": "897f6b875356acb52fd5adbd90015b19dd020f6eef321fc6356d006c40274df6"
+}

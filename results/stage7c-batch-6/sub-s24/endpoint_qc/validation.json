@@ -1,0 +1,490 @@
+{
+  "status": "technical_validation_passed_final_trial_use_pending",
+  "participant": "sub-s24",
+  "approval": {
+    "participant": "sub-s24",
+    "model": "data/derivatives/sub-s24/stage7c_batch_v6/ica/trial-ica.fif",
+    "model_sha256": "897f6b875356acb52fd5adbd90015b19dd020f6eef321fc6356d006c40274df6",
+    "seed": 20261110,
+    "remove": [
+      18,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      30,
+      32,
+      33,
+      34,
+      36,
+      43
+    ],
+    "additional_reviewed_components_retained": [
+      0
+    ],
+    "derivative": "data/derivatives/sub-s24/stage7c_batch_v6/post_ica",
+    "public": "results/stage7c-batch-6/sub-s24/endpoint_qc",
+    "pilot": "results/stage7c-batch-6/sub-s24/prepare",
+    "fit": "results/stage7c-batch-6/sub-s24/ica",
+    "preparation": "data/derivatives/sub-s24/stage7c_batch_v6/prepare",
+    "assessment": "results/stage7c-batch-6/sub-s24/focused/temporary_effects",
+    "assessment_sha256": "8141fe17eacdf0e59ca26c0938080600976ede243bc045fd83b5cc3779ca3095",
+    "paired_trials_sha256": "5981b8c115d53ef41ef1282f89d2507f0a2efe88f1088fc8726ed2b5a0f76f84",
+    "component_review_sha256": "fb08c3af64605fefe3f6a8d6af5072793e17c649a8c462d631270885545da29a",
+    "focused_review_sha256": "a5ee390f09f173a2f4304353c983cdb02b4c91e7baec2d03ca02a1425f8a3079",
+    "candidate_evidence_sha256": "c70a5993711982a812a08167dabf489a836220f217fd0067ed64eeef65195cb2",
+    "decision_basis": "Researcher approved the focused set and retained every unlisted component. Source physiology and between-seed stability remain unresolved.",
+    "residual_qc_limit": "IC00 retained. Residual ocular activity, recording disturbances and filter spread remain possible.",
+    "tail_review": [],
+    "context_review": [
+      {
+        "task": "REW",
+        "trial": 206
+      }
+    ],
+    "trial_status": "All archived. Endpoint decisions pending."
+  },
+  "source_hashes": {
+    "results/stage7c-batch-6/sub-s24/endpoint_qc/approval.json": "bcbc543e46d937de13bf62b88175886784db26ee1de8bfd0d6eb4ec54f57c9a9",
+    "data/derivatives/sub-s24/stage7c_batch_v6/prepare/analysis_input.npy": "2049d54729c4ff6ed3bcfac143192bf37e2324f4b47469a8f99618f775bc88a5",
+    "data/derivatives/sub-s24/stage7c_batch_v6/ica/trial-ica.fif": "897f6b875356acb52fd5adbd90015b19dd020f6eef321fc6356d006c40274df6",
+    "results/stage7c-batch-6/sub-s24/ica/settings.json": "b58bec2ae68749a35dcf871c130f661c77f55c2aee31a525adcc93692ce91c9c",
+    "results/stage7c-batch-6/sub-s24/ica/training_windows.tsv": "d59ed43daf3b83c9b6f43bd8e2f5f3f8c45e875cce5e6bbc5f535628dc75b7bf",
+    "results/stage7c-batch-6/sub-s24/prepare/summary.json": "e4b5bdc6075b7bcf16ba5c3be7880cebd4b4a253fc9ee62a4348aeb88ab7a12b",
+    "results/stage7c-batch-6/sub-s24/prepare/trial_coordinates.tsv": "3f5908f102af4fca52389e992e80100c2f76bf6be46378ae3bcaa487f66f052e",
+    "data/derivatives/sub-s24/stage7c_batch_v6/prepare/events.tsv": "f6074fff24e21a8121cb2c4f61403a902f87d2331ce37997fff45e3073bbf2fe",
+    "scripts/validate_clean_epochs.py": "acd36341ed09f0a770d5e9a5aa0ef483b9b651ce65f38c1b1395829908f46f1c",
+    "scripts/compute_fmtheta.py": "9862d94a4734064f1b8bebc03e1185ef7ca8c4d49fd2bb1b0260a0c9cc315b52",
+    "scripts/create_feedback_epochs.py": "b837f65697b7d741314d10d7e28c28ff9474132486ba9ccc34bf6e2631b18f18",
+    "scripts/fit_ica_trial.py": "91fb666146ed58f85d56665e7e3fb81b96dba172ec304537ac5b2c04515fce16",
+    "scripts/validate_tfr_settings.py": "afd0e2f19157f94d994de5956356c69202b82d62998c82e8d2ab6bf586ce3524",
+    "uv.lock": "f2c657ce15ecb48497e1789b71cc619630ae88629c8168cd5d12a2216faf7f94",
+    "results/stage7c-batch-6/sub-s24/focused/temporary_effects/assessment.json": "8141fe17eacdf0e59ca26c0938080600976ede243bc045fd83b5cc3779ca3095",
+    "results/stage7c-batch-6/sub-s24/focused/temporary_effects/paired_trials.tsv": "5981b8c115d53ef41ef1282f89d2507f0a2efe88f1088fc8726ed2b5a0f76f84",
+    "results/stage7c-batch-6/sub-s24/focused/temporary_effects/channel_metrics.tsv": "91249bbd12d0f40f001f0d762056cd372657375e74e22fc78d9e96846b3a3fec"
+  },
+  "files": {
+    "analysis_cleaned.npy": {
+      "bytes": 1272201344,
+      "sha256": "fdcc2e50a13192bb061c5178bfd02f14a5e608490a3be8dacca61b3ded9cf548"
+    },
+    "baseline_power.npy": {
+      "bytes": 483968,
+      "sha256": "f3641f1417f1770c8dfa82dd66987ee6aad7ffde95cd23d3cd0661a35478a8b3"
+    },
+    "epoch_channel_qc.npz": {
+      "bytes": 1678596,
+      "sha256": "4bcddf9cf48ae9f4dedbd197332a833504d8d544f75a3c3952c56a4ad4d45eac"
+    },
+    "epoch_times_s.npy": {
+      "bytes": 18568,
+      "sha256": "df195c8e1d19255bcdb7547be2c01568cc60674d9cbc8d7e8a48634cd4d35ff2"
+    },
+    "epochs.npy": {
+      "bytes": 681542528,
+      "sha256": "854a47ffefc73daf478e015e17ead9d0d38702b0c7703a951b49f835a5020f15"
+    },
+    "frequencies_hz.npy": {
+      "bytes": 272,
+      "sha256": "aa6a03734a14efd94444bb2f3eb61b9f53c644f8d04060b151523c72084bb639"
+    },
+    "roi_db.npy": {
+      "bytes": 62415488,
+      "sha256": "c2b70d1d1adefa7af4e9d6827fc236d6754362d930e4887aadb58ca557b6ea31"
+    },
+    "roi_power.npy": {
+      "bytes": 62415488,
+      "sha256": "4038cc20722b29e55f09f4598236e7946f625c66af57d38020fa8f8e8002a847"
+    },
+    "roi_times_s.npy": {
+      "bytes": 1160,
+      "sha256": "bffa89e5df3808fad4e6f1ab6a83bfb681126bbfb6de3a22bdd5e42ed445171e"
+    }
+  },
+  "clean_validation": {
+    "kept_sources": 9.41080546823514e-13,
+    "removed_sources": 8.120238067282548e-13,
+    "scalp_mean_v": 7.369186641112413e-20,
+    "chunk_readback_sha256": "5589cd6b7be6294ca5bde5a86b5d8bee0a391af68324bf352d8394c3f9954ee8",
+    "file_sha256": "fdcc2e50a13192bb061c5178bfd02f14a5e608490a3be8dacca61b3ded9cf548",
+    "auxiliary_exact": true
+  },
+  "prior_diagnostic_max_errors": {
+    "fmtheta_db": 0.0,
+    "baseline_power_relative": 0.0,
+    "roi_power_relative": 0.0,
+    "hf_power_relative": 5.551115123125783e-16
+  },
+  "manual_convolution_max_pointwise_db": 1.509903313490213e-14,
+  "manual_epoch_indices": [
+    0,
+    113
+  ],
+  "channels": [
+    "Fp1",
+    "AF7",
+    "AF3",
+    "F1",
+    "F3",
+    "F5",
+    "F7",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "C1",
+    "C3",
+    "C5",
+    "T7",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "P1",
+    "P3",
+    "P5",
+    "P7",
+    "P9",
+    "PO7",
+    "PO3",
+    "O1",
+    "Iz",
+    "Oz",
+    "POz",
+    "Pz",
+    "CPz",
+    "Fpz",
+    "Fp2",
+    "AF8",
+    "AF4",
+    "AFz",
+    "Fz",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT8",
+    "FC6",
+    "FC4",
+    "FC2",
+    "FCz",
+    "Cz",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "TP8",
+    "CP6",
+    "CP4",
+    "CP2",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "P10",
+    "PO8",
+    "PO4",
+    "O2",
+    "EOG1",
+    "EOG2"
+  ],
+  "blocks": [
+    {
+      "block": 1,
+      "native_start": 0,
+      "native_stop": 866304,
+      "output_start": 0,
+      "output_stop": 433152,
+      "duration_s": 846.0
+    },
+    {
+      "block": 2,
+      "native_start": 866304,
+      "native_stop": 1105920,
+      "output_start": 433152,
+      "output_stop": 552960,
+      "duration_s": 234.0
+    },
+    {
+      "block": 3,
+      "native_start": 1105920,
+      "native_stop": 1573888,
+      "output_start": 552960,
+      "output_stop": 786944,
+      "duration_s": 457.0
+    },
+    {
+      "block": 4,
+      "native_start": 1573888,
+      "native_stop": 1887232,
+      "output_start": 786944,
+      "output_stop": 943616,
+      "duration_s": 306.0
+    },
+    {
+      "block": 5,
+      "native_start": 1887232,
+      "native_stop": 2131968,
+      "output_start": 943616,
+      "output_stop": 1065984,
+      "duration_s": 239.0
+    },
+    {
+      "block": 6,
+      "native_start": 2131968,
+      "native_stop": 2483200,
+      "output_start": 1065984,
+      "output_stop": 1241600,
+      "duration_s": 343.0
+    },
+    {
+      "block": 7,
+      "native_start": 2483200,
+      "native_stop": 3259392,
+      "output_start": 1241600,
+      "output_stop": 1629696,
+      "duration_s": 758.0
+    },
+    {
+      "block": 8,
+      "native_start": 3259392,
+      "native_stop": 3663872,
+      "output_start": 1629696,
+      "output_stop": 1831936,
+      "duration_s": 395.0
+    },
+    {
+      "block": 9,
+      "native_start": 3663872,
+      "native_stop": 4179968,
+      "output_start": 1831936,
+      "output_stop": 2089984,
+      "duration_s": 504.0
+    },
+    {
+      "block": 10,
+      "native_start": 4179968,
+      "native_stop": 4818944,
+      "output_start": 2089984,
+      "output_stop": 2409472,
+      "duration_s": 624.0
+    }
+  ],
+  "task_order": [
+    "REW",
+    "PUN"
+  ],
+  "removed": [
+    18,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    30,
+    32,
+    33,
+    34,
+    36,
+    43
+  ],
+  "retained_components": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    22,
+    27,
+    28,
+    29,
+    31,
+    35,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "shape_epochs": [
+    560,
+    66,
+    2305
+  ],
+  "shape_pointwise": [
+    560,
+    6,
+    18,
+    129
+  ],
+  "shape_baseline": [
+    560,
+    6,
+    18
+  ],
+  "axes": [
+    "epoch_index",
+    "ROI_channel",
+    "frequency_Hz",
+    "ROI_time_s"
+  ],
+  "channels_roi": [
+    "Fz",
+    "F1",
+    "F2",
+    "FCz",
+    "FC1",
+    "FC2"
+  ],
+  "frequencies_hz": [
+    4.18,
+    4.4,
+    4.62,
+    4.84,
+    5.06,
+    5.28,
+    5.5,
+    5.72,
+    5.94,
+    6.16,
+    6.38,
+    6.6,
+    6.82,
+    7.04,
+    7.26,
+    7.48,
+    7.7,
+    7.92
+  ],
+  "fs": 512,
+  "epoch_offsets_inclusive": [
+    -768,
+    1536
+  ],
+  "reference": "Inherited 64-scalp average, reader-scaled volt units; physical calibration unresolved",
+  "transform": "First 52 samples mean-subtracted per channel; 20-sample sin-squared taper on both edges; 7-cycle zero-mean complex Morlet, zero extension; power is squared magnitude; arithmetic power baseline per trial/channel/frequency, then 10*log10 ratio before averaging.",
+  "power_baseline_inclusive": [
+    615,
+    665
+  ],
+  "roi_inclusive": [
+    896,
+    1024
+  ],
+  "baseline_min": 2.293418937948215e-13,
+  "baseline_max": 7.477489433253177e-09,
+  "qc_method": "Stage 5 within-task log robust z >5 for scalp channel PTP/step/fast power or anterior mean PTP, anterior EOG correlations descriptive; any log-baseline z < -5 or abs(scalar FMtheta z) >5 for review. Tail and 6 s edge flags are separate. None implies trial rejection.",
+  "wavelet_geometry": {
+    "half_support_samples": 682,
+    "earliest_baseline_before_epoch_samples": 67
+  },
+  "counts": [
+    {
+      "task": "REW",
+      "valence": "positive",
+      "n": 164,
+      "amplitude": 19,
+      "step": 28,
+      "hf": 30,
+      "anterior": 0,
+      "tail": 0,
+      "signal_review": 44,
+      "edge": 3,
+      "low_baseline": 7,
+      "fm_outlier": 0,
+      "any_review": 52,
+      "excluded": 0
+    },
+    {
+      "task": "REW",
+      "valence": "negative",
+      "n": 116,
+      "amplitude": 6,
+      "step": 14,
+      "hf": 14,
+      "anterior": 0,
+      "tail": 0,
+      "signal_review": 17,
+      "edge": 7,
+      "low_baseline": 1,
+      "fm_outlier": 0,
+      "any_review": 23,
+      "excluded": 0
+    },
+    {
+      "task": "PUN",
+      "valence": "positive",
+      "n": 168,
+      "amplitude": 20,
+      "step": 30,
+      "hf": 20,
+      "anterior": 0,
+      "tail": 0,
+      "signal_review": 38,
+      "edge": 1,
+      "low_baseline": 7,
+      "fm_outlier": 0,
+      "any_review": 45,
+      "excluded": 0
+    },
+    {
+      "task": "PUN",
+      "valence": "negative",
+      "n": 112,
+      "amplitude": 12,
+      "step": 16,
+      "hf": 14,
+      "anterior": 0,
+      "tail": 0,
+      "signal_review": 25,
+      "edge": 5,
+      "low_baseline": 2,
+      "fm_outlier": 0,
+      "any_review": 32,
+      "excluded": 0
+    }
+  ],
+  "versions": [
+    "1.13.2",
+    "2.4.6",
+    "1.17.1"
+  ],
+  "excluded_trials": []
+}

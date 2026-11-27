@@ -1,0 +1,8 @@
+{
+  "status": "isolated_diagnostic",
+  "model_sha256": "6e18e2a73c01d178cf60f60cd2f143917c3fb1934a08b24cb65e8dd60acc2663",
+  "candidates": [
+    0
+  ],
+  "assessment_sha256": "cda4100b8dee96a912113e977c47dce614216c015644f9cc9429538766679497"
+}

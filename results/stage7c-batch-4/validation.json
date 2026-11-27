@@ -1,0 +1,138 @@
+{
+  "participants": [
+    {
+      "participant": "sub-s10",
+      "model_sha256": "96b1a2d6c6984f0ea86ae7784d39288fb46b958753391770815573520aa1c970",
+      "proposed_removal": [
+        2,
+        20,
+        21,
+        22,
+        24,
+        33,
+        34,
+        35
+      ],
+      "recommendation_source": "results/stage7c-batch-4/sub-s10/temporary_effects/assessment.json",
+      "assessment_sha256": "0df9657e41f6eee0ac5d8106b9f5846e01899af9f7331df42e56d8033f57964f",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "PUN",
+        "trial": "28",
+        "absolute_difference_db": 6.217248937900877e-15
+      },
+      "derivative_files": 7,
+      "derivative_bytes": 2598220623,
+      "public_review_pages": 9,
+      "paired_trials_sha256": "4d4bd83abd20d47f025edcdf2977ad055ca3895348fbe35a28bfc24b683529b7",
+      "component_review_sha256": "ff0f5155b921a81fcfc521568e1e22e889e5bfba55779c6d58d8eefb50eeca34",
+      "final_ready": "results/stage7c-batch-4/sub-s10/review_ready.json",
+      "initial_comparison": "results/stage7c-batch-4/sub-s10/temporary_effects/assessment.json",
+      "isolated_ocular_check": "results/stage7c-batch-4/sub-s10/ocular_check/temporary_effects/assessment.json",
+      "state": "awaiting_researcher_ica_removal_approval"
+    },
+    {
+      "participant": "sub-s14",
+      "model_sha256": "7fd0897479801be97fb898854dbae1b6ca8f1a301471e4872e6bd0fdc4fb4857",
+      "proposed_removal": [
+        20,
+        21,
+        22,
+        24,
+        27,
+        28,
+        33,
+        37,
+        42
+      ],
+      "recommendation_source": "results/stage7c-batch-4/sub-s14/temporary_effects/assessment.json",
+      "assessment_sha256": "f615f7592a1f2bb357a8a24fe3f00a80f6f5c0fcd4c4c742734251c7da3e7314",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "REW",
+        "trial": "9",
+        "absolute_difference_db": 0.0
+      },
+      "derivative_files": 7,
+      "derivative_bytes": 2665807072,
+      "public_review_pages": 9,
+      "paired_trials_sha256": "91f36c2badd6d707b9152908ccab1742569a56dddf4259a20ff23c45ab6bccb3",
+      "component_review_sha256": "80863e23dbd76cadc9b43536d5000f65c77cf33c704aeccf6ea8d96a4c3a608c",
+      "final_ready": "results/stage7c-batch-4/sub-s14/review_ready.json",
+      "initial_comparison": "results/stage7c-batch-4/sub-s14/temporary_effects/assessment.json",
+      "isolated_ocular_check": "results/stage7c-batch-4/sub-s14/ocular_check/temporary_effects/assessment.json",
+      "state": "awaiting_researcher_ica_removal_approval"
+    },
+    {
+      "participant": "sub-s20",
+      "model_sha256": "0c8c848fbf2c732d07fc09a0a6784359cfd1fa41a2f7384e270f722c31ba9a57",
+      "proposed_removal": [
+        5,
+        12,
+        20,
+        22,
+        27,
+        31,
+        32,
+        34,
+        40,
+        44,
+        46
+      ],
+      "recommendation_source": "results/stage7c-batch-4/sub-s20/focused/temporary_effects/assessment.json",
+      "assessment_sha256": "581fba82ff1dfa416987df0357cfc9524f23fcbe7555e48eb29d6282f2c455ad",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "REW",
+        "trial": "186",
+        "absolute_difference_db": 3.1530333899354446e-14
+      },
+      "derivative_files": 7,
+      "derivative_bytes": 2625796414,
+      "public_review_pages": 9,
+      "paired_trials_sha256": "79e08112867f1fe4db1225a971d5407e06ffe657d8e55bef2c7079f284934185",
+      "component_review_sha256": "3a170344517d9edeff43cb766ebc816d9eef0930fd3ab32db470b787114573be",
+      "final_ready": "results/stage7c-batch-4/sub-s20/focused/review_ready.json",
+      "initial_comparison": "results/stage7c-batch-4/sub-s20/temporary_effects/assessment.json",
+      "isolated_ocular_check": "results/stage7c-batch-4/sub-s20/ocular_check/temporary_effects/assessment.json",
+      "state": "awaiting_researcher_ica_removal_approval"
+    },
+    {
+      "participant": "sub-s25",
+      "model_sha256": "16a40929d1f7b862497a7e38b9bd7fc683908960d36043e155e249924000c275",
+      "proposed_removal": [
+        15,
+        19,
+        20,
+        22,
+        23,
+        30,
+        33,
+        38,
+        41,
+        47
+      ],
+      "recommendation_source": "results/stage7c-batch-4/sub-s25/focused/temporary_effects/assessment.json",
+      "assessment_sha256": "5a202d8af8d5893ca45e6fee80849c3fea020f923ed48384ea01dcefb16e7b19",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "REW",
+        "trial": "9",
+        "absolute_difference_db": 7.993605777301127e-15
+      },
+      "derivative_files": 7,
+      "derivative_bytes": 2532260915,
+      "public_review_pages": 9,
+      "paired_trials_sha256": "ef34f864aafd991a558e8e0b177f4731da5f6f3ea9089847482e907afff640cf",
+      "component_review_sha256": "9015aa2a2dcc46c78f9aaac20d7bb9b8b11d36c7dcd63b9d58d7f801667b33ef",
+      "final_ready": "results/stage7c-batch-4/sub-s25/focused/review_ready.json",
+      "initial_comparison": "results/stage7c-batch-4/sub-s25/temporary_effects/assessment.json",
+      "isolated_ocular_check": "results/stage7c-batch-4/sub-s25/ocular_check/temporary_effects/assessment.json",
+      "state": "awaiting_researcher_ica_removal_approval"
+    }
+  ],
+  "first_seed": 20261110,
+  "branch_hashes_and_trial_geometry_verified": true,
+  "backup_discovery_verified": true,
+  "final_removals": []
+}

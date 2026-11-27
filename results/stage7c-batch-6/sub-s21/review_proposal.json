@@ -1,0 +1,35 @@
+{
+  "participant": "sub-s21",
+  "candidates": [
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    13,
+    19,
+    24,
+    29,
+    36,
+    42,
+    49
+  ],
+  "rationale": {
+    "3": "Focal right FC6 dipole and dense fast fluctuations with negligible theta.",
+    "5": "Focal F8 projection with recurrent rapid activity and weak auxiliary correlation.",
+    "7": "Focal F6 dipole with dense broadband high-frequency activity.",
+    "8": "Focal T8 projection with repeated sharp high-frequency fluctuations.",
+    "9": "Focal FT8 projection with ongoing rapid activity and little theta.",
+    "10": "Highly focal T8 source with dense fast activity and substantially higher fast than theta power.",
+    "13": "Focal right C6 dipole with repeated broadband fast activity.",
+    "19": "Focal right CP6 projection with bouts of fast activity and low auxiliary correlation.",
+    "24": "Focal right FC4 projection with recurrent fast activity; test early ROI and baseline preservation.",
+    "29": "Focal Fp2 dipole with sustained fast activity and low theta.",
+    "36": "Focal left T7 projection with recurrent abrupt rapid deflections.",
+    "42": "Focal F5 dipole with broadband rapid deflections.",
+    "49": "Focal anterior AF3 projection with repeated fast activity and limited auxiliary corroboration."
+  },
+  "reason": "",
+  "model_sha256": "67f32d6779831272045c72628a54ace83b1ebe7f782d65cf2f632770107019b9"
+}

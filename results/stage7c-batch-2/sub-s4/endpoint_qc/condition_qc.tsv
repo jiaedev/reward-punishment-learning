@@ -1,0 +1,5 @@
+task	valence	n	amplitude	step	hf	anterior	tail	signal_review	edge	low_baseline	fm_outlier	any_review	excluded
+REW	positive	187	1	33	27	0	0	40	2	2	0	42	0
+REW	negative	93	2	13	11	0	0	18	1	2	0	20	0
+PUN	positive	169	6	21	17	0	0	29	3	6	0	38	0
+PUN	negative	111	7	8	13	0	0	20	3	3	0	24	0

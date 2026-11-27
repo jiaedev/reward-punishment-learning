@@ -1,0 +1,140 @@
+{
+  "status": "researcher_approval_pending",
+  "recommend_remove": [
+    15,
+    19,
+    20,
+    22,
+    23,
+    30,
+    33,
+    38,
+    41,
+    47
+  ],
+  "explicitly_retain": [
+    0,
+    2,
+    3,
+    9,
+    48
+  ],
+  "case": {
+    "task": "REW",
+    "trial": 9,
+    "feedback_output": 1290613,
+    "recomputed_difference_db": 8.881784197001252e-16,
+    "joint_fmtheta_change_db": -1.5894564879094846,
+    "joint_roi_log_change_db": 0.003472208571141618,
+    "joint_baseline_log_change_db": 1.5929286964806264,
+    "largest_isolated_contributors": [
+      {
+        "component": "IC15",
+        "peak_channel": "O1",
+        "evidence": "Focal left posterior O1 map and repeated rapid activity, weak auxiliary association.",
+        "fast_power_fraction": "0.5404251412281119",
+        "theta_power_fraction": "0.025576755980577858",
+        "aux1_r": "0.047258438380540065",
+        "aux2_r": "0.03462956252521486",
+        "peak_channel_fast_power_change_pct": -77.68322641198053,
+        "median_roi_power_change_pct": 0.32534519092402014,
+        "median_baseline_power_change_pct": -0.05469857137567202,
+        "p95_abs_fmtheta_change_db": 0.33603615364975736,
+        "max_case": "REW 234",
+        "max_case_db": 0.8758577751276483,
+        "designated_trial_roi_log_change_db": 0.046472664834382726,
+        "designated_trial_baseline_log_change_db": 0.4751798091909052,
+        "designated_trial_fmtheta_change_db": -0.42870714435652246
+      },
+      {
+        "component": "IC20",
+        "peak_channel": "O2",
+        "evidence": "Focal right posterior O2 map with repeated fast deflections and little auxiliary alignment.",
+        "fast_power_fraction": "0.5118498455225342",
+        "theta_power_fraction": "0.03775991956332724",
+        "aux1_r": "0.014844727916214018",
+        "aux2_r": "-0.0006606092829716742",
+        "peak_channel_fast_power_change_pct": -65.95305413796326,
+        "median_roi_power_change_pct": 0.19039570632882752,
+        "median_baseline_power_change_pct": -0.027406003017266256,
+        "p95_abs_fmtheta_change_db": 0.31761663832776876,
+        "max_case": "REW 141",
+        "max_case_db": -0.5232974060542097,
+        "designated_trial_roi_log_change_db": 0.0043926381357835,
+        "designated_trial_baseline_log_change_db": 0.33028999470298004,
+        "designated_trial_fmtheta_change_db": -0.32589735656719654
+      },
+      {
+        "component": "IC22",
+        "peak_channel": "T8",
+        "evidence": "Focal right T8 map with recurrent fast activity across the representative window.",
+        "fast_power_fraction": "0.5061304285203032",
+        "theta_power_fraction": "0.018330362937820543",
+        "aux1_r": "0.00020048587453296317",
+        "aux2_r": "-0.05645325143800236",
+        "peak_channel_fast_power_change_pct": -68.37015492343994,
+        "median_roi_power_change_pct": 0.01432355930598428,
+        "median_baseline_power_change_pct": -0.019891385161313613,
+        "p95_abs_fmtheta_change_db": 0.06017473307373846,
+        "max_case": "PUN 245",
+        "max_case_db": 0.103330628975844,
+        "designated_trial_roi_log_change_db": -0.018966934118367362,
+        "designated_trial_baseline_log_change_db": 0.037085603628312924,
+        "designated_trial_fmtheta_change_db": -0.05605253774668029
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Fz",
+        "log_roi_change_db": -0.20737300056848168,
+        "log_baseline_change_db": 2.0862170496922507,
+        "baseline_waveform_rms_before_uveq": 3.0468388617742024,
+        "baseline_waveform_rms_after_uveq": 4.384441388165038
+      },
+      {
+        "channel": "F1",
+        "log_roi_change_db": 0.03512137857755103,
+        "log_baseline_change_db": 1.750610922716553,
+        "baseline_waveform_rms_before_uveq": 3.8821348702612215,
+        "baseline_waveform_rms_after_uveq": 5.546395227708077
+      },
+      {
+        "channel": "F2",
+        "log_roi_change_db": -0.07865956871581804,
+        "log_baseline_change_db": 2.6412232266749367,
+        "baseline_waveform_rms_before_uveq": 2.9307990993035355,
+        "baseline_waveform_rms_after_uveq": 4.233300101343885
+      },
+      {
+        "channel": "FCz",
+        "log_roi_change_db": 0.1142550385385386,
+        "log_baseline_change_db": 1.2848938447653855,
+        "baseline_waveform_rms_before_uveq": 1.724172463427494,
+        "baseline_waveform_rms_after_uveq": 2.5980913668281547
+      },
+      {
+        "channel": "FC1",
+        "log_roi_change_db": 0.0640101272622298,
+        "log_baseline_change_db": 0.825776598222481,
+        "baseline_waveform_rms_before_uveq": 2.9539631627558913,
+        "baseline_waveform_rms_after_uveq": 4.496464629248043
+      },
+      {
+        "channel": "FC2",
+        "log_roi_change_db": 0.09347927633283011,
+        "log_baseline_change_db": 0.9688505368121518,
+        "baseline_waveform_rms_before_uveq": 1.8718108190502063,
+        "baseline_waveform_rms_after_uveq": 1.8080551135546166
+      }
+    ]
+  },
+  "model_sha256": "16a40929d1f7b862497a7e38b9bd7fc683908960d36043e155e249924000c275",
+  "initial_assessment_sha256": "875bfd2160fe20cf318447fcac3c6321075a82356de75dfdbcc8005d0c1b3f73",
+  "focused_assessment_sha256": "5a202d8af8d5893ca45e6fee80849c3fea020f923ed48384ea01dcefb16e7b19",
+  "focused_paired_trials_sha256": "ef34f864aafd991a558e8e0b177f4731da5f6f3ea9089847482e907afff640cf",
+  "waveform_source_sha256": "c829615a8dd8efca5fa482a36370ea65f131f87e599139a83829f0fa0a3be083",
+  "lateral_fast_power_change_pct": -57.79366462415814,
+  "p95_abs_fmtheta_change_db": 0.5658412889442717,
+  "remaining_step_review": "results/stage7c-batch-4/sub-s25/residual_peak_followup.tsv",
+  "interpretation": "Joint power and log normalization include cross-terms. Changes can reflect artifact subtraction and mixed activity. Physiological source labels, trial use and effects of prior filtering remain unresolved."
+}

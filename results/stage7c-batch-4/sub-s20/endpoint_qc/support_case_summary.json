@@ -1,0 +1,140 @@
+{
+  "cases": [
+    {
+      "task": "PUN",
+      "trial": "257",
+      "step_sample": 2387545,
+      "feedback_offset_s": -0.748046875,
+      "held_step_channel": "FC6",
+      "signed_step_reader_uveq": 5.376494770744392,
+      "roi_channel_largest_step_at_center_uveq": 20.92952583158021,
+      "roi_largest_local_step_uveq": 43.38652054292757,
+      "roi_largest_local_step_channel": "F1",
+      "local_window_offsets_samples": [
+        -26,
+        26
+      ],
+      "center_in_time_domain_mean_window": false,
+      "baseline_support_offsets_samples": [
+        -835,
+        579
+      ],
+      "roi_support_offsets_samples": [
+        -554,
+        938
+      ],
+      "wavelet_support_at_center_by_frequency": [
+        {
+          "hz": 4.18,
+          "half_samples": 682,
+          "baseline_points": 51,
+          "roi_points": 129
+        },
+        {
+          "hz": 4.4,
+          "half_samples": 648,
+          "baseline_points": 51,
+          "roi_points": 129
+        },
+        {
+          "hz": 4.62,
+          "half_samples": 617,
+          "baseline_points": 51,
+          "roi_points": 107
+        },
+        {
+          "hz": 4.84,
+          "half_samples": 589,
+          "baseline_points": 51,
+          "roi_points": 79
+        },
+        {
+          "hz": 5.06,
+          "half_samples": 563,
+          "baseline_points": 51,
+          "roi_points": 53
+        },
+        {
+          "hz": 5.28,
+          "half_samples": 540,
+          "baseline_points": 51,
+          "roi_points": 30
+        },
+        {
+          "hz": 5.5,
+          "half_samples": 518,
+          "baseline_points": 51,
+          "roi_points": 8
+        },
+        {
+          "hz": 5.72,
+          "half_samples": 498,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 5.94,
+          "half_samples": 480,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 6.16,
+          "half_samples": 462,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 6.38,
+          "half_samples": 447,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 6.6,
+          "half_samples": 432,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 6.82,
+          "half_samples": 418,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 7.04,
+          "half_samples": 405,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 7.26,
+          "half_samples": 392,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 7.48,
+          "half_samples": 381,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 7.7,
+          "half_samples": 370,
+          "baseline_points": 51,
+          "roi_points": 0
+        },
+        {
+          "hz": 7.92,
+          "half_samples": 360,
+          "baseline_points": 51,
+          "roi_points": 0
+        }
+      ]
+    }
+  ],
+  "interpretation": "Direct wavelet support for one dominant step center. The local window is descriptive. Previous filtering and residual activity at neighboring samples can influence both endpoints.",
+  "channels_file": "support_case_channels.tsv"
+}

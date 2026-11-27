@@ -1,0 +1,4 @@
+task	trial	dominant_step_output	feedback_offset_s	block	channel	input_step_uveq	residual_step_uveq	overlaps_early_envelope	overlaps_display_envelope	overlaps_epoch
+REW	191	902126	0.74609375	1	AF8	209.35855701447693	167.43190665244356	True	True	True
+PUN	148	1958230	0.96875	3	AF8	209.96859639249163	186.673521981899	True	True	True
+PUN	240	2352976	0.140625	4	AF8	220.83210125237983	186.56260829095459	True	True	True

@@ -1,0 +1,8 @@
+block	window_start	window_stop	dominant_step_sample	channel	original_step_uveq	step_at_same_channel_and_sample_uveq	max_remaining_step_in_window_uveq	max_remaining_step_sample	max_remaining_step_channel	max_remaining_trial_keys	max_remaining_feedback_offsets_s	max_remaining_baseline_bins	max_remaining_roi_bins	direct_epoch_overlap	direct_early_envelope_overlap	feedback_relative_s_at_epoch_overlap	direct_full_display_envelope_overlap	baseline_bin_counts_at_center	early_roi_bin_counts_at_center
+1	39936	44032	40339	F1	96.19440604560626	95.37313444921105	110.92262946509953	40339	FT8	REW 7	+0.767578	REW 7: 8	REW 7: 18	REW 7	REW 7	+0.767578	REW 7	REW 7: 8	REW 7: 18
+2	624128	628224	626309	F8	108.09267985590817	21.373416972120268	101.10665499044102	626428	FT7										
+5	1112064	1116160	1113706	FT7	301.43037804341446	310.65519704776204	357.3315343333986	1113297	FT7										
+7	1513472	1517568	1516191	F8	162.83067775499674	6.816339411185579	146.75230994165887	1515988	FT7										
+8	1685504	1689600	1686126	T7	289.46001326865877	68.29536101582873	248.08750893039806	1686152	FT7	PUN 136	+0.734375	PUN 136: 9	PUN 136: 18	PUN 136	PUN 136	+0.683594	PUN 136	PUN 136: 10	PUN 136: 18
+10	1990656	1994752	1991678	F8	284.0185396170998	35.788278858128244	236.365385065434	1991432	F5						PUN 212		PUN 212		
+11	2134528	2138624	2135117	F8	192.0651176897775	20.795926092278812	203.28214411403732	2135187	FT7										

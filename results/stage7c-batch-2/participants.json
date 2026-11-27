@@ -1,0 +1,14 @@
+{
+  "sub-s4": {
+    "derivative": "data/derivatives/sub-s4/stage7c_batch_v2",
+    "public": "results/stage7c-batch-2/sub-s4"
+  },
+  "sub-s11": {
+    "derivative": "data/derivatives/sub-s11/stage7c_batch_v2",
+    "public": "results/stage7c-batch-2/sub-s11"
+  },
+  "sub-s22": {
+    "derivative": "data/derivatives/sub-s22/stage7c_batch_v2",
+    "public": "results/stage7c-batch-2/sub-s22"
+  }
+}

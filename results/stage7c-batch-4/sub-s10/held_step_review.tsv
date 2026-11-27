@@ -1,0 +1,2 @@
+block	window_start	window_stop	dominant_step_sample	channel	original_step_uveq	step_at_same_channel_and_sample_uveq	max_remaining_step_in_window_uveq	direct_epoch_overlap	direct_early_envelope_overlap	feedback_relative_s_at_epoch_overlap	direct_full_display_envelope_overlap	baseline_bin_counts_at_center	early_roi_bin_counts_at_center
+3	1425408	1429504	1426726	FC6	212.87800500922464	222.75699265434213	222.75699265434213	REW 32		+2.917969	REW 32	REW 32: 0	REW 32: 0

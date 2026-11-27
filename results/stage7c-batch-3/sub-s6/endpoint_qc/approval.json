@@ -1,0 +1,60 @@
+{
+  "participant": "sub-s6",
+  "model": "data/derivatives/sub-s6/stage7c_batch_v3/ica/trial-ica.fif",
+  "model_sha256": "19874ac28ebe91f6a8ce72459732b7903fafb04c222e1bab9c6588b0ccc8d85a",
+  "seed": 20261110,
+  "remove": [
+    14,
+    15,
+    18,
+    21,
+    33,
+    35,
+    37,
+    39
+  ],
+  "additional_reviewed_components_retained": [
+    0
+  ],
+  "derivative": "data/derivatives/sub-s6/stage7c_batch_v3/post_ica",
+  "public": "results/stage7c-batch-3/sub-s6/endpoint_qc",
+  "pilot": "results/stage7c-batch-3/sub-s6/prepare",
+  "fit": "results/stage7c-batch-3/sub-s6/ica",
+  "preparation": "data/derivatives/sub-s6/stage7c_batch_v3/prepare",
+  "assessment": "results/stage7c-batch-3/sub-s6/temporary_effects",
+  "assessment_sha256": "42b5ee5dff9b1f9461a9272e94796adb4b5fb5e04488d2f871aa0a279adaed81",
+  "decision_basis": "Researcher approved only the listed components after participant-specific diagnostic review. Source physiology remains unresolved.",
+  "residual_qc_limit": "IC00 retained. Residual ocular activity remains possible.",
+  "tail_review": [],
+  "context_review": [
+    {
+      "task": "REW",
+      "trial": 191
+    },
+    {
+      "task": "PUN",
+      "trial": 148
+    },
+    {
+      "task": "PUN",
+      "trial": 240
+    },
+    {
+      "task": "PUN",
+      "trial": 275
+    },
+    {
+      "task": "REW",
+      "trial": 206
+    },
+    {
+      "task": "PUN",
+      "trial": 93
+    },
+    {
+      "task": "PUN",
+      "trial": 280
+    }
+  ],
+  "trial_status": "All archived; endpoint decisions pending"
+}

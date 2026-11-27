@@ -1,0 +1,9 @@
+task	trial	early_fmtheta	late_tfr	early_reason	late_reason	clearance_samples	context_delta_db	flags	fitted_db	initial_proposal_delta_db	transfer_delta_db	log_baseline_change_db	log_roi_change_db
+REW	65	hold	hold	amplitude; step; hf; designated review case; dominant step in a reviewed recording interval overlaps this endpoint	amplitude; step; hf; designated review case; dominant step in a reviewed recording interval overlaps this endpoint	337968	5.45391678929974e-07	amplitude step hf	-2.7065843114398427		-0.16672955358006547	0.4315406048613255	0.2648110512812707
+REW	81	hold	hold	designated review case	designated review case	366877	1.926380610584033e-06		10.69975373934876		1.0100619547454048	-0.5990938061811164	0.41096814856429376
+REW	162	hold	technical_unavailable	edge; designated review case	The complete theta display through +2 s lacks same-block wavelet support.	86	2.2670752267139882e-07	edge	0.15684171016753698		0.3680507331204747	-0.17736476195867112	0.19068597116182673
+REW	280	hold	technical_unavailable	edge; designated review case	The complete theta display through +2 s lacks same-block wavelet support.	81	-1.0294174913605403e-06	edge	-0.06718289520702671		-0.2763799610491294	0.0516391959152287	-0.22474076513390173
+PUN	81	hold	technical_unavailable	edge; designated review case	The complete theta display through +2 s lacks same-block wavelet support.	99	-4.358881284360905e-06	edge	-2.68093936557198		-0.023673484101926157	-0.05854982070032122	-0.08222330480224116
+PUN	130	hold	hold	step; edge	step; edge	203	-3.3187675629875457e-07	step edge	3.1035142246579195		0.2693522896496008	-0.05302789400738561	0.21632439564218942
+PUN	182	hold	hold	edge	edge	397	-4.097395609470311e-07	edge	2.9640098260072185		0.25747370731290076	0.048458876239863	0.30593258355278863
+PUN	280	hold	hold	edge	edge	248	-4.888494773425123e-07	edge	7.225080998649548		-0.02820751200795435	0.05145709587480951	0.023249583866856938

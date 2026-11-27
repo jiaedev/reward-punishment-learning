@@ -1,0 +1,25 @@
+{
+  "participant": "sub-s19",
+  "candidates": [
+    30,
+    36,
+    40,
+    42,
+    45,
+    47,
+    53,
+    54
+  ],
+  "rationale": {
+    "30": "Focal left anterior AF7 map with rapid broadband activity and little theta.",
+    "36": "Focal right temporal T8 map with intermittent fast bursts and broadband power.",
+    "40": "Focal left temporal T7 map with bursts of fast activity, particularly late in the displayed segment.",
+    "42": "Focal right frontal F6 map and repeated irregular rapid activity with weak EOG alignment.",
+    "45": "Focal right posterior temporal TP8 map with sustained repeated fast deflections.",
+    "47": "Focal AF4 map with broadband fast activity and limited EOG association.",
+    "53": "Focal left frontal F5 map with sustained broadband activity.",
+    "54": "Focal left anterior AF3 map, strongly asymmetric, with a pronounced early fast burst. Evaluate the effect on frontal ROI and baseline."
+  },
+  "reason": "",
+  "model_sha256": "013d3f3d7218a16bccc928869e13e7015688392ec56a7f4fa8f4508fb10ab241"
+}

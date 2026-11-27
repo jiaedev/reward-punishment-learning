@@ -1,0 +1,78 @@
+{
+  "model_sha256": "19a6b04f9af76756fe8d095b22f4539a3f39fb6e3360a58bdc2a813b4a0ae35c",
+  "script_sha256": "e4db0b8a408d5f816beb81c011c81ab53e87e3facd1ce34f508ec3525480dc48",
+  "n_components": 63,
+  "training_windows": 32,
+  "auxiliary_events": [
+    {
+      "aux": 1,
+      "median": -2.801309034382789e-05,
+      "threshold_above_median_abs_v": 0.00017937335178697664,
+      "count": 116,
+      "windows": 32,
+      "by_task": {
+        "PUN": 57,
+        "REW": 59
+      }
+    },
+    {
+      "aux": 2,
+      "median": 5.956305027023562e-06,
+      "threshold_above_median_abs_v": 5.1259223778107615e-05,
+      "count": 128,
+      "windows": 32,
+      "by_task": {
+        "PUN": 64,
+        "REW": 64
+      }
+    }
+  ],
+  "event_method": "Separate 1-10 Hz filtered EOG1/2 absolute deflections relative to pooled median (>3 scaled MAD, >=0.35 s apart). Within each window use 2-6 s with an extra 0.25 s event guard. Events may coincide across auxiliaries. No blink or heartbeat labels.",
+  "event_delta": "Unfiltered source absolute training-z excursion around events: mean over +/-25 samples less mean over both 26-sample flanks at +/-0.20-0.25 s. Diagnostic without independent validation.",
+  "eog_r": "1-10 Hz, 2 s trimmed per edge, pooled, fitted scalp data vs auxiliaries outside ICA.",
+  "power": "Window-wise 2 s Hann Welch, 50% overlap. Integrated fractions relative to 1-100 Hz; HF = 30-45 + 55-90 Hz.",
+  "frontal": [
+    "Fp1",
+    "Fpz",
+    "Fp2",
+    "AF7",
+    "AF3",
+    "AFz",
+    "AF4",
+    "AF8"
+  ],
+  "temporal": [
+    "FT7",
+    "FT8",
+    "T7",
+    "T8",
+    "TP7",
+    "TP8"
+  ],
+  "held_output_intervals": [
+    [
+      11264,
+      15360
+    ],
+    [
+      993792,
+      997888
+    ],
+    [
+      1162752,
+      1166848
+    ],
+    [
+      1271296,
+      1275392
+    ],
+    [
+      2397696,
+      2401792
+    ]
+  ],
+  "peak_scaling": "Held interval max absolute source deviation from its training mean / training SD.",
+  "training_trace": "Window with RMS closest to component median across windows.",
+  "component_exclusions": [],
+  "trial_exclusions": []
+}

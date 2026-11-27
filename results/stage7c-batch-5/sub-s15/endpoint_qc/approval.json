@@ -1,0 +1,61 @@
+{
+  "participant": "sub-s15",
+  "model": "data/derivatives/sub-s15/stage7c_batch_v5/ica/trial-ica.fif",
+  "model_sha256": "16758c1fd73fdf1638b41ef1d1c4716e212f8e1ccbf236e9ef07eedd89ebf260",
+  "seed": 20261110,
+  "remove": [
+    10,
+    12,
+    17,
+    22,
+    33,
+    35,
+    36,
+    37,
+    40,
+    42,
+    44,
+    49,
+    53,
+    57
+  ],
+  "additional_reviewed_components_retained": [
+    0
+  ],
+  "derivative": "data/derivatives/sub-s15/stage7c_batch_v5/post_ica",
+  "public": "results/stage7c-batch-5/sub-s15/endpoint_qc",
+  "pilot": "results/stage7c-batch-5/sub-s15/prepare",
+  "fit": "results/stage7c-batch-5/sub-s15/ica",
+  "preparation": "data/derivatives/sub-s15/stage7c_batch_v5/prepare",
+  "assessment": "results/stage7c-batch-5/sub-s15/temporary_effects",
+  "assessment_sha256": "948e2bdfd1dd83e1a8a2ee4d192c4d088f4b6764b0d553747a0f22076ac62f0f",
+  "component_review_sha256": "9e462b51e6417be4fa1aa7dc1fb5a531d1e75ceeb9da3b039f0964aacfc49aae",
+  "paired_trials_sha256": "62f3d31ea4312f7d79863b37a0511cff5429c978080c13c56e72d34a74bdbe3b",
+  "decision_basis": "Researcher approved the archived set and preserved all unlisted components. Source physiology remains unresolved.",
+  "residual_qc_limit": "IC00 retained. Residual ocular activity and recording disturbances remain possible.",
+  "tail_review": [],
+  "context_review": [
+    {
+      "task": "REW",
+      "trial": 65
+    },
+    {
+      "task": "REW",
+      "trial": 81
+    },
+    {
+      "task": "REW",
+      "trial": 162
+    },
+    {
+      "task": "REW",
+      "trial": 280
+    },
+    {
+      "task": "PUN",
+      "trial": 81
+    }
+  ],
+  "trial_status": "All archived. Endpoint decisions pending.",
+  "additional_review_sha256": "3ca57549e74ec1c0bffb1def2f7fedb37cebbf83876bc93bdf008854e34377f8"
+}

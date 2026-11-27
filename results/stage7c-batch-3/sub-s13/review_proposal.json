@@ -1,0 +1,27 @@
+{
+  "participant": "sub-s13",
+  "candidates": [
+    3,
+    5,
+    7,
+    9,
+    12,
+    19,
+    20,
+    28,
+    46
+  ],
+  "rationale": {
+    "3": "Focal left frontotemporal FC5 map with short fast bursts and dominant broadband power.",
+    "5": "Focal T7 map with prominent fast bursts and a low theta fraction.",
+    "7": "Focal C6 lateral dipole with repeated fast activity and minimal theta.",
+    "9": "Focal left C5 dipole with sustained fast activity and minimal theta.",
+    "12": "Focal right FC6 dipole with broadband activity and little theta.",
+    "19": "Focal lateral T8 map with repeated fast fluctuations and weak EOG alignment.",
+    "20": "Focal right posterior temporal TP8 dipole with repeated fast bursts and little theta.",
+    "28": "Focal AF7 map with rapid broadband bursts and weak EOG association.",
+    "46": "Focal midline frontal Fpz map with repeated rapid bursts and weak EOG association. Frontal localization warrants a direct check of ROI and baseline preservation."
+  },
+  "reason": "",
+  "model_sha256": "c38ae8fd4dba02abef8cfffe64287b0c95f5af438506dc3be9e624cdeaec2a34"
+}

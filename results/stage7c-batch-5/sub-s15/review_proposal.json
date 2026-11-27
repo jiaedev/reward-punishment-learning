@@ -1,0 +1,37 @@
+{
+  "participant": "sub-s15",
+  "candidates": [
+    10,
+    12,
+    17,
+    22,
+    33,
+    35,
+    36,
+    37,
+    40,
+    42,
+    44,
+    49,
+    53,
+    57
+  ],
+  "rationale": {
+    "10": "Highly focal AF7 map with dense rapid bursts and little theta.",
+    "12": "Focal right posterior O2 map with repeated sharp activity and broadband power.",
+    "17": "Focal Fp1 map with sustained fast deflections. Evaluate baseline and early ROI preservation.",
+    "22": "Focal F5 dipole and ongoing fast activity with low theta.",
+    "33": "Focal T8 map and repeated broadband fast activity.",
+    "35": "Focal TP8 map with recurring rapid deflections and little auxiliary alignment.",
+    "36": "Focal FC4 dipole with dense fast activity. Inspect transfer to adjacent ROI.",
+    "37": "Focal Fp2 map with repeated fast bursts and low theta.",
+    "40": "Lateral T7 dipole with recurrent rapid activity across the displayed window.",
+    "42": "Focal F6 map with recurring rapid deflections and weak auxiliary correlation.",
+    "44": "Focal FC5 map and broadband bouts of rapid activity.",
+    "49": "Highly focal FC6 dipole with dense fast activity and weak auxiliary coupling.",
+    "53": "Focal left posterior PO7 map with intermittent broadband fast fluctuations.",
+    "57": "Highly focal AF4 map with fast activity and low auxiliary correlations. Inspect frontal signal preservation."
+  },
+  "reason": "",
+  "model_sha256": "16758c1fd73fdf1638b41ef1d1c4716e212f8e1ccbf236e9ef07eedd89ebf260"
+}

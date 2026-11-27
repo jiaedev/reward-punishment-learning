@@ -1,0 +1,119 @@
+{
+  "participants": [
+    {
+      "participant": "sub-s6",
+      "model_sha256": "19874ac28ebe91f6a8ce72459732b7903fafb04c222e1bab9c6588b0ccc8d85a",
+      "proposed_removal": [
+        14,
+        15,
+        18,
+        21,
+        33,
+        35,
+        37,
+        39
+      ],
+      "recommendation_source": "results/stage7c-batch-3/sub-s6/temporary_effects/assessment.json",
+      "assessment_sha256": "42b5ee5dff9b1f9461a9272e94796adb4b5fb5e04488d2f871aa0a279adaed81",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "PUN",
+        "trial": "275",
+        "absolute_difference_db": 3.019806626980426e-14
+      },
+      "derivative_files": 12,
+      "derivative_bytes": 2666737114,
+      "public_review_pages": 9,
+      "initial_comparison": "results/stage7c-batch-3/sub-s6/temporary_effects/assessment.json",
+      "isolated_ocular_check": "results/stage7c-batch-3/sub-s6/ocular_check/temporary_effects/assessment.json",
+      "state": "awaiting_researcher_ica_removal_approval"
+    },
+    {
+      "participant": "sub-s13",
+      "model_sha256": "c38ae8fd4dba02abef8cfffe64287b0c95f5af438506dc3be9e624cdeaec2a34",
+      "proposed_removal": [
+        3,
+        5,
+        7,
+        9,
+        12,
+        19,
+        20,
+        28,
+        46
+      ],
+      "recommendation_source": "results/stage7c-batch-3/sub-s13/temporary_effects/assessment.json",
+      "assessment_sha256": "538e8183d3cde3fc4b86d4a524a92d02476916f04669f84186f05011c909eec2",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "REW",
+        "trial": "227",
+        "absolute_difference_db": 8.881784197001252e-15
+      },
+      "derivative_files": 12,
+      "derivative_bytes": 2525152393,
+      "public_review_pages": 9,
+      "initial_comparison": "results/stage7c-batch-3/sub-s13/temporary_effects/assessment.json",
+      "isolated_ocular_check": "results/stage7c-batch-3/sub-s13/ocular_check/temporary_effects/assessment.json",
+      "state": "awaiting_researcher_ica_removal_approval"
+    },
+    {
+      "participant": "sub-s19",
+      "model_sha256": "013d3f3d7218a16bccc928869e13e7015688392ec56a7f4fa8f4508fb10ab241",
+      "proposed_removal": [
+        30,
+        36,
+        40,
+        42,
+        45,
+        47,
+        53,
+        54
+      ],
+      "recommendation_source": "results/stage7c-batch-3/sub-s19/temporary_effects/assessment.json",
+      "assessment_sha256": "8e846b2503a0503811a86c58f24b5d9ff53dca5f00b2a38b8fc009e90d5ec29e",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "PUN",
+        "trial": "25",
+        "absolute_difference_db": 1.1546319456101628e-14
+      },
+      "derivative_files": 12,
+      "derivative_bytes": 2699706101,
+      "public_review_pages": 9,
+      "initial_comparison": "results/stage7c-batch-3/sub-s19/temporary_effects/assessment.json",
+      "isolated_ocular_check": null,
+      "state": "awaiting_researcher_ica_removal_approval"
+    },
+    {
+      "participant": "sub-s26",
+      "model_sha256": "7baf1e9d71118480d3d5e176a2a4df57ef35180efc96cd4b3380a7b3235015d2",
+      "proposed_removal": [
+        14,
+        16,
+        20,
+        24,
+        32,
+        36
+      ],
+      "recommendation_source": "results/stage7c-batch-3/sub-s26/focused/temporary_effects/assessment.json",
+      "assessment_sha256": "8083c8f15a225016c4b8a4776dcfa013afdec2af3366a31c53edca3aeedc1a94",
+      "prepared_trials": 560,
+      "recomputed_extreme_trial": {
+        "task": "REW",
+        "trial": "66",
+        "absolute_difference_db": 5.329070518200751e-15
+      },
+      "derivative_files": 12,
+      "derivative_bytes": 2484470073,
+      "public_review_pages": 9,
+      "initial_comparison": "results/stage7c-batch-3/sub-s26/temporary_effects/assessment.json",
+      "isolated_ocular_check": null,
+      "state": "awaiting_researcher_ica_removal_approval"
+    }
+  ],
+  "first_seed": 20261110,
+  "branch_hashes_and_trial_geometry_verified": true,
+  "backup_discovery_verified": true,
+  "final_removals": []
+}

@@ -1,0 +1,6 @@
+task	trial	early_fmtheta	late_tfr	early_reason	late_reason	clearance_samples	context_delta_db	flags	fitted_db	initial_proposal_delta_db	transfer_delta_db	log_baseline_change_db	log_roi_change_db
+REW	116	hold	technical_unavailable	edge; designated review case	The complete theta display through +2 s lacks same-block wavelet support.	129	5.077843192147213e-06	edge	7.221392986463442	-0.4576234888319126	-0.36466757724733956	0.4209979509533781	0.05633037370603233
+REW	280	hold	hold	edge	edge	333	-1.0569225969980778e-06	edge	2.881685915583151	-0.10943132522521859	-0.09094577521242675	0.036780026299879864	-0.05416574891253845
+PUN	69	hold	hold	designated review case	designated review case	334434	-7.3337386302108065e-06		0.4912941080178516	-1.2042740609356908	-0.9674796626109807	0.12612163738862137	-0.8413580252223909
+PUN	95	hold	hold	amplitude; step; hf; designated review case; dominant step in a reviewed recording interval overlaps this endpoint	amplitude; step; hf; designated review case; dominant step in a reviewed recording interval overlaps this endpoint	448479	-3.306684364101642e-07	amplitude step hf	1.02253320776685	0.18328113085622688	0.1480085846010447	-0.10159345358118799	0.04641513101984174
+PUN	280	hold	hold	edge	edge	361	9.652991184161408e-07	edge	-1.494914022009051	0.33782166572897876	0.17707631252531875	-0.3733497032507529	-0.19627339072542327

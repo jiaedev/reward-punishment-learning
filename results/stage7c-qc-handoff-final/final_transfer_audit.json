@@ -1,0 +1,66 @@
+{
+  "participants": [
+    {
+      "participant": "sub-s18",
+      "validation": {
+        "path": "results/stage7c-batch-6/sub-s18/endpoint_qc/validation.json",
+        "sha256": "dabd6f58b93a2411c0f84766ee03e75fa340a32cc2fc23994ab9e8236db797a3"
+      },
+      "maximum_transfer_case": {
+        "task": "REW",
+        "trial": 87,
+        "delta_db": 1.1240631093959457,
+        "post_log_change": 0.9040562911215204,
+        "base_log_change": -0.22000681827438484
+      },
+      "transfer_error": {
+        "fmtheta_db": 0.0,
+        "baseline_power_relative": 0.0,
+        "roi_power_relative": 0.0,
+        "hf_power_relative": 6.661338147750939e-16
+      },
+      "manual_convolution_db": 1.7763568394002505e-14,
+      "local_files": 10,
+      "local_bytes": 2063470310,
+      "all_discovered_for_backup": true
+    },
+    {
+      "participant": "sub-s24",
+      "validation": {
+        "path": "results/stage7c-batch-6/sub-s24/endpoint_qc/validation.json",
+        "sha256": "e2c41b5c5db3f4ca23a430c5a8bd3179050057884a08c7ca6360762b1a415bf5"
+      },
+      "maximum_transfer_case": {
+        "task": "REW",
+        "trial": 206,
+        "delta_db": -1.2790618341371838,
+        "post_log_change": -1.0772567944639917,
+        "base_log_change": 0.20180503967320362
+      },
+      "transfer_error": {
+        "fmtheta_db": 0.0,
+        "baseline_power_relative": 0.0,
+        "roi_power_relative": 0.0,
+        "hf_power_relative": 5.551115123125783e-16
+      },
+      "manual_convolution_db": 1.509903313490213e-14,
+      "local_files": 10,
+      "local_bytes": 2080771465,
+      "all_discovered_for_backup": true
+    }
+  ],
+  "late_residual_case": {
+    "participant": "sub-s24",
+    "task": "PUN",
+    "trial": 273,
+    "channel": "C4",
+    "sample": 2381904,
+    "feedback_offset_s": 2.255859375,
+    "step_reader_uveq": 185.94225623612283,
+    "original_evidence": {
+      "path": "results/stage7c-batch-6/sub-s24/held_step_review.tsv",
+      "sha256": "f6d84f4c520a4e256183616cd06d95097982ef2f44f1e54fca8f246e2b064a7b"
+    },
+    "interpretation": "The residual center is within the late display envelope. Earlier filter spread remains possible."
+  }
+}

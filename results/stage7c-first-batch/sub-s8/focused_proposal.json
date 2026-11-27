@@ -1,0 +1,11 @@
+{
+  "participant": "sub-s8",
+  "candidates": [
+    10,
+    22,
+    27,
+    39
+  ],
+  "reason": "Defer IC17 after PUN 24 baseline sensitivity; examine the remaining four jointly.",
+  "model_sha256": "638a09b6e33b17c5cd9d8c5a08405cb870adbc913c6012055c1a8cde672ba9f9"
+}

@@ -1,0 +1,182 @@
+{
+  "state": "researcher_approval_pending",
+  "recommend_remove": [
+    10,
+    12,
+    17,
+    22,
+    33,
+    35,
+    36,
+    37,
+    40,
+    42,
+    44,
+    49,
+    53,
+    57
+  ],
+  "explicitly_retain": [
+    0
+  ],
+  "model_sha256": "16758c1fd73fdf1638b41ef1d1c4716e212f8e1ccbf236e9ef07eedd89ebf260",
+  "assessment_sha256": "948e2bdfd1dd83e1a8a2ee4d192c4d088f4b6764b0d553747a0f22076ac62f0f",
+  "paired_trials_sha256": "62f3d31ea4312f7d79863b37a0511cff5429c978080c13c56e72d34a74bdbe3b",
+  "isolated_effects_sha256": "948e2bdfd1dd83e1a8a2ee4d192c4d088f4b6764b0d553747a0f22076ac62f0f",
+  "analysis_branch_sha256": "52e9891765ff6d01a80f892115c257de7975d9b5f99dea123a05e241a20a4cd6",
+  "trial_count": 560,
+  "trial_delta_distribution": {
+    "mean": 0.04399585871965551,
+    "median": 0.052615514734598356,
+    "q05": -0.4221550295676385,
+    "q95": 0.5225857556621507,
+    "min": -0.9153731965341017,
+    "max": 1.0100619547454048
+  },
+  "absolute_change_p95_db": 0.6146150110226081,
+  "arithmetic_mean_roi_power_pct_distribution": {
+    "mean": 0.17039123843932802,
+    "median": 0.34736478625320144,
+    "q05": -5.091548622119717,
+    "q95": 5.2172661992025695,
+    "min": -10.820995403777323,
+    "max": 20.076833593320885
+  },
+  "arithmetic_mean_baseline_power_pct_distribution": {
+    "mean": -0.6994518206948661,
+    "median": -0.8678845256913315,
+    "q05": -6.860191530428345,
+    "q95": 5.382185849704295,
+    "min": -13.122039828171994,
+    "max": 10.86656138452251
+  },
+  "joint_lateral_fast_change_pct": -42.2577470640955,
+  "largest_case": {
+    "task": "REW",
+    "trial": 81,
+    "delta_db": 1.0100619547454048,
+    "post_log_change": 0.41096814856429376,
+    "base_log_change": -0.5990938061811164
+  },
+  "recomputed_error_db": 0.0,
+  "case_signals_before_db": [
+    {
+      "channel": "Fz",
+      "roi_arithmetic_mean_before": 1.7730284229228733e-09,
+      "roi_arithmetic_mean_after": 1.917563120871262e-09,
+      "roi_log_power_change_db": 0.3653460857139329,
+      "baseline_arithmetic_mean_before": 1.8738761074988603e-10,
+      "baseline_arithmetic_mean_after": 1.7340942997479626e-10,
+      "baseline_log_power_change_db": -0.19696473530178493
+    },
+    {
+      "channel": "F1",
+      "roi_arithmetic_mean_before": 1.2763729388743512e-09,
+      "roi_arithmetic_mean_after": 1.3979430474383825e-09,
+      "roi_log_power_change_db": 0.4742355065552624,
+      "baseline_arithmetic_mean_before": 1.2241192946837307e-10,
+      "baseline_arithmetic_mean_after": 1.0118210177786488e-10,
+      "baseline_log_power_change_db": -0.6215728458245713
+    },
+    {
+      "channel": "F2",
+      "roi_arithmetic_mean_before": 1.5543418584752222e-09,
+      "roi_arithmetic_mean_after": 1.7051349179736454e-09,
+      "roi_log_power_change_db": 0.4488918975180815,
+      "baseline_arithmetic_mean_before": 3.0114289943880133e-10,
+      "baseline_arithmetic_mean_after": 2.643715834775674e-10,
+      "baseline_log_power_change_db": -0.5411784524479692
+    },
+    {
+      "channel": "FCz",
+      "roi_arithmetic_mean_before": 2.1008183423243546e-09,
+      "roi_arithmetic_mean_after": 2.2091525876539637e-09,
+      "roi_log_power_change_db": 0.2683395588575933,
+      "baseline_arithmetic_mean_before": 3.792844790171868e-10,
+      "baseline_arithmetic_mean_after": 3.421295907701777e-10,
+      "baseline_log_power_change_db": -0.5972422043872007
+    },
+    {
+      "channel": "FC1",
+      "roi_arithmetic_mean_before": 1.3630206149575264e-09,
+      "roi_arithmetic_mean_after": 1.4334327952083211e-09,
+      "roi_log_power_change_db": 0.3764024875387781,
+      "baseline_arithmetic_mean_before": 1.5374717395205653e-10,
+      "baseline_arithmetic_mean_after": 1.2146793401759778e-10,
+      "baseline_log_power_change_db": -0.8027986953223785
+    },
+    {
+      "channel": "FC2",
+      "roi_arithmetic_mean_before": 1.0481709348908616e-09,
+      "roi_arithmetic_mean_after": 1.168166906005635e-09,
+      "roi_log_power_change_db": 0.532593355202092,
+      "baseline_arithmetic_mean_before": 3.2200672164169143e-10,
+      "baseline_arithmetic_mean_after": 2.710535879283849e-10,
+      "baseline_log_power_change_db": -0.834805903802792
+    }
+  ],
+  "largest_isolated_contributors": [
+    {
+      "component": "IC12",
+      "peak_channel": "O2",
+      "evidence": "Focal right posterior O2 map with repeated sharp activity and broadband power.",
+      "fast_fraction": "0.5052560232874259",
+      "theta_fraction": "0.028303543899973315",
+      "aux1_r": "-0.04633023244029715",
+      "aux2_r": "-0.018793757586463216",
+      "local_fast_change_pct": -72.44704051644308,
+      "median_early_roi_change_pct": 0.13132686529517823,
+      "median_baseline_change_pct": -0.2609794176051783,
+      "p95_abs_trial_change_db": 0.2791826669894297,
+      "maximum_case": "REW 201",
+      "maximum_case_db": 0.5421472612634104,
+      "maximum_case_roi_log_change_db": 0.22944158873443143,
+      "maximum_case_baseline_log_change_db": -0.3127056725289492,
+      "designated_roi_change_db": 0.12588743249864365,
+      "designated_baseline_change_db": -0.10244296561778299,
+      "designated_trial_change_db": 0.22833039811642664
+    },
+    {
+      "component": "IC36",
+      "peak_channel": "FC4",
+      "evidence": "Focal FC4 dipole with dense fast activity. Inspect transfer to adjacent ROI.",
+      "fast_fraction": "0.4738132043382038",
+      "theta_fraction": "0.04762295809995723",
+      "aux1_r": "-0.024783306590264825",
+      "aux2_r": "0.022512053151483878",
+      "local_fast_change_pct": -70.95057108631116,
+      "median_early_roi_change_pct": 0.10179796378768646,
+      "median_baseline_change_pct": -0.019984405765055557,
+      "p95_abs_trial_change_db": 0.2729242831152915,
+      "maximum_case": "PUN 67",
+      "maximum_case_db": -0.4783821145565521,
+      "maximum_case_roi_log_change_db": -0.27238937121242657,
+      "maximum_case_baseline_log_change_db": 0.2059927433441402,
+      "designated_roi_change_db": 0.08455146326566876,
+      "designated_baseline_change_db": -0.07585700279426533,
+      "designated_trial_change_db": 0.16040846605993409
+    },
+    {
+      "component": "IC17",
+      "peak_channel": "Fp1",
+      "evidence": "Focal Fp1 map with sustained fast deflections. Evaluate baseline and early ROI preservation.",
+      "fast_fraction": "0.49550145963098546",
+      "theta_fraction": "0.012250832150764572",
+      "aux1_r": "0.006564329030191873",
+      "aux2_r": "0.020861664491483564",
+      "local_fast_change_pct": -54.69800492094286,
+      "median_early_roi_change_pct": -0.03248041648236666,
+      "median_baseline_change_pct": -0.11435047177714708,
+      "p95_abs_trial_change_db": 0.14171102236883099,
+      "maximum_case": "PUN 197",
+      "maximum_case_db": 0.2153820739012362,
+      "maximum_case_roi_log_change_db": 0.18109940514868583,
+      "maximum_case_baseline_log_change_db": -0.03428266875249619,
+      "designated_roi_change_db": 0.08269356855699073,
+      "designated_baseline_change_db": -0.029445973046378526,
+      "designated_trial_change_db": 0.11213954160336925
+    }
+  ],
+  "retained_held_step_record": "results/stage7c-batch-5/sub-s15/held_step_review.tsv",
+  "interpretation": "The waveform, arithmetic power, and log ratio convey different changes. Source and remainder cross-terms and mixed activity remain possible. Case-specific effects do not determine physiological origin or trial use."
+}

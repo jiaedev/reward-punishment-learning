@@ -1,0 +1,2 @@
+block	window_start	window_stop	dominant_step_sample	channel	original_step_uveq	step_at_same_channel_and_sample_uveq	max_remaining_step_in_window_uveq	direct_epoch_overlap	direct_early_envelope_overlap	feedback_relative_s_at_epoch_overlap	direct_full_display_envelope_overlap
+1	39936	44032	43841	Fp2	1214.4294734797409	1219.0504015728645	1219.0504015728645				

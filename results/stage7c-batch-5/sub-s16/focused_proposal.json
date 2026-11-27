@@ -1,0 +1,31 @@
+{
+  "participant": "sub-s16",
+  "candidates": [
+    5,
+    7,
+    12,
+    14,
+    15,
+    17,
+    18,
+    20,
+    24,
+    30,
+    34
+  ],
+  "rationale": {
+    "5": "Focal C5 dipole with repeated sharp fast deflections and little theta.",
+    "7": "Focal right TP8 projection with intermittent rapid bursts and low theta.",
+    "12": "Focal right FC6 dipole with repeated sharp fast activity.",
+    "14": "Highly focal left T7 map with sustained rapid activity and little theta.",
+    "15": "Focal CP5 dipole and repeated rapid deflections with little theta. Low-frequency auxiliary coupling does not assign a source.",
+    "17": "Focal AF8 map with a pronounced fast burst and limited auxiliary alignment.",
+    "18": "Highly focal right T8 projection with persistent fast activity and minimal theta.",
+    "20": "Highly focal TP7 projection with dense fast deflections and a broadband spectrum.",
+    "24": "Focal right C6 dipole with an isolated rapid burst and a fast-dominated spectrum.",
+    "30": "Focal right posterior PO8 map with abrupt fast events and minimal theta.",
+    "34": "Focal right posterior-lateral CP6 dipole with sustained rapid activity and little theta."
+  },
+  "reason": "Retain IC06, IC09, IC11 and IC16 in the focused recommendation. IC06/11/16 contribute strongly to early ROI loss in REW 47 and REW 261, and the spatial maps show substantial frontocentral or central projection. IC09 is a mixed slow/fast FT7 source with a smaller local fast-power reduction (28.1%) and adds early ROI loss in REW 261. Other focal fast candidates keep their review evidence.",
+  "model_sha256": "6e18e2a73c01d178cf60f60cd2f143917c3fb1934a08b24cb65e8dd60acc2663"
+}

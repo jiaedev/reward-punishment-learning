@@ -1,0 +1,39 @@
+{
+  "participant": "sub-s17",
+  "candidates": [
+    7,
+    13,
+    15,
+    16,
+    19,
+    20,
+    21,
+    23,
+    27,
+    30,
+    39,
+    42,
+    46,
+    48,
+    55
+  ],
+  "rationale": {
+    "7": "Focal FC6 dipole, repeated fast deflections and little theta.",
+    "13": "Focal F8 map with dense ongoing fast activity and negligible theta.",
+    "15": "Focal F5 dipole with recurrent rapid bursts and weak auxiliary association.",
+    "16": "Focal FC5 projection with sustained rapid bursts toward the end of the trace.",
+    "19": "Focal right FT8 projection with recurrent fast deflections and little theta.",
+    "20": "Focal right AF8 map, repeated broadband activity and weak auxiliary association.",
+    "21": "Focal left T7 map with repeated sharp fast deflections.",
+    "23": "Focal C6 dipole with bouts of fast activity and a high fast-power fraction.",
+    "27": "Focally anterior Fp2 dipole and dense fast activity. Modest auxiliary coupling warrants checking preservation.",
+    "30": "Focal right T8 map and persistent rapid fluctuations.",
+    "39": "Focal Fp1 dipole and repeated sharp deflections; inspect baseline and early ROI changes.",
+    "42": "Focal C5 dipole with intermittent rapid activity and a broad fast spectrum.",
+    "46": "Focal TP7 map with recurring sharp bursts and low auxiliary correlation.",
+    "48": "Focal PO8 projection with intermittent sharp fast bursts.",
+    "55": "Focal PO7 projection with a sustained run of sharp fast activity."
+  },
+  "reason": "",
+  "model_sha256": "837e0e20d481bdf9c163057c2e750e6a60695ba1fdbc390c5e00f2fa55de7251"
+}

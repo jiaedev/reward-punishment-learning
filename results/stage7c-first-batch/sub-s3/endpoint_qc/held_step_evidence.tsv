@@ -1,0 +1,6 @@
+task	trial	dominant_step_output	feedback_offset_s	block	channel	input_step_uveq	residual_step_uveq	overlaps_early_envelope	overlaps_display_envelope	overlaps_epoch
+		13730		1	F6	1100.3280316734	1059.0023860696394	False	False	False
+		995693		2	F6	437.75548394373243	439.302986728332	False	False	False
+		1163307		3	F8	749.1511090019218	757.7450330440681	False	False	False
+		1271811		4	F6	744.6546608067349	730.3182353627557	False	False	False
+		2399374		5	F6	525.8802138951808	526.5518502477737	False	False	False

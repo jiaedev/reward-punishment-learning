@@ -1,0 +1,23 @@
+{
+  "participant": "sub-s26",
+  "candidates": [
+    4,
+    14,
+    16,
+    20,
+    24,
+    32,
+    36
+  ],
+  "rationale": {
+    "4": "Focal left anterior Fp1 map with frequent rapid bursts and weak EOG alignment. Evaluate frontal ROI and baseline.",
+    "14": "Focal left posterior temporal TP7 map with recurrent fast deflections and little theta.",
+    "16": "Focal anterior-lateral AF7 map with broadband rapid activity and weak EOG association.",
+    "20": "Focal left frontal F5 dipole with intermittent broadband bursts.",
+    "24": "Focal left frontal F5 map with repeated fast activity and a low theta fraction.",
+    "32": "Focal right anterior AF4 map with a pronounced short broadband burst.",
+    "36": "Focal left central-lateral C5 map with repeated fast activity and weak EOG alignment."
+  },
+  "reason": "",
+  "model_sha256": "7baf1e9d71118480d3d5e176a2a4df57ef35180efc96cd4b3380a7b3235015d2"
+}

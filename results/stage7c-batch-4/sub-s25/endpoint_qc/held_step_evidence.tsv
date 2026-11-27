@@ -1,0 +1,2 @@
+task	trial	dominant_step_output	feedback_offset_s	block	channel	input_step_uveq	residual_step_uveq	overlaps_early_envelope	overlaps_display_envelope	overlaps_epoch
+PUN	263	1175986	0.267578125	3	F6	134.74938614400537	7.910005080167	True	True	True

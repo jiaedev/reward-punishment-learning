@@ -1,0 +1,67 @@
+{
+  "participants": [
+    {
+      "participant": "sub-s6",
+      "validation": "results/stage7c-batch-3/sub-s6/endpoint_qc/validation.json",
+      "validation_sha256": "ec6658df6c62a8cb2e7a0ff7237f73761f4f1845063770f0c76b9775703a055a",
+      "endpoint_review": "results/stage7c-batch-3/sub-s6/endpoint_qc/endpoint_review_validation.json",
+      "endpoint_review_sha256": "0430b48e5bf55fefe2555ddaf5f85c5e28340fb7d8dd0a52d8ee118c9efd3c0b",
+      "files": 10,
+      "bytes": 2141328653,
+      "independent_checks": [
+        "native input stats and small hashes",
+        "saved derivative hashes",
+        "shape and axes",
+        "auxiliary samples",
+        "feedback center samples",
+        "masked rejoin keys",
+        "manual power ratio readback",
+        "backup discovery"
+      ]
+    },
+    {
+      "participant": "sub-s13",
+      "validation": "results/stage7c-batch-3/sub-s13/endpoint_qc/validation.json",
+      "validation_sha256": "987af8565a8f45d9eb4b719d098f89eba991ba50bb0cc874ba2c1c91e607376a",
+      "endpoint_review": "results/stage7c-batch-3/sub-s13/endpoint_qc/endpoint_review_validation.json",
+      "endpoint_review_sha256": "b40035a9e8f099b755a00e32df8b747d9235c9c16dae262fa9b9b6abb2e7666c",
+      "files": 10,
+      "bytes": 2070498221,
+      "independent_checks": [
+        "native input stats and small hashes",
+        "saved derivative hashes",
+        "shape and axes",
+        "auxiliary samples",
+        "feedback center samples",
+        "masked rejoin keys",
+        "manual power ratio readback",
+        "backup discovery"
+      ]
+    },
+    {
+      "participant": "sub-s19",
+      "validation": "results/stage7c-batch-3/sub-s19/endpoint_qc/validation.json",
+      "validation_sha256": "cb1c80a6cb258eef6aaad7f22df4a245e8ee783b11c66d67593c2be2f5b4f4eb",
+      "endpoint_review": "results/stage7c-batch-3/sub-s19/endpoint_qc/endpoint_review_validation.json",
+      "endpoint_review_sha256": "982da8f3f84deb987baf52624f2794c18a4bfe37acc1889fdce87489d78106e7",
+      "files": 10,
+      "bytes": 2157813540,
+      "independent_checks": [
+        "native input stats and small hashes",
+        "saved derivative hashes",
+        "shape and axes",
+        "auxiliary samples",
+        "feedback center samples",
+        "masked rejoin keys",
+        "manual power ratio readback",
+        "backup discovery"
+      ]
+    }
+  ],
+  "post_ica_participants": 3,
+  "technical_trials": 1680,
+  "total_local_bytes": 6369640414,
+  "sub_s26": "approval pending",
+  "masked_review_required": true,
+  "final_trial_decisions": 0
+}

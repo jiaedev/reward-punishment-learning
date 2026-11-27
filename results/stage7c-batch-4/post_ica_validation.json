@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "participant": "sub-s10",
+      "trials": 560,
+      "local_files": 10,
+      "local_bytes": 2107531064,
+      "validation": "results/stage7c-batch-4/sub-s10/endpoint_qc/validation.json",
+      "validation_sha256": "c76f6b4821293d277424a0ca01ae68ca77f80f12211db4acee1217dd31b89d8e",
+      "endpoint_review": "results/stage7c-batch-4/sub-s10/endpoint_qc/endpoint_review_validation.json",
+      "endpoint_review_sha256": "c295ec110ef50d0cbe81ab124de34fbf53e82f85e627e300331b84eaba2b6353",
+      "max_power_ratio_check_db": 0.0,
+      "late_residual": {
+        "task": "REW",
+        "trial": 32,
+        "feedback_offset_s": 2.91796875,
+        "channel": "FC6",
+        "step_reader_uveq": 222.75699265434213,
+        "early_roi_support_bins": 0,
+        "within_display_to_two_seconds_support_bins": 9
+      },
+      "verification": [
+        "input stats and source hashes",
+        "saved array hashes and grids",
+        "matching auxiliary samples and feedback centers",
+        "positive power and dB readback",
+        "blinded local rejoin keys",
+        "backup discovery"
+      ]
+    },
+    {
+      "participant": "sub-s14",
+      "trials": 560,
+      "local_files": 10,
+      "local_bytes": 2141326753,
+      "validation": "results/stage7c-batch-4/sub-s14/endpoint_qc/validation.json",
+      "validation_sha256": "89e23be9f13939bb0d2a7200966f7fff81b44b1373d418e0170aaff4e8dd55a9",
+      "endpoint_review": "results/stage7c-batch-4/sub-s14/endpoint_qc/endpoint_review_validation.json",
+      "endpoint_review_sha256": "0f2bf8a1270e779396ca8e323a81eaaffd323c19f739a34f7d3aa92e636c3437",
+      "max_power_ratio_check_db": 0.0,
+      "late_residual": {
+        "task": "PUN",
+        "trial": 233,
+        "feedback_offset_s": 2.5546875,
+        "channel": "C5",
+        "step_reader_uveq": 150.7282361041631,
+        "early_roi_support_bins": 0,
+        "within_display_to_two_seconds_support_bins": 18
+      },
+      "verification": [
+        "input stats and source hashes",
+        "saved array hashes and grids",
+        "matching auxiliary samples and feedback centers",
+        "positive power and dB readback",
+        "blinded local rejoin keys",
+        "backup discovery"
+      ]
+    }
+  ],
+  "all_trials_retained": true,
+  "pending_approval": [
+    "sub-s20",
+    "sub-s25"
+  ]
+}

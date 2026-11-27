@@ -1,0 +1,29 @@
+{
+  "participant": "sub-s12",
+  "candidates": [
+    9,
+    12,
+    14,
+    16,
+    19,
+    20,
+    26,
+    33,
+    36,
+    41
+  ],
+  "rationale": {
+    "9": "Highly focal right temporal T8 map with dense rapid bursts and negligible theta.",
+    "12": "Focal T7 projection with repeated fast activity and a broadband spectrum.",
+    "14": "Focal FC5 dipole with recurrent high-frequency activity and limited auxiliary alignment.",
+    "16": "Focal FT8 map with sharp intermittent bursts and little theta.",
+    "19": "Focal F6 fast activity, with a test of its contribution to adjacent frontal signal.",
+    "20": "Focal F5 dipole and intermittent broadband fast fluctuations.",
+    "26": "Highly focal F8 map with repeated fast deflections and weak auxiliary alignment.",
+    "33": "Right lateral C6 map with rapid recurrent fluctuations and low auxiliary correlations.",
+    "36": "Focal FC6 dipole with repeated rapid fluctuations.",
+    "41": "Focal P10 fast transient projection. Check the mixed spectrum against theta preservation."
+  },
+  "reason": "",
+  "model_sha256": "b8bb91d78acb81d3b45c9443563be471fb3aff6b3dcf45399d416fd6dbd1d43e"
+}

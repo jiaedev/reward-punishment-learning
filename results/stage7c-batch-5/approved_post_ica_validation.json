@@ -1,0 +1,192 @@
+{
+  "participants": [
+    {
+      "participant": "sub-s20",
+      "trials": 560,
+      "local_files": 10,
+      "local_bytes": 2121322458,
+      "validation": "results/stage7c-batch-4/sub-s20/endpoint_qc/validation.json",
+      "validation_sha256": "9e2c695db6f83d766215d5a10ca8d224a10819945b67741fa54bfea4027cc53c",
+      "endpoint_review": "results/stage7c-batch-4/sub-s20/endpoint_qc/endpoint_review_validation.json",
+      "endpoint_review_sha256": "bd9494ccfcb90a09e3b199455d7a9cd20c8388f6fbb10b3777937f695bdc9495",
+      "max_power_ratio_check_db": 0.0,
+      "residual_cases": [
+        {
+          "task": "PUN",
+          "trial": 257,
+          "sample": 2387541,
+          "channel": "F8",
+          "feedback_offset_s": -0.755859375,
+          "step_reader_uveq": 213.84963967117278,
+          "baseline_bins": 18,
+          "early_roi_bins": 7,
+          "display_bins": 15
+        }
+      ],
+      "verification": [
+        "input stats and source hashes",
+        "saved array hashes and grids",
+        "matching auxiliary samples and feedback centers",
+        "positive power and dB readback",
+        "blinded local rejoin keys",
+        "backup discovery"
+      ]
+    },
+    {
+      "participant": "sub-s25",
+      "trials": 560,
+      "local_files": 10,
+      "local_bytes": 2074555813,
+      "validation": "results/stage7c-batch-4/sub-s25/endpoint_qc/validation.json",
+      "validation_sha256": "b6c2571859ee5265f60ca5052acc63c70573c5e3406a900d647910c6590aa0ed",
+      "endpoint_review": "results/stage7c-batch-4/sub-s25/endpoint_qc/endpoint_review_validation.json",
+      "endpoint_review_sha256": "48ef093cada2e2be1d146cafd17be0744dc6d07fb6cab078aa2dd746e01e85d4",
+      "max_power_ratio_check_db": 0.0,
+      "residual_cases": [
+        {
+          "task": "PUN",
+          "trial": 263,
+          "sample": 1176054,
+          "channel": "F7",
+          "feedback_offset_s": 0.400390625,
+          "step_reader_uveq": 75.49838794194265,
+          "baseline_bins": 18,
+          "early_roi_bins": 18,
+          "display_bins": 18
+        }
+      ],
+      "verification": [
+        "input stats and source hashes",
+        "saved array hashes and grids",
+        "matching auxiliary samples and feedback centers",
+        "positive power and dB readback",
+        "blinded local rejoin keys",
+        "backup discovery"
+      ]
+    },
+    {
+      "participant": "sub-s12",
+      "trials": 560,
+      "local_files": 10,
+      "local_bytes": 2106723871,
+      "validation": "results/stage7c-batch-5/sub-s12/endpoint_qc/validation.json",
+      "validation_sha256": "f73d8159ee5aef17fa6d03a23c27e8b7bf2e3cb36d8a38942a10a56873d4039b",
+      "endpoint_review": "results/stage7c-batch-5/sub-s12/endpoint_qc/endpoint_review_validation.json",
+      "endpoint_review_sha256": "d57fc3ffba0c5d2fafb973c18a98829f091638e3839f1ef3a99b968766d73801",
+      "max_power_ratio_check_db": 0.0,
+      "residual_cases": [
+        {
+          "task": "REW",
+          "trial": 183,
+          "sample": 809520,
+          "channel": "F7",
+          "feedback_offset_s": 2.484375,
+          "step_reader_uveq": 160.60881785612347,
+          "baseline_bins": 0,
+          "early_roi_bins": 0,
+          "display_bins": 18
+        },
+        {
+          "task": "PUN",
+          "trial": 265,
+          "sample": 2395551,
+          "channel": "P9",
+          "feedback_offset_s": 2.130859375,
+          "step_reader_uveq": 446.39273815120305,
+          "baseline_bins": 0,
+          "early_roi_bins": 0,
+          "display_bins": 18
+        }
+      ],
+      "verification": [
+        "input stats and source hashes",
+        "saved array hashes and grids",
+        "matching auxiliary samples and feedback centers",
+        "positive power and dB readback",
+        "blinded local rejoin keys",
+        "backup discovery"
+      ]
+    },
+    {
+      "participant": "sub-s16",
+      "trials": 560,
+      "local_files": 10,
+      "local_bytes": 2120244255,
+      "validation": "results/stage7c-batch-5/sub-s16/endpoint_qc/validation.json",
+      "validation_sha256": "1a0439ba8e7acc8fdb634fa96ba68752ce2de744ab5a91ae518199d8b61985ae",
+      "endpoint_review": "results/stage7c-batch-5/sub-s16/endpoint_qc/endpoint_review_validation.json",
+      "endpoint_review_sha256": "838ac36355352d56a364c0c60c8bb70a21f8ee6159336a57336a2b57a1cdbf63",
+      "max_power_ratio_check_db": 0.0,
+      "residual_cases": [
+        {
+          "task": "REW",
+          "trial": 26,
+          "sample": 1418612,
+          "channel": "F8",
+          "feedback_offset_s": 1.935546875,
+          "step_reader_uveq": 457.06645616498696,
+          "baseline_bins": 0,
+          "early_roi_bins": 0,
+          "display_bins": 18
+        },
+        {
+          "task": "REW",
+          "trial": 47,
+          "sample": 1514168,
+          "channel": "FT7",
+          "feedback_offset_s": 0.880859375,
+          "step_reader_uveq": 387.4148614160142,
+          "baseline_bins": 5,
+          "early_roi_bins": 18,
+          "display_bins": 18
+        },
+        {
+          "task": "REW",
+          "trial": 161,
+          "sample": 1985437,
+          "channel": "F6",
+          "feedback_offset_s": 1.162109375,
+          "step_reader_uveq": 308.4404540460587,
+          "baseline_bins": 0,
+          "early_roi_bins": 18,
+          "display_bins": 18
+        },
+        {
+          "task": "REW",
+          "trial": 229,
+          "sample": 2272545,
+          "channel": "F7",
+          "feedback_offset_s": 1.349609375,
+          "step_reader_uveq": 218.21779404837662,
+          "baseline_bins": 0,
+          "early_roi_bins": 11,
+          "display_bins": 18
+        },
+        {
+          "task": "PUN",
+          "trial": 204,
+          "sample": 975802,
+          "channel": "F5",
+          "feedback_offset_s": 2.201171875,
+          "step_reader_uveq": 469.34385802531386,
+          "baseline_bins": 0,
+          "early_roi_bins": 0,
+          "display_bins": 18
+        }
+      ],
+      "verification": [
+        "input stats and source hashes",
+        "saved array hashes and grids",
+        "matching auxiliary samples and feedback centers",
+        "positive power and dB readback",
+        "blinded local rejoin keys",
+        "backup discovery"
+      ]
+    }
+  ],
+  "all_trials_retained": true,
+  "remaining_batch5_approval": [
+    "sub-s15",
+    "sub-s23"
+  ]
+}

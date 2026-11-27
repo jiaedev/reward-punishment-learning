@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "last": {
+    "step": 136,
+    "learning_rate": 9.905917435090361e-10,
+    "weight_change": 8.868862627637357e-13,
+    "angle_deg": 72.45841480444993
+  },
+  "weight_change_converged": true,
+  "fit_seconds": 64.71638490003534,
+  "restarts": 0,
+  "reported_n_iter": 500,
+  "probes": {
+    "training": {
+      "reconstruction_max_abs_v": 4.845028458294598e-19,
+      "reload_relative_max_error": 0.0
+    },
+    "held_0": {
+      "reconstruction_max_abs_v": 1.4094628242311558e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_1": {
+      "reconstruction_max_abs_v": 3.144186300207963e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_2": {
+      "reconstruction_max_abs_v": 1.4094628242311558e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_3": {
+      "reconstruction_max_abs_v": 1.0706496453294356e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_4": {
+      "reconstruction_max_abs_v": 1.6263032587282567e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_5": {
+      "reconstruction_max_abs_v": 1.2739375526704677e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_6": {
+      "reconstruction_max_abs_v": 2.168404344971009e-18,
+      "reload_relative_max_error": 0.0
+    },
+    "held_7": {
+      "reconstruction_max_abs_v": 1.4094628242311558e-18,
+      "reload_relative_max_error": 0.0
+    }
+  },
+  "model_sha256": "6e18e2a73c01d178cf60f60cd2f143917c3fb1934a08b24cb65e8dd60acc2663",
+  "exclusions": []
+}

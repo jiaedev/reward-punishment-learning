@@ -1,0 +1,528 @@
+{
+  "status": "technical_validation_passed_final_trial_use_pending",
+  "participant": "sub-s16",
+  "approval": {
+    "participant": "sub-s16",
+    "model": "data/derivatives/sub-s16/stage7c_batch_v5/ica/trial-ica.fif",
+    "model_sha256": "6e18e2a73c01d178cf60f60cd2f143917c3fb1934a08b24cb65e8dd60acc2663",
+    "seed": 20261110,
+    "remove": [
+      5,
+      7,
+      12,
+      14,
+      15,
+      17,
+      18,
+      20,
+      24,
+      30,
+      34
+    ],
+    "additional_reviewed_components_retained": [
+      0,
+      6,
+      9,
+      11,
+      16
+    ],
+    "derivative": "data/derivatives/sub-s16/stage7c_batch_v5/post_ica",
+    "public": "results/stage7c-batch-5/sub-s16/endpoint_qc",
+    "pilot": "results/stage7c-batch-5/sub-s16/prepare",
+    "fit": "results/stage7c-batch-5/sub-s16/ica",
+    "preparation": "data/derivatives/sub-s16/stage7c_batch_v5/prepare",
+    "assessment": "results/stage7c-batch-5/sub-s16/focused/temporary_effects",
+    "assessment_sha256": "95e4b43988099c6ef56700cd781a5dba37f6f2360f3f09784112d2a39fef8639",
+    "decision_basis": "Researcher approved only the listed components. Unlisted sources remain unchanged; physiology remains unresolved.",
+    "residual_qc_limit": "IC00 retained; residual ocular activity is possible. Designated cases retain signal and support review.",
+    "tail_review": [],
+    "context_review": [
+      {
+        "task": "REW",
+        "trial": 47
+      },
+      {
+        "task": "REW",
+        "trial": 161
+      },
+      {
+        "task": "REW",
+        "trial": 229
+      },
+      {
+        "task": "PUN",
+        "trial": 68
+      },
+      {
+        "task": "REW",
+        "trial": 26
+      },
+      {
+        "task": "PUN",
+        "trial": 204
+      },
+      {
+        "task": "REW",
+        "trial": 39
+      },
+      {
+        "task": "REW",
+        "trial": 242
+      },
+      {
+        "task": "REW",
+        "trial": 280
+      }
+    ],
+    "trial_status": "All archived; endpoint decisions pending"
+  },
+  "source_hashes": {
+    "results/stage7c-batch-5/sub-s16/endpoint_qc/approval.json": "dfb435ea8cc1a6e7d0765036d56d3a1b2a0198b49f10256fd5854b3f50fc423a",
+    "data/derivatives/sub-s16/stage7c_batch_v5/prepare/analysis_input.npy": "98df62ff3f79e15ad39346ead398fd27361ebb37aa4c3bd94c8e61e72eed3522",
+    "data/derivatives/sub-s16/stage7c_batch_v5/ica/trial-ica.fif": "6e18e2a73c01d178cf60f60cd2f143917c3fb1934a08b24cb65e8dd60acc2663",
+    "results/stage7c-batch-5/sub-s16/ica/settings.json": "3572cd7998dd1530a733c1f1795410978665b0679a6bc1aba1f1cc9d0f226c52",
+    "results/stage7c-batch-5/sub-s16/ica/training_windows.tsv": "44019d43bbcc4fc9c88f4809d2b5b17f774f48357d2f1191bdeca071c9e21338",
+    "results/stage7c-batch-5/sub-s16/prepare/summary.json": "9c52c94bf56c6bc5e41ce9ee794f8e076134a7e6df1bc6f5888f2cdd79abdf4f",
+    "results/stage7c-batch-5/sub-s16/prepare/trial_coordinates.tsv": "ded51a394f5e28a360c88c4788516cfd957c1b064c3c5f164380197e77c56c3a",
+    "data/derivatives/sub-s16/stage7c_batch_v5/prepare/events.tsv": "d5fdb9aa9b30115a94d17cddad72e0e194af52158a3cad4cf1dc793daab179e1",
+    "scripts/validate_clean_epochs.py": "acd36341ed09f0a770d5e9a5aa0ef483b9b651ce65f38c1b1395829908f46f1c",
+    "scripts/compute_fmtheta.py": "9862d94a4734064f1b8bebc03e1185ef7ca8c4d49fd2bb1b0260a0c9cc315b52",
+    "scripts/create_feedback_epochs.py": "b837f65697b7d741314d10d7e28c28ff9474132486ba9ccc34bf6e2631b18f18",
+    "scripts/fit_ica_trial.py": "91fb666146ed58f85d56665e7e3fb81b96dba172ec304537ac5b2c04515fce16",
+    "scripts/validate_tfr_settings.py": "afd0e2f19157f94d994de5956356c69202b82d62998c82e8d2ab6bf586ce3524",
+    "uv.lock": "f2c657ce15ecb48497e1789b71cc619630ae88629c8168cd5d12a2216faf7f94",
+    "results/stage7c-batch-5/sub-s16/focused/temporary_effects/assessment.json": "95e4b43988099c6ef56700cd781a5dba37f6f2360f3f09784112d2a39fef8639",
+    "results/stage7c-batch-5/sub-s16/focused/temporary_effects/paired_trials.tsv": "d3d778ca1b065c111abc223fc7c48fdeea2bffcb268bab49f755dab457fccf43",
+    "results/stage7c-batch-5/sub-s16/focused/temporary_effects/channel_metrics.tsv": "3baf3ab675682d5a31c7fc3b151b2bdf0e07d598067633de4e190c470988b728"
+  },
+  "files": {
+    "analysis_cleaned.npy": {
+      "bytes": 1311670400,
+      "sha256": "9d819b2eb529069876545bae03478c2b81ed1371b2f49a0fbe3096eaabbeaca2"
+    },
+    "baseline_power.npy": {
+      "bytes": 483968,
+      "sha256": "96ce553d0bcdd0519dcde75026062a8deb26e0a07fbc6e7363f39162494ab23e"
+    },
+    "epoch_channel_qc.npz": {
+      "bytes": 1682321,
+      "sha256": "4ff1d4cced7f7aa4619e7d0a4cfb04e58213a91181f48f5c393440f81cbe9c97"
+    },
+    "epoch_times_s.npy": {
+      "bytes": 18568,
+      "sha256": "df195c8e1d19255bcdb7547be2c01568cc60674d9cbc8d7e8a48634cd4d35ff2"
+    },
+    "epochs.npy": {
+      "bytes": 681542528,
+      "sha256": "a31e2961f4ffc5e77e2cf913cd4f485fe2331021dc17bdbdfb6a859ca687898b"
+    },
+    "frequencies_hz.npy": {
+      "bytes": 272,
+      "sha256": "aa6a03734a14efd94444bb2f3eb61b9f53c644f8d04060b151523c72084bb639"
+    },
+    "roi_db.npy": {
+      "bytes": 62415488,
+      "sha256": "562b6e9ebb9d6e9dacb30b7f61924f0645a54d9e2cb3fa35f98daf4bcdaeb872"
+    },
+    "roi_power.npy": {
+      "bytes": 62415488,
+      "sha256": "9039fa4b9a515b188d7e8d0bfab678d6c864b95968f9e6e86d91ce4cb686ad84"
+    },
+    "roi_times_s.npy": {
+      "bytes": 1160,
+      "sha256": "bffa89e5df3808fad4e6f1ab6a83bfb681126bbfb6de3a22bdd5e42ed445171e"
+    }
+  },
+  "clean_validation": {
+    "kept_sources": 5.506706202140776e-13,
+    "removed_sources": 6.941937580135857e-13,
+    "scalp_mean_v": 6.96684599116662e-20,
+    "chunk_readback_sha256": "c028079cfabb02892c9cebc3cdc76afde1245c30294d6341bf879415f908ec9a",
+    "file_sha256": "9d819b2eb529069876545bae03478c2b81ed1371b2f49a0fbe3096eaabbeaca2",
+    "auxiliary_exact": true
+  },
+  "prior_diagnostic_max_errors": {
+    "fmtheta_db": 0.0,
+    "baseline_power_relative": 0.0,
+    "roi_power_relative": 0.0,
+    "hf_power_relative": 6.661338147750939e-16
+  },
+  "manual_convolution_max_pointwise_db": 8.881784197001252e-15,
+  "manual_epoch_indices": [
+    0,
+    38
+  ],
+  "channels": [
+    "Fp1",
+    "AF7",
+    "AF3",
+    "F1",
+    "F3",
+    "F5",
+    "F7",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "C1",
+    "C3",
+    "C5",
+    "T7",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "P1",
+    "P3",
+    "P5",
+    "P7",
+    "P9",
+    "PO7",
+    "PO3",
+    "O1",
+    "Iz",
+    "Oz",
+    "POz",
+    "Pz",
+    "CPz",
+    "Fpz",
+    "Fp2",
+    "AF8",
+    "AF4",
+    "AFz",
+    "Fz",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT8",
+    "FC6",
+    "FC4",
+    "FC2",
+    "FCz",
+    "Cz",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "TP8",
+    "CP6",
+    "CP4",
+    "CP2",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "P10",
+    "PO8",
+    "PO4",
+    "O2",
+    "EOG1",
+    "EOG2"
+  ],
+  "blocks": [
+    {
+      "block": 1,
+      "native_start": 0,
+      "native_stop": 1268736,
+      "output_start": 0,
+      "output_stop": 634368,
+      "duration_s": 1239.0
+    },
+    {
+      "block": 2,
+      "native_start": 1268736,
+      "native_stop": 1784832,
+      "output_start": 634368,
+      "output_stop": 892416,
+      "duration_s": 504.0
+    },
+    {
+      "block": 3,
+      "native_start": 1784832,
+      "native_stop": 2268160,
+      "output_start": 892416,
+      "output_stop": 1134080,
+      "duration_s": 472.0
+    },
+    {
+      "block": 4,
+      "native_start": 2268160,
+      "native_stop": 2601984,
+      "output_start": 1134080,
+      "output_stop": 1300992,
+      "duration_s": 326.0
+    },
+    {
+      "block": 5,
+      "native_start": 2601984,
+      "native_stop": 2958336,
+      "output_start": 1300992,
+      "output_stop": 1479168,
+      "duration_s": 348.0
+    },
+    {
+      "block": 6,
+      "native_start": 2958336,
+      "native_stop": 3161088,
+      "output_start": 1479168,
+      "output_stop": 1580544,
+      "duration_s": 198.0
+    },
+    {
+      "block": 7,
+      "native_start": 3161088,
+      "native_stop": 3636224,
+      "output_start": 1580544,
+      "output_stop": 1818112,
+      "duration_s": 464.0
+    },
+    {
+      "block": 8,
+      "native_start": 3636224,
+      "native_stop": 3879936,
+      "output_start": 1818112,
+      "output_stop": 1939968,
+      "duration_s": 238.0
+    },
+    {
+      "block": 9,
+      "native_start": 3879936,
+      "native_stop": 4319232,
+      "output_start": 1939968,
+      "output_stop": 2159616,
+      "duration_s": 429.0
+    },
+    {
+      "block": 10,
+      "native_start": 4319232,
+      "native_stop": 4649984,
+      "output_start": 2159616,
+      "output_stop": 2324992,
+      "duration_s": 323.0
+    },
+    {
+      "block": 11,
+      "native_start": 4649984,
+      "native_stop": 4968448,
+      "output_start": 2324992,
+      "output_stop": 2484224,
+      "duration_s": 311.0
+    }
+  ],
+  "task_order": [
+    "PUN",
+    "REW"
+  ],
+  "removed": [
+    5,
+    7,
+    12,
+    14,
+    15,
+    17,
+    18,
+    20,
+    24,
+    30,
+    34
+  ],
+  "retained_components": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    13,
+    16,
+    19,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "shape_epochs": [
+    560,
+    66,
+    2305
+  ],
+  "shape_pointwise": [
+    560,
+    6,
+    18,
+    129
+  ],
+  "shape_baseline": [
+    560,
+    6,
+    18
+  ],
+  "axes": [
+    "epoch_index",
+    "ROI_channel",
+    "frequency_Hz",
+    "ROI_time_s"
+  ],
+  "channels_roi": [
+    "Fz",
+    "F1",
+    "F2",
+    "FCz",
+    "FC1",
+    "FC2"
+  ],
+  "frequencies_hz": [
+    4.18,
+    4.4,
+    4.62,
+    4.84,
+    5.06,
+    5.28,
+    5.5,
+    5.72,
+    5.94,
+    6.16,
+    6.38,
+    6.6,
+    6.82,
+    7.04,
+    7.26,
+    7.48,
+    7.7,
+    7.92
+  ],
+  "fs": 512,
+  "epoch_offsets_inclusive": [
+    -768,
+    1536
+  ],
+  "reference": "Inherited 64-scalp average, reader-scaled volt units; physical calibration unresolved",
+  "transform": "First 52 samples mean-subtracted per channel; 20-sample sin-squared taper on both edges; 7-cycle zero-mean complex Morlet, zero extension; power is squared magnitude; arithmetic power baseline per trial/channel/frequency, then 10*log10 ratio before averaging.",
+  "power_baseline_inclusive": [
+    615,
+    665
+  ],
+  "roi_inclusive": [
+    896,
+    1024
+  ],
+  "baseline_min": 2.3020578920801697e-14,
+  "baseline_max": 6.775771648562984e-09,
+  "qc_method": "Stage 5 within-task log robust z >5 for scalp channel PTP/step/fast power or anterior mean PTP, anterior EOG correlations descriptive; any log-baseline z < -5 or abs(scalar FMtheta z) >5 for review. Tail and 6 s edge flags are separate. None implies trial rejection.",
+  "wavelet_geometry": {
+    "half_support_samples": 682,
+    "earliest_baseline_before_epoch_samples": 67
+  },
+  "counts": [
+    {
+      "task": "REW",
+      "valence": "positive",
+      "n": 160,
+      "amplitude": 13,
+      "step": 17,
+      "hf": 13,
+      "anterior": 2,
+      "tail": 0,
+      "signal_review": 19,
+      "edge": 12,
+      "low_baseline": 4,
+      "fm_outlier": 0,
+      "any_review": 32,
+      "excluded": 0
+    },
+    {
+      "task": "REW",
+      "valence": "negative",
+      "n": 120,
+      "amplitude": 9,
+      "step": 11,
+      "hf": 8,
+      "anterior": 0,
+      "tail": 0,
+      "signal_review": 15,
+      "edge": 0,
+      "low_baseline": 3,
+      "fm_outlier": 0,
+      "any_review": 18,
+      "excluded": 0
+    },
+    {
+      "task": "PUN",
+      "valence": "positive",
+      "n": 169,
+      "amplitude": 8,
+      "step": 18,
+      "hf": 27,
+      "anterior": 0,
+      "tail": 0,
+      "signal_review": 31,
+      "edge": 2,
+      "low_baseline": 3,
+      "fm_outlier": 0,
+      "any_review": 34,
+      "excluded": 0
+    },
+    {
+      "task": "PUN",
+      "valence": "negative",
+      "n": 111,
+      "amplitude": 12,
+      "step": 14,
+      "hf": 21,
+      "anterior": 0,
+      "tail": 0,
+      "signal_review": 24,
+      "edge": 3,
+      "low_baseline": 5,
+      "fm_outlier": 0,
+      "any_review": 30,
+      "excluded": 0
+    }
+  ],
+  "versions": [
+    "1.13.2",
+    "2.4.6",
+    "1.17.1"
+  ],
+  "excluded_trials": []
+}

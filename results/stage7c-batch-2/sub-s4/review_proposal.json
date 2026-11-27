@@ -1,0 +1,21 @@
+{
+  "participant": "sub-s4",
+  "candidates": [
+    9,
+    19,
+    35,
+    38,
+    52,
+    56
+  ],
+  "rationale": {
+    "9": "Focal TP8 map and persistent narrow spikes with broadband fast power. Source mechanism unresolved.",
+    "19": "Focal P9 map with repeatedly sharp deflections and broadband fast power.",
+    "35": "Focal P8 map with ongoing fast spiking and broad spectral excess.",
+    "38": "Lateral FT8 loading and repeated sharp broadband deflections.",
+    "52": "Focal F5 map and recurring fast bursts with broadband power.",
+    "56": "Lateral FT7 map and variable fast bursts with a broad spectral distribution."
+  },
+  "reason": "",
+  "model_sha256": "ae34159382c9e22df57842cc22158ebd98c59b90540dfbcffcd508b276429df8"
+}

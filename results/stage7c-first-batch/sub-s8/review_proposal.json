@@ -1,0 +1,18 @@
+{
+  "participant": "sub-s8",
+  "candidates": [
+    10,
+    17,
+    22,
+    27,
+    39
+  ],
+  "rationale": {
+    "10": "Focal T8 map and broadband fast fluctuations.",
+    "17": "Focal FC6 map with broadband fast activity and recurring bursts.",
+    "22": "Focal TP8 map and repeated narrow spikes with broadband power. Source unresolved.",
+    "27": "Focal FC5 map and recurrent broadband fast activity.",
+    "39": "Focal T7 map with broadband fast bursts."
+  },
+  "model_sha256": "638a09b6e33b17c5cd9d8c5a08405cb870adbc913c6012055c1a8cde672ba9f9"
+}

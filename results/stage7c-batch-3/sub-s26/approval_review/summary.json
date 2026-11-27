@@ -1,0 +1,51 @@
+{
+  "state": "participant_removal_approval_required",
+  "recommend_remove": [
+    14,
+    16,
+    20,
+    24,
+    32,
+    36
+  ],
+  "explicitly_retain": [
+    4
+  ],
+  "source_hashes": {
+    "data/derivatives/sub-s26/stage7c_batch_v3/ica/trial-ica.fif": "7baf1e9d71118480d3d5e176a2a4df57ef35180efc96cd4b3380a7b3235015d2",
+    "results/stage7c-batch-3/sub-s26/temporary_effects/assessment.json": "965ace291e696b16cdc4236cf4e19cc601b9c32d5ad7addb930ea82f470de7c8",
+    "results/stage7c-batch-3/sub-s26/temporary_effects/paired_trials.tsv": "52fdc6da0a1b0967ce2e196cc2c7bf834ec48eec6caa131ef2d5570f2402f997",
+    "results/stage7c-batch-3/sub-s26/focused/temporary_effects/assessment.json": "8083c8f15a225016c4b8a4776dcfa013afdec2af3366a31c53edca3aeedc1a94",
+    "results/stage7c-batch-3/sub-s26/focused/temporary_effects/paired_trials.tsv": "65776cc08b856f801112891254e276049c0ea04b2b1615748caf9118b89f6c2f",
+    "results/stage7c-batch-3/sub-s26/prepare/trial_coordinates.tsv": "6f884f62bf4c4c0fd88b1dc3fdc66099b0128d3b432aeb3eaf1ebaf50e33c022"
+  },
+  "rew66": {
+    "output_feedback_sample": 1488134,
+    "baseline_interval_s": [
+      -0.298828125,
+      -0.201171875
+    ],
+    "baseline_support_actual_epoch_s": [
+      -1.5,
+      1.130859375
+    ],
+    "individual_log_baseline_sum_db": -0.8151764989149797,
+    "joint_log_baseline_change_db": -0.8269136887647615,
+    "joint_log_roi_change_db": 0.20880545533382963,
+    "direct_recalculation_difference_db": 3.552713678800501e-15,
+    "maximum_baseline_change_channel": "F1"
+  },
+  "outside_epoch_fp2": {
+    "output_sample": 43841,
+    "nearest_same_block_trial": [
+      "PUN",
+      1
+    ],
+    "distance_to_nearest_epoch_s": 18.572265625,
+    "relative_to_nearest_feedback_s": -20.072265625,
+    "center_step_before_uveq": 1214.4294734797409,
+    "center_step_after_uveq": 1219.0504015728645,
+    "neighborhood_half_width_s": 0.201171875
+  },
+  "note": "Observed power changes include interference between the removed projections and remaining signal. Physiological sources and possible temporal spread from prior filtering remain unresolved."
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Read-only historical regression on 4096 samples per participant and coordinate metadata.",
+  "historical": {
+    "sub-s1": {
+      "feedback_coordinates_match": 560,
+      "no_removal_byte_identical": true,
+      "joint_cleaned_sample_max_abs_error_v": 0.0
+    },
+    "sub-s2": {
+      "feedback_coordinates_match": 560,
+      "no_removal_byte_identical": true,
+      "joint_cleaned_sample_max_abs_error_v": 0.0
+    }
+  },
+  "batch": {
+    "component_rows_each": 63,
+    "training_windows_each": 32,
+    "epoch_centers_each": 560,
+    "batch_local_outputs_sha256_verified": true,
+    "ica_fif_sha256_verified": true,
+    "pdf_pages_each": 9,
+    "mne_apply_direct_convolution_absolute_fmtheta_error_db": {
+      "sub-s3 PUN 169": 1.5210055437364645e-14,
+      "sub-s8 PUN 24": 1.2434497875801753e-14
+    },
+    "backup_discovery_includes_both": true
+  },
+  "eligibility_decisions_executed": false
+}

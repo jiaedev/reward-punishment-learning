@@ -1,0 +1,138 @@
+{
+  "status": "researcher_approval_pending",
+  "recommend_remove": [
+    5,
+    12,
+    20,
+    22,
+    27,
+    31,
+    32,
+    34,
+    40,
+    44,
+    46
+  ],
+  "explicitly_retain": [
+    0,
+    29
+  ],
+  "case": {
+    "task": "REW",
+    "trial": 186,
+    "feedback_output": 853308,
+    "recomputed_difference_db": 4.440892098500626e-16,
+    "joint_fmtheta_change_db": -1.4441835104328202,
+    "joint_roi_log_change_db": -0.5273638739871603,
+    "joint_baseline_log_change_db": 0.9168196364456592,
+    "largest_isolated_contributors": [
+      {
+        "component": "IC05",
+        "peak_channel": "P10",
+        "evidence": "Focal right posterior P10 projection with sustained irregular fast activity and high-frequency dominated spectrum.",
+        "fast_power_fraction": "0.5575091737275154",
+        "theta_power_fraction": "0.020619619626575717",
+        "aux1_r": "0.07716566359211587",
+        "aux2_r": "-0.07945874972255033",
+        "peak_channel_fast_power_change_pct": -88.17847447876602,
+        "median_roi_power_change_pct": -0.20303618665808987,
+        "median_baseline_power_change_pct": -0.3914548620272684,
+        "p95_abs_fmtheta_change_db": 0.4622674159925889,
+        "max_case": "REW 186",
+        "max_case_db": -0.8804720002430981,
+        "designated_trial_roi_log_change_db": -0.46020699932250864,
+        "designated_trial_baseline_log_change_db": 0.42026500092059393,
+        "designated_trial_fmtheta_change_db": -0.8804720002431026
+      },
+      {
+        "component": "IC12",
+        "peak_channel": "FC5",
+        "evidence": "Focal FC5 dipole with recurrent high-frequency activity and limited theta.",
+        "fast_power_fraction": "0.5316903880809983",
+        "theta_power_fraction": "0.019041670544710492",
+        "aux1_r": "-0.11188115030920741",
+        "aux2_r": "0.01714660490902717",
+        "peak_channel_fast_power_change_pct": -75.28611439101888,
+        "median_roi_power_change_pct": 0.17854118877780323,
+        "median_baseline_power_change_pct": 0.20991343983932653,
+        "p95_abs_fmtheta_change_db": 0.18232839889594862,
+        "max_case": "REW 65",
+        "max_case_db": 0.4282631494698328,
+        "designated_trial_roi_log_change_db": 0.03296383634675237,
+        "designated_trial_baseline_log_change_db": 0.2385572917987986,
+        "designated_trial_fmtheta_change_db": -0.20559345545204621
+      },
+      {
+        "component": "IC46",
+        "peak_channel": "Fpz",
+        "evidence": "Focal Fpz map with intermittent fast bursts. Inspect early ROI and baseline preservation.",
+        "fast_power_fraction": "0.453934817706299",
+        "theta_power_fraction": "0.03911253511953257",
+        "aux1_r": "-0.0193354577514563",
+        "aux2_r": "-0.010568868634034933",
+        "peak_channel_fast_power_change_pct": -20.12026300403794,
+        "median_roi_power_change_pct": -0.16835798070085617,
+        "median_baseline_power_change_pct": -0.2018929844293582,
+        "p95_abs_fmtheta_change_db": 0.1667088040139052,
+        "max_case": "REW 30",
+        "max_case_db": 0.34788686697757365,
+        "designated_trial_roi_log_change_db": -0.039591499427416466,
+        "designated_trial_baseline_log_change_db": 0.1190847091704228,
+        "designated_trial_fmtheta_change_db": -0.15867620859783926
+      }
+    ],
+    "channels": [
+      {
+        "channel": "Fz",
+        "log_roi_change_db": -0.4594863049514217,
+        "log_baseline_change_db": 0.8767327411559676,
+        "baseline_waveform_rms_before_uveq": 6.308357183679266,
+        "baseline_waveform_rms_after_uveq": 6.049714754238393
+      },
+      {
+        "channel": "F1",
+        "log_roi_change_db": -0.5065709273379078,
+        "log_baseline_change_db": 1.8303152113354662,
+        "baseline_waveform_rms_before_uveq": 7.224973888600785,
+        "baseline_waveform_rms_after_uveq": 7.0023354936553375
+      },
+      {
+        "channel": "F2",
+        "log_roi_change_db": -0.26270879207957587,
+        "log_baseline_change_db": 0.6990250439629678,
+        "baseline_waveform_rms_before_uveq": 8.40234530741417,
+        "baseline_waveform_rms_after_uveq": 8.208335396604495
+      },
+      {
+        "channel": "FCz",
+        "log_roi_change_db": -0.5985775009329869,
+        "log_baseline_change_db": 0.6108657333294869,
+        "baseline_waveform_rms_before_uveq": 3.0608901359563676,
+        "baseline_waveform_rms_after_uveq": 3.0694629790205585
+      },
+      {
+        "channel": "FC1",
+        "log_roi_change_db": -0.8400002978104104,
+        "log_baseline_change_db": 0.9840624832933291,
+        "baseline_waveform_rms_before_uveq": 5.029129931338017,
+        "baseline_waveform_rms_after_uveq": 4.884975044855461
+      },
+      {
+        "channel": "FC2",
+        "log_roi_change_db": -0.4968394208106591,
+        "log_baseline_change_db": 0.4999166055967373,
+        "baseline_waveform_rms_before_uveq": 3.9827886429288695,
+        "baseline_waveform_rms_after_uveq": 4.009691905075142
+      }
+    ]
+  },
+  "model_sha256": "0c8c848fbf2c732d07fc09a0a6784359cfd1fa41a2f7384e270f722c31ba9a57",
+  "initial_assessment_sha256": "9ceb32eaa90366c4dfe38df6cf6bc8b0ba440489f1a1f5b9bf7566e9c8271fbf",
+  "focused_assessment_sha256": "581fba82ff1dfa416987df0357cfc9524f23fcbe7555e48eb29d6282f2c455ad",
+  "focused_paired_trials_sha256": "79e08112867f1fe4db1225a971d5407e06ffe657d8e55bef2c7079f284934185",
+  "waveform_source_sha256": "b4cfe6f18388dfcb310455038b5f68596c19bea39b0ac860b25355b059c91c1f",
+  "lateral_fast_power_change_pct": -57.20360565269446,
+  "p95_abs_fmtheta_change_db": 0.5822267968221546,
+  "remaining_step_review": "results/stage7c-batch-4/sub-s20/residual_peak_followup.tsv",
+  "interpretation": "Joint power and log normalization include cross-terms. Changes can reflect artifact subtraction and mixed activity. Physiological source labels, trial use and effects of prior filtering remain unresolved."
+}

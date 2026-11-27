@@ -1,0 +1,37 @@
+{
+  "participant": "sub-s11",
+  "model": "data/derivatives/sub-s11/stage7c_batch_v2/ica/trial-ica.fif",
+  "model_sha256": "35d055d7f38cafdc12c0df2323b79fc87a9583e7312d9f892de35a6772fb657e",
+  "seed": 20261110,
+  "remove": [
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    15,
+    28
+  ],
+  "additional_reviewed_components_retained": [],
+  "derivative": "data/derivatives/sub-s11/stage7c_batch_v2/post_ica",
+  "public": "results/stage7c-batch-2/sub-s11/endpoint_qc",
+  "pilot": "results/stage7c-batch-2/sub-s11/prepare",
+  "fit": "results/stage7c-batch-2/sub-s11/ica",
+  "preparation": "data/derivatives/sub-s11/stage7c_batch_v2/prepare",
+  "assessment": "results/stage7c-batch-2/sub-s11/temporary_effects",
+  "assessment_sha256": "94b4345e02747af1bfa0764e037ef3363b0c3f5550ec1d7cc343e91ce3e99017",
+  "decision_basis": "Researcher approval of the participant-specific subset after spatial, temporal, spectral and signal-preservation review. Physiological source unresolved.",
+  "tail_review": [],
+  "context_review": [
+    {
+      "task": "REW",
+      "trial": 36
+    },
+    {
+      "task": "REW",
+      "trial": 154
+    }
+  ],
+  "trial_status": "All archived; endpoint decisions pending"
+}

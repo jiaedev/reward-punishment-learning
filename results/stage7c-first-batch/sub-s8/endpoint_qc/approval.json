@@ -1,0 +1,39 @@
+{
+  "participant": "sub-s8",
+  "model": "data/derivatives/sub-s8/stage7c_batch_v1/ica/trial-ica.fif",
+  "model_sha256": "638a09b6e33b17c5cd9d8c5a08405cb870adbc913c6012055c1a8cde672ba9f9",
+  "seed": 20261110,
+  "remove": [
+    10,
+    22,
+    27,
+    39
+  ],
+  "additional_reviewed_components_retained": [
+    17
+  ],
+  "derivative": "data/derivatives/sub-s8/stage7c_batch_v1/post_ica",
+  "public": "results/stage7c-first-batch/sub-s8/endpoint_qc",
+  "pilot": "results/stage7c-first-batch/sub-s8/prepare",
+  "fit": "results/stage7c-first-batch/sub-s8/ica",
+  "preparation": "data/derivatives/sub-s8/stage7c_batch_v1/prepare",
+  "assessment": "results/stage7c-first-batch/sub-s8/focused/temporary_effects",
+  "assessment_sha256": "862ec80519645aff0d57049a88c66600b3ebb5575c0e747d085c83bb338d914d",
+  "decision_basis": "Researcher approved the tested conservative subset after component, noise and signal preservation review.",
+  "tail_review": [],
+  "context_review": [
+    {
+      "task": "PUN",
+      "trial": 24
+    },
+    {
+      "task": "PUN",
+      "trial": 4
+    },
+    {
+      "task": "REW",
+      "trial": 93
+    }
+  ],
+  "trial_status": "All archived; participant-specific endpoint decisions pending"
+}

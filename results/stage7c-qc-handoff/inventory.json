@@ -1,0 +1,1147 @@
+{
+  "technical_processing_complete": 21,
+  "masked_review_rows": 11760,
+  "pending_ica_approval": [
+    "sub-s18",
+    "sub-s24"
+  ],
+  "common_masked_schema": [
+    "review_id",
+    "review_group",
+    "signal_flags",
+    "amplitude_channels",
+    "step_channels",
+    "hf_channels",
+    "block_edge_clearance_samples",
+    "low_baseline_channel",
+    "held_step_offset_s",
+    "early_fmtheta",
+    "early_reason",
+    "late_tfr",
+    "late_reason",
+    "pe_eeg",
+    "pe_eeg_signal_review",
+    "pe_reason",
+    "final_decision"
+  ],
+  "endpoints": {
+    "early_fmtheta": {
+      "hold": 2418,
+      "recommend_include": 9342
+    },
+    "late_tfr": {
+      "hold": 2390,
+      "technical_unavailable": 28,
+      "recommend_include": 9342
+    },
+    "pe_eeg": {
+      "hold": 11760
+    }
+  },
+  "all_trial_decisions_pending": true,
+  "review_rejoin_identity": [
+    "participant",
+    "review_id"
+  ],
+  "review_limitations": [
+    "Residual ocular and recording artifacts still require masked adjudication.",
+    "The full late display is a support check. No late TFR is claimed.",
+    "PE review awaits independent predictor validation.",
+    "O7 and O8 remain limited reconstructions of original-method choices."
+  ],
+  "required_next_work": [
+    "Approve and process both waiting participants.",
+    "Adjudicate provisional endpoint statuses while keeping masked outcomes separate.",
+    "Rejoin decisions by participant and review ID and verify complete trial coverage."
+  ],
+  "participants": [
+    {
+      "participant": "sub-s1",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-qc-handoff/sub-s1/endpoint_review_blinded.tsv",
+        "sha256": "2786f145a982e9f398c04ea2818b6b9d1e440cc8964cf45ad584754d90e61624"
+      },
+      "review_validation": {
+        "path": "results/stage7c-qc-handoff/sub-s1/endpoint_review_validation.json",
+        "sha256": "a0871903e50027db2cfb397bb6f7de54eca6c472cda996a6ac9ab3a98c215585"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s1/stage7c_qc_handoff_v1/endpoint_review_key.tsv",
+        "sha256": "7ff2763f7e11958e2b757b42577cc481b977d565c2ec589bd3a0ded5190121fa"
+      },
+      "trial_source": {
+        "path": "results/stage5-sub-s1/trial_fmtheta.tsv",
+        "sha256": "ebee54e97ae1c327ac945819fff65c285b9dee905c2f1dbf034c73c71fb0d795"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 438,
+          "recommend_exclude": 0,
+          "hold": 122
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 2,
+          "recommend_include": 438,
+          "recommend_exclude": 0,
+          "hold": 120
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "data/derivatives/sub-s1/analysis_ica_cleaned_v1/manifest.json",
+        "data/derivatives/sub-s1/feedback_epochs_v1/manifest.json",
+        "data/derivatives/sub-s1/fmtheta_trial_v1/full/method_sensitivity.tsv",
+        "data/derivatives/sub-s1/fmtheta_trial_v1/pilot/pilot_sensitivity.tsv",
+        "data/derivatives/sub-s1/stage7c_qc_handoff_v1/case_evidence.json",
+        "results/stage5-sub-s1/fmtheta_validation.json",
+        "results/stage5-sub-s1/trial_fmtheta.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s2",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-qc-handoff/sub-s2/endpoint_review_blinded.tsv",
+        "sha256": "7b20027df4973933083793c1adc2d7ea011bdd5cc64996ee154d3787a6fc7afd"
+      },
+      "review_validation": {
+        "path": "results/stage7c-qc-handoff/sub-s2/endpoint_review_validation.json",
+        "sha256": "6857bd0595525d319b151bba91b1d3686957184726b2c13fed8fddec9a914963"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s2/stage7c_qc_handoff_v1/endpoint_review_key.tsv",
+        "sha256": "0b420d96daf1b247f6148606650b30ed1ef96385ef63a1cefd9c627adf6e2562"
+      },
+      "trial_source": {
+        "path": "results/stage7c-sub-s2-clean-epoch-theta/trial_qc_fmtheta.tsv",
+        "sha256": "f2c203fe882a2247d41c93ea30f9fda895f1eb0cb4f3e19e756bb65564a65aaa"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 420,
+          "recommend_exclude": 0,
+          "hold": 140
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 1,
+          "recommend_include": 420,
+          "recommend_exclude": 0,
+          "hold": 139
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "data/derivatives/sub-s2/stage7c_qc_handoff_v1/case_evidence.json",
+        "results/stage7c-sub-s2-clean-epoch-theta/approval.json",
+        "results/stage7c-sub-s2-clean-epoch-theta/trial_qc_fmtheta.tsv",
+        "results/stage7c-sub-s2-clean-epoch-theta/validation.json",
+        "results/stage7c-sub-s2-pilot/trial_coordinates.tsv",
+        "results/stage7c-sub-s2-removal-assessment/temporary_effects/assessment.json"
+      ]
+    },
+    {
+      "participant": "sub-s3",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-qc-handoff/sub-s3/endpoint_review_blinded.tsv",
+        "sha256": "eac9e856516ca44d74efed28e6935abaec7446c9a3bf6806e3963012218223a5"
+      },
+      "review_validation": {
+        "path": "results/stage7c-qc-handoff/sub-s3/endpoint_review_validation.json",
+        "sha256": "90021fabd1dabcc2b5557b2b652f1a6699593ce63842ac11dab70dba658b4ad4"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s3/stage7c_batch_v1/post_ica/endpoint_review_key.tsv",
+        "sha256": "a2bd0ea84d13a3a58704086b03ee18729c2e9e6eee4541c9741f1ab070304b67"
+      },
+      "trial_source": {
+        "path": "results/stage7c-first-batch/sub-s3/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "e1098647d75debadadb7091d780a09d7d80d756519950d89d9b76ba1e2576430"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 437,
+          "recommend_exclude": 0,
+          "hold": 123
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 0,
+          "recommend_include": 437,
+          "recommend_exclude": 0,
+          "hold": 123
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-first-batch/sub-s3/endpoint_qc/approval.json",
+        "results/stage7c-first-batch/sub-s3/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-first-batch/sub-s3/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-first-batch/sub-s3/endpoint_qc/validation.json"
+      ]
+    },
+    {
+      "participant": "sub-s4",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-2/sub-s4/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "1b8bf39798ae5794fa62a644920ecc68b8759a030e15f847fef4f63a5cabe3af"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-2/sub-s4/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "e6a78d48644ea4af527cc3d1058cfbd730ad10fc48985a2d49061ce94cec35c1"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s4/stage7c_batch_v2/post_ica/endpoint_review_key.tsv",
+        "sha256": "e21ede562b61e63b3e41eced57e025b48138db4f9289bd1b2aeb7dda756435d4"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-2/sub-s4/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "b26e7a9693565a7fc1686069ddf103138e51ab6ceb224b6e8dbe2f7cfcd9d4f8"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 435,
+          "recommend_exclude": 0,
+          "hold": 125
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 1,
+          "recommend_include": 435,
+          "recommend_exclude": 0,
+          "hold": 124
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-2/sub-s4/endpoint_qc/approval.json",
+        "results/stage7c-batch-2/sub-s4/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-2/sub-s4/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-2/sub-s4/endpoint_qc/validation.json",
+        "results/stage7c-batch-2/sub-s4/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s6",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-3/sub-s6/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "efec52cf6b9b5fff006deb7029b46aaebe69b689449f593a9e9b217b1e879b8a"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-3/sub-s6/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "0430b48e5bf55fefe2555ddaf5f85c5e28340fb7d8dd0a52d8ee118c9efd3c0b"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s6/stage7c_batch_v3/post_ica/endpoint_review_key.tsv",
+        "sha256": "76314c21c85acf916711ccb2f52832c33d3a09eb51e35374ffc599355e2fa30e"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-3/sub-s6/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "7b6599485c8b92e2c7b89175741c20a77702a8be806ea0b26107aec021a9c773"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 465,
+          "recommend_exclude": 0,
+          "hold": 95
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 2,
+          "recommend_include": 465,
+          "recommend_exclude": 0,
+          "hold": 93
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-3/sub-s6/endpoint_qc/approval.json",
+        "results/stage7c-batch-3/sub-s6/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-3/sub-s6/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-3/sub-s6/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-3/sub-s6/endpoint_qc/validation.json",
+        "results/stage7c-batch-3/sub-s6/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s8",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-qc-handoff/sub-s8/endpoint_review_blinded.tsv",
+        "sha256": "68fbe4a893adc649f1b1739226cbca62aa502d975e51c9a488e686d855bd6c75"
+      },
+      "review_validation": {
+        "path": "results/stage7c-qc-handoff/sub-s8/endpoint_review_validation.json",
+        "sha256": "45d3b6051ade750016582dff43afdd1a8f32b1622fc9fd031947962387df88c0"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s8/stage7c_batch_v1/post_ica/endpoint_review_key.tsv",
+        "sha256": "da1720e168ea3170fe8d09f3360d887c9e758df2d537bb48cde51ac87086306d"
+      },
+      "trial_source": {
+        "path": "results/stage7c-first-batch/sub-s8/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "878bf77d1d51e5c5712d3b0ce6cafa585e182bed32785538031f0598ef5b8055"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 419,
+          "recommend_exclude": 0,
+          "hold": 141
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 1,
+          "recommend_include": 419,
+          "recommend_exclude": 0,
+          "hold": 140
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-first-batch/sub-s8/endpoint_qc/approval.json",
+        "results/stage7c-first-batch/sub-s8/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-first-batch/sub-s8/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-first-batch/sub-s8/endpoint_qc/validation.json"
+      ]
+    },
+    {
+      "participant": "sub-s10",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-4/sub-s10/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "b2d60d26a6a7ee31b255c9fea678bc01786e4d06e3f072289f4cc12a846fbd39"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-4/sub-s10/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "c295ec110ef50d0cbe81ab124de34fbf53e82f85e627e300331b84eaba2b6353"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s10/stage7c_batch_v4/post_ica/endpoint_review_key.tsv",
+        "sha256": "128196ba369437379073d20bb4ef9749ff9dc83086b035d233f1ac3d96aa404d"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-4/sub-s10/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "3e02821becaeb69d82e2fae8b70fa1137629847e9532a005c76cb8d126510de3"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 382,
+          "recommend_exclude": 0,
+          "hold": 178
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 1,
+          "recommend_include": 382,
+          "recommend_exclude": 0,
+          "hold": 177
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-4/sub-s10/endpoint_qc/approval.json",
+        "results/stage7c-batch-4/sub-s10/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-4/sub-s10/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-4/sub-s10/endpoint_qc/validation.json",
+        "results/stage7c-batch-4/sub-s10/held_step_review.tsv",
+        "results/stage7c-batch-4/sub-s10/residual_peak_followup.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s11",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-2/sub-s11/endpoint_qc/review-complete/endpoint_review_blinded.tsv",
+        "sha256": "d5ecf95c628344f63dfc1567874ce75c14bd1137b8482b8ce359a87172a2cc1a"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-2/sub-s11/endpoint_qc/review-complete/endpoint_review_validation.json",
+        "sha256": "a5107d032484351e4d747aab5713d66e018dae2f13480386502d845820f0428f"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s11/stage7c_batch_v2/post_ica/review-complete_key.tsv",
+        "sha256": "e955252f7444d17ae50186a3cebc37bf374d01be52f6c296b3f97ae189b0cf9a"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-2/sub-s11/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "c9cb4344ffe907b9f8c4619b205b568c8ccbbdaba766cfe0652d187d8528de46"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 468,
+          "recommend_exclude": 0,
+          "hold": 92
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 0,
+          "recommend_include": 468,
+          "recommend_exclude": 0,
+          "hold": 92
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-2/sub-s11/endpoint_qc/approval.json",
+        "results/stage7c-batch-2/sub-s11/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-2/sub-s11/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-2/sub-s11/endpoint_qc/review-complete/held_step_evidence.tsv",
+        "results/stage7c-batch-2/sub-s11/endpoint_qc/review-complete/named_case_evidence.tsv",
+        "results/stage7c-batch-2/sub-s11/endpoint_qc/review-complete/support_case_summary.json",
+        "results/stage7c-batch-2/sub-s11/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-2/sub-s11/endpoint_qc/validation.json",
+        "results/stage7c-batch-2/sub-s11/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s12",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-5/sub-s12/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "4c9fb8043d0aa6cc1666c4a5f12ebb6b5e0eab7e24142a5dd061d5e8336ebc6e"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-5/sub-s12/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "d57fc3ffba0c5d2fafb973c18a98829f091638e3839f1ef3a99b968766d73801"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s12/stage7c_batch_v5/post_ica/endpoint_review_key.tsv",
+        "sha256": "f79da69382afc8b212909ae2d3e0eed42bedc8b613eeb258e4592d69016a7102"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-5/sub-s12/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "8a122a9af4229b21639ba90cd3ca40154acfc1a9f1603747dfb1a4af0cce7615"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 401,
+          "recommend_exclude": 0,
+          "hold": 159
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 0,
+          "recommend_include": 401,
+          "recommend_exclude": 0,
+          "hold": 159
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-5/sub-s12/endpoint_qc/approval.json",
+        "results/stage7c-batch-5/sub-s12/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-5/sub-s12/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-5/sub-s12/endpoint_qc/validation.json",
+        "results/stage7c-batch-5/sub-s12/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s13",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-3/sub-s13/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "ec4c942a8a574148cd09ddd45f0f75e154fe8c3c1aa22215395aee60bd64f823"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-3/sub-s13/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "b40035a9e8f099b755a00e32df8b747d9235c9c16dae262fa9b9b6abb2e7666c"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s13/stage7c_batch_v3/post_ica/endpoint_review_key.tsv",
+        "sha256": "ec83bb54f1dc21b1f8768050ed6249a1f29ada0b3d2acad47e5bdd94e157c783"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-3/sub-s13/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "8a995833fcca2858a1bdfdacfcd57c3cc88719f3c084ae2bcb1756323fbebb23"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 497,
+          "recommend_exclude": 0,
+          "hold": 63
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 5,
+          "recommend_include": 497,
+          "recommend_exclude": 0,
+          "hold": 58
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-3/sub-s13/endpoint_qc/approval.json",
+        "results/stage7c-batch-3/sub-s13/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-3/sub-s13/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-3/sub-s13/endpoint_qc/validation.json",
+        "results/stage7c-batch-3/sub-s13/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s14",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-4/sub-s14/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "a03d23f294324c6d50f15012563dd3b3255cd7b1da72459221d0c7c8bf98a825"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-4/sub-s14/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "0f2bf8a1270e779396ca8e323a81eaaffd323c19f739a34f7d3aa92e636c3437"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s14/stage7c_batch_v4/post_ica/endpoint_review_key.tsv",
+        "sha256": "e8ed5d5ef663eebdb0102e330b6028478317a76efa60dbf0b13edb24907501e0"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-4/sub-s14/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "18c3ac554dbc742c937187c84bacc7c083c40db672ba6a31db6f88e860146eef"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 465,
+          "recommend_exclude": 0,
+          "hold": 95
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 1,
+          "recommend_include": 465,
+          "recommend_exclude": 0,
+          "hold": 94
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-4/sub-s14/endpoint_qc/approval.json",
+        "results/stage7c-batch-4/sub-s14/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-4/sub-s14/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-4/sub-s14/endpoint_qc/validation.json",
+        "results/stage7c-batch-4/sub-s14/held_step_review.tsv",
+        "results/stage7c-batch-4/sub-s14/residual_peak_followup.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s15",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-5/sub-s15/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "d9274df4e082e55c180d81af0c851da585b964cb09c577bf6deb929c47f0a119"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-5/sub-s15/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "d219aa72bf8c0122bceadb972af95ccaa202a2003dc92964aa01d6fc0a357b55"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s15/stage7c_batch_v5/post_ica/endpoint_review_key.tsv",
+        "sha256": "b1a9a05e205821c12e4c7528e5207908b45f5474efa381ca695aa755f5f97ec5"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-5/sub-s15/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "aad682e389d8a7e2eb96ccb3dcbab2eb85695a80bba5418b498ed4cb116e0d54"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 461,
+          "recommend_exclude": 0,
+          "hold": 99
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 3,
+          "recommend_include": 461,
+          "recommend_exclude": 0,
+          "hold": 96
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-5/sub-s15/endpoint_qc/approval.json",
+        "results/stage7c-batch-5/sub-s15/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-5/sub-s15/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-5/sub-s15/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-5/sub-s15/endpoint_qc/validation.json",
+        "results/stage7c-batch-5/sub-s15/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s16",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-5/sub-s16/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "c54351d67d0b9f4632610bc904047dd48745c8a1c0a19c280e8ea5e7e1401547"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-5/sub-s16/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "838ac36355352d56a364c0c60c8bb70a21f8ee6159336a57336a2b57a1cdbf63"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s16/stage7c_batch_v5/post_ica/endpoint_review_key.tsv",
+        "sha256": "985c5c01974b42368c3b8141d7868c1607e93388cb2cde04671b18cd1a70d703"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-5/sub-s16/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "01254502bae9de18a03c52d999a38852365eeba7a6a678de1ac55f99a5822e65"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 446,
+          "recommend_exclude": 0,
+          "hold": 114
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 3,
+          "recommend_include": 446,
+          "recommend_exclude": 0,
+          "hold": 111
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-5/sub-s16/endpoint_qc/approval.json",
+        "results/stage7c-batch-5/sub-s16/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-5/sub-s16/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-5/sub-s16/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-5/sub-s16/endpoint_qc/validation.json",
+        "results/stage7c-batch-5/sub-s16/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s17",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-6/sub-s17/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "86b2baeced60d68ab7fa45e1826a5e828afb1e9d0edb48966cdefe92adff7916"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-6/sub-s17/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "03c7ffcb33446244f4fc5991472073eca0fbe8ac932db73d92fbc125693e3f20"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s17/stage7c_batch_v6/post_ica/endpoint_review_key.tsv",
+        "sha256": "cbd679dc89b3cc8512df4d3f74e6eb78cde8a1768e45e926a12c5e3f66ef37dc"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-6/sub-s17/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "9ca7c7ed9ad9a66db53c2c319b9998c55a5b018f9ead16bfda25b81fbf5bb79f"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 442,
+          "recommend_exclude": 0,
+          "hold": 118
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 4,
+          "recommend_include": 442,
+          "recommend_exclude": 0,
+          "hold": 114
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-6/sub-s17/endpoint_qc/approval.json",
+        "results/stage7c-batch-6/sub-s17/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-6/sub-s17/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-6/sub-s17/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-6/sub-s17/endpoint_qc/validation.json",
+        "results/stage7c-batch-6/sub-s17/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s19",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-3/sub-s19/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "b906939c338abecf40ccda060479da6d3f74fa9d0b54975182d6e5832b71509f"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-3/sub-s19/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "982da8f3f84deb987baf52624f2794c18a4bfe37acc1889fdce87489d78106e7"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s19/stage7c_batch_v3/post_ica/endpoint_review_key.tsv",
+        "sha256": "ef1ae094b8ca3dedf88c097f998d694b6f5434663c9106fc889f2d14a0a7ac14"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-3/sub-s19/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "4d2e921c7fa7ef3fd2e65fe90f99dcdfc3c458a8453e315a99ce1e291ed2a2b7"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 454,
+          "recommend_exclude": 0,
+          "hold": 106
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 0,
+          "recommend_include": 454,
+          "recommend_exclude": 0,
+          "hold": 106
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-3/sub-s19/endpoint_qc/approval.json",
+        "results/stage7c-batch-3/sub-s19/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-3/sub-s19/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-3/sub-s19/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-3/sub-s19/endpoint_qc/validation.json",
+        "results/stage7c-batch-3/sub-s19/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s20",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-4/sub-s20/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "05c8475b399b63a62c3881c89d521ad299fe5fe771e16b851ea4265d47dcc132"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-4/sub-s20/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "bd9494ccfcb90a09e3b199455d7a9cd20c8388f6fbb10b3777937f695bdc9495"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s20/stage7c_batch_v4/post_ica/endpoint_review_key.tsv",
+        "sha256": "a159fba1a0712be281457860185cb78c64762a351292ceef08a45ad21c1bbb22"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-4/sub-s20/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "c3b907a6f04a668510107525425fc03dd36831217b007ee2ae015db5292b53ad"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 445,
+          "recommend_exclude": 0,
+          "hold": 115
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 1,
+          "recommend_include": 445,
+          "recommend_exclude": 0,
+          "hold": 114
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-4/sub-s20/endpoint_qc/approval.json",
+        "results/stage7c-batch-4/sub-s20/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-4/sub-s20/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-4/sub-s20/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-4/sub-s20/endpoint_qc/validation.json",
+        "results/stage7c-batch-4/sub-s20/held_step_review.tsv",
+        "results/stage7c-batch-4/sub-s20/residual_peak_followup.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s21",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-6/sub-s21/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "2f8c33bb1228593b72780bdb329cf10931f2def2ed4cada84b1465e4532a920c"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-6/sub-s21/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "fabf988efb6fc0da28a8a7cfe7f70998f65cf7190ed3470594390ea8b36e90b2"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s21/stage7c_batch_v6/post_ica/endpoint_review_key.tsv",
+        "sha256": "22e68755de78086d5948de3ac773e5dc2e9ebf42100605664b4761c7bbf6cc8a"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-6/sub-s21/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "f124dc56b16efefd2883612417dbc63b238ef612394593354be94992410c49db"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 495,
+          "recommend_exclude": 0,
+          "hold": 65
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 1,
+          "recommend_include": 495,
+          "recommend_exclude": 0,
+          "hold": 64
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-6/sub-s21/endpoint_qc/approval.json",
+        "results/stage7c-batch-6/sub-s21/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-6/sub-s21/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-6/sub-s21/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-6/sub-s21/endpoint_qc/validation.json",
+        "results/stage7c-batch-6/sub-s21/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s22",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-2/sub-s22/endpoint_qc/review-complete/endpoint_review_blinded.tsv",
+        "sha256": "1bf164f25d2b680c5181544ef3c2d288ceafa42ce8a263a0e8d89c4525260b07"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-2/sub-s22/endpoint_qc/review-complete/endpoint_review_validation.json",
+        "sha256": "b36c8b821e9edf3cd0efbbcfc91c7ec47214a2f51469ed445a3d2a8fbd2d544e"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s22/stage7c_batch_v2/post_ica/review-complete_key.tsv",
+        "sha256": "2a786785aea3912d72f85d7a6147bd6ab9bb06042e308d4c20d3faf7039384fc"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-2/sub-s22/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "ca8f254b543d4ae28cf771470382c4597308c1f6d83f97824dd926c778f21c12"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 434,
+          "recommend_exclude": 0,
+          "hold": 126
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 1,
+          "recommend_include": 434,
+          "recommend_exclude": 0,
+          "hold": 125
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-2/sub-s22/endpoint_qc/approval.json",
+        "results/stage7c-batch-2/sub-s22/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-2/sub-s22/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-2/sub-s22/endpoint_qc/review-complete/held_step_evidence.tsv",
+        "results/stage7c-batch-2/sub-s22/endpoint_qc/review-complete/named_case_evidence.tsv",
+        "results/stage7c-batch-2/sub-s22/endpoint_qc/review-complete/support_case_summary.json",
+        "results/stage7c-batch-2/sub-s22/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-2/sub-s22/endpoint_qc/validation.json",
+        "results/stage7c-batch-2/sub-s22/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s23",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-5/sub-s23/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "9d3e87b6e04c72940a3da64238681a5aa1ba53c1d6ca834cadcbc459f0bcada8"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-5/sub-s23/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "e4e6edfc7f13b745f45237e5d55f2b1d49da10311ea43856255870273ed0c31c"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s23/stage7c_batch_v5/post_ica/endpoint_review_key.tsv",
+        "sha256": "1eb0bcb5198b5f2f65eb60cef2977e25fece7df8b5bd4eeeae46acc3e0d2a63a"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-5/sub-s23/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "d1bf4cc6b08caaacb3e2de0aa321ad22cb243d460cd13514a976d49a7c717885"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 495,
+          "recommend_exclude": 0,
+          "hold": 65
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 0,
+          "recommend_include": 495,
+          "recommend_exclude": 0,
+          "hold": 65
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-5/sub-s23/endpoint_qc/approval.json",
+        "results/stage7c-batch-5/sub-s23/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-5/sub-s23/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-5/sub-s23/endpoint_qc/validation.json",
+        "results/stage7c-batch-5/sub-s23/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s25",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-4/sub-s25/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "3a9eaeddd5b2fe2381a424e8f48eac40c47fc1a705390f2e840d21b88ddbde74"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-4/sub-s25/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "48ef093cada2e2be1d146cafd17be0744dc6d07fb6cab078aa2dd746e01e85d4"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s25/stage7c_batch_v4/post_ica/endpoint_review_key.tsv",
+        "sha256": "384b869a45cf8f8275cc8fd607f883f3be1c3d8dda264c03d2459260c871010e"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-4/sub-s25/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "3e0a6c23dc3af294bf02c58a039327064b4e8f9f678cf97256557c189eb34391"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 397,
+          "recommend_exclude": 0,
+          "hold": 163
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 1,
+          "recommend_include": 397,
+          "recommend_exclude": 0,
+          "hold": 162
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-4/sub-s25/endpoint_qc/approval.json",
+        "results/stage7c-batch-4/sub-s25/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-4/sub-s25/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-4/sub-s25/endpoint_qc/support_case_summary.json",
+        "results/stage7c-batch-4/sub-s25/endpoint_qc/validation.json",
+        "results/stage7c-batch-4/sub-s25/held_step_review.tsv",
+        "results/stage7c-batch-4/sub-s25/residual_peak_followup.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s26",
+      "status": "technical_processing_complete_final_review_pending",
+      "masked_review": {
+        "path": "results/stage7c-batch-3/sub-s26/endpoint_qc/endpoint_review_blinded.tsv",
+        "sha256": "03e8f9cac4771946fc9600392d9d2c05f795f8ea340181d70b03a7c3c7607ad7"
+      },
+      "review_validation": {
+        "path": "results/stage7c-batch-3/sub-s26/endpoint_qc/endpoint_review_validation.json",
+        "sha256": "74203d3c664104e389d4f5c70de5ff431a058c25b478ad427f9e7bf2ad6e70b4"
+      },
+      "rejoin_key": {
+        "path": "data/derivatives/sub-s26/stage7c_batch_v3/post_ica/endpoint_review_key.tsv",
+        "sha256": "9af5e87288eeffba514cc44863d80d43ac198bb1f3e48155071dd7e46afef393"
+      },
+      "trial_source": {
+        "path": "results/stage7c-batch-3/sub-s26/endpoint_qc/trial_qc_fmtheta.tsv",
+        "sha256": "dfefe8bf6a36d83fbd881e4cba754c4982bbe5dde83b9b83e2b5ff730b9c2430"
+      },
+      "endpoint_counts": [
+        {
+          "endpoint": "early_fmtheta",
+          "technical_unavailable": 0,
+          "recommend_include": 446,
+          "recommend_exclude": 0,
+          "hold": 114
+        },
+        {
+          "endpoint": "late_tfr",
+          "technical_unavailable": 0,
+          "recommend_include": 446,
+          "recommend_exclude": 0,
+          "hold": 114
+        },
+        {
+          "endpoint": "pe_eeg",
+          "technical_unavailable": 0,
+          "recommend_include": 0,
+          "recommend_exclude": 0,
+          "hold": 560
+        }
+      ],
+      "separately_reviewed_evidence": [
+        "results/stage7c-batch-3/sub-s26/endpoint_qc/approval.json",
+        "results/stage7c-batch-3/sub-s26/endpoint_qc/held_step_evidence.tsv",
+        "results/stage7c-batch-3/sub-s26/endpoint_qc/named_case_evidence.tsv",
+        "results/stage7c-batch-3/sub-s26/endpoint_qc/validation.json",
+        "results/stage7c-batch-3/sub-s26/held_step_review.tsv"
+      ]
+    },
+    {
+      "participant": "sub-s18",
+      "status": "ica_removal_approval_pending",
+      "decision_evidence": {
+        "path": "results/stage7c-batch-6/sub-s18/approval_review/summary.json",
+        "sha256": "cf4f8ac8652608c82dba7d5bfb7c2c22a35b56cfd15ad4a37885cdc1413243c0"
+      }
+    },
+    {
+      "participant": "sub-s24",
+      "status": "ica_removal_approval_pending",
+      "decision_evidence": {
+        "path": "results/stage7c-batch-6/sub-s24/approval_review/summary.json",
+        "sha256": "a5ee390f09f173a2f4304353c983cdb02b4c91e7baec2d03ca02a1425f8a3079"
+      }
+    }
+  ],
+  "handoff_script_sha256": "799af82bd2b323ae4b4db8cf91ab391d1e381413e869f76e4089858a1b243acb"
+}

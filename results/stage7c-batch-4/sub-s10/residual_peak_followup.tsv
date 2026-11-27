@@ -1,0 +1,2 @@
+block	window_start	window_stop	original_peak_sample	residual_peak_sample	residual_peak_channel	residual_peak_reader_uveq	trial_keys	relative_s	baseline_support_bin_counts	early_roi_support_bin_counts
+3	1425408	1429504	1426726	1426726	FC6	222.75699265434213	REW 32	+2.917969	REW 32: 0	REW 32: 0

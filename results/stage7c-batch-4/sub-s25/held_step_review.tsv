@@ -1,0 +1,2 @@
+block	window_start	window_stop	dominant_step_sample	channel	original_step_uveq	step_at_same_channel_and_sample_uveq	max_remaining_step_in_window_uveq	direct_epoch_overlap	direct_early_envelope_overlap	feedback_relative_s_at_epoch_overlap	direct_full_display_envelope_overlap	baseline_bin_counts_at_center	early_roi_bin_counts_at_center
+3	1175040	1179136	1175986	F6	134.74938614400537	7.910005080167	75.49838794194265	PUN 263	PUN 263	+0.267578	PUN 263	PUN 263: 18	PUN 263: 18

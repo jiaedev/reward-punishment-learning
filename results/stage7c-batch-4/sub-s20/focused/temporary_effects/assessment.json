@@ -1,0 +1,161 @@
+{
+  "effects": {
+    "joint": {
+      "delta_db": {
+        "mean": 0.0007412161805542471,
+        "median": -0.012120310103630016,
+        "q05": -0.40713973065697,
+        "q95": 0.5305525293339132,
+        "min": -1.4441835104328198,
+        "max": 0.9310911238946304
+      },
+      "median_abs_delta_db": 0.19955084922564836,
+      "p95_abs_delta_db": 0.5822267968221546,
+      "abs_delta_over_1db_descriptive": 1,
+      "roi_power_pct": {
+        "mean": -0.27381026783443263,
+        "median": -0.13376182663642489,
+        "q05": -5.346737801759758,
+        "q95": 4.2258089203804285,
+        "min": -8.952812333316839,
+        "max": 11.199671461978467
+      },
+      "baseline_power_pct": {
+        "mean": -0.5383118596734913,
+        "median": -0.6485148833781873,
+        "q05": -6.863983695409109,
+        "q95": 6.151119588649269,
+        "min": -13.791635278204328,
+        "max": 15.508201334648163
+      },
+      "pooled_lateral_hf_pct": -57.20360565269446,
+      "target_channel_hf_pct": {
+        "P10": -89.21373319580273,
+        "FC5": -84.11124275727398,
+        "TP7": -78.37014335424533,
+        "FT8": -59.969503931639025,
+        "F6": -67.31232921832732,
+        "AF3": -59.5212141514571,
+        "AF4": -53.64488852783148,
+        "T8": -69.31262870700168,
+        "FC6": -80.42246904158559,
+        "Fpz": -19.184320140243894
+      },
+      "roi_welch_theta_pct": 0.08711094296272037,
+      "extreme_trials": [
+        {
+          "task": "REW",
+          "trial": 186,
+          "delta_db": -1.4441835104328198,
+          "post_log_change": -0.5273638739871416,
+          "base_log_change": 0.9168196364456662
+        },
+        {
+          "task": "REW",
+          "trial": 65,
+          "delta_db": 0.9310911238946304,
+          "post_log_change": 0.490643440280337,
+          "base_log_change": -0.44044768361428055
+        },
+        {
+          "task": "REW",
+          "trial": 211,
+          "delta_db": -0.8928609033131907,
+          "post_log_change": -0.17879983097375884,
+          "base_log_change": 0.7140610723394758
+        },
+        {
+          "task": "PUN",
+          "trial": 210,
+          "delta_db": 0.8332835146298763,
+          "post_log_change": -0.10376982227577969,
+          "base_log_change": -0.9370533369056488
+        },
+        {
+          "task": "REW",
+          "trial": 87,
+          "delta_db": 0.8321730244206137,
+          "post_log_change": 0.22714152800148213,
+          "base_log_change": -0.6050314964191017
+        }
+      ]
+    }
+  },
+  "held_burst": {},
+  "pun212": {},
+  "late_77_samples_zero_probe_delta_db": {},
+  "api_max_abs_error_v": 6.505213034913027e-19,
+  "model_sha256": "0c8c848fbf2c732d07fc09a0a6784359cfd1fa41a2f7384e270f722c31ba9a57",
+  "removed_components": [
+    5,
+    12,
+    20,
+    22,
+    27,
+    31,
+    32,
+    34,
+    40,
+    44,
+    46
+  ],
+  "script_sha256": "673b3e26f500837272d9aa6f860fc73bd206f2eabc7edb0f07ad4afc0d37e259",
+  "input_file_size_bytes": 1312751744,
+  "input_mtime_ns": 1795676888421497500,
+  "source_coordinates_sha256": "11502728a86b24d80d2a473906cdc96d598a4cb0f9b590c8c98d4795a0ef3c6c",
+  "wavelet_frequencies": [
+    4.18,
+    4.4,
+    4.62,
+    4.84,
+    5.06,
+    5.28,
+    5.5,
+    5.72,
+    5.94,
+    6.16,
+    6.38,
+    6.6,
+    6.82,
+    7.04,
+    7.26,
+    7.48,
+    7.7,
+    7.92
+  ],
+  "roi": [
+    "Fz",
+    "F1",
+    "F2",
+    "FCz",
+    "FC1",
+    "FC2"
+  ],
+  "lateral": [
+    "F8",
+    "FC5",
+    "T8",
+    "FC6",
+    "FT7",
+    "FT8",
+    "T7",
+    "TP7",
+    "TP8"
+  ],
+  "signal_units": "reader-scaled; acquisition calibration unknown",
+  "welch": "2 s Hann, 50% overlap, mean over all complete feedback epochs; fast = 30-45 plus 55-90 Hz",
+  "power_pct": "Percent change in arithmetic mean Morlet power per trial; FMtheta uses mean log-ratio over channels, bins and ROI times.",
+  "taper": "20 samples per edge; 52-sample time-domain baseline; 7 cycles; implicit zero extension",
+  "power_baseline_indices_inclusive": [
+    615,
+    665
+  ],
+  "roi_indices_inclusive": [
+    896,
+    1024
+  ],
+  "max_wavelet_half_samples": 682,
+  "all_trials": 560,
+  "persisted_cleaned_data": false,
+  "final_exclusions": []
+}
