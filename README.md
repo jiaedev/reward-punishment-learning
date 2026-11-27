@@ -1,107 +1,40 @@
-# Reward-Punishment Learning
+# Reward & Punishment Learning
 
-## Project Overview
+**How does feedback valence change early frontal midline theta (FMtheta) during reward learning and punishment avoidance?** This independent research project links public behavioral and EEG data, verifies selected computational and signal-processing methods, and estimates one prespecified cohort-level contrast.
 
-An independent cognitive neuroscience research project investigating reward gain and punishment avoidance learning using publicly available behavioral and EEG data.
+[Final research report](docs/final_research_report.md) · [Methods and verification](docs/methods_mapping.md) · [Research status](ROADMAP.md)
 
-- **Technical reproduction** covers digital feedback linkage, reinforcement-learning implementation and model recovery, and cohort EEG processing through trial-level frontal midline theta (FMtheta).
-- **Limited group comparison** examines whether the feedback-valence difference in early FMtheta differs between the reward and punishment tasks. Individual-difference analyses remain future work.
+## Main result
 
-Developing a new reinforcement-learning model is outside the current scope.
+The negative-minus-positive feedback difference in early FMtheta was **0.612 dB larger in reward learning than in punishment avoidance** (95% CI **[0.297, 0.927] dB**, **t(22) = 4.034**, **p = .000555**, **n = 23**). The task-specific estimates were **+0.790 dB** for reward and **+0.178 dB** for punishment avoidance. The punishment-task interval spans zero (95% CI [−0.158, 0.514] dB). [Group estimates](results/stage7d-limited-valence-fmtheta/group_estimates.tsv) · [Prespecified test and provenance](results/stage7d-limited-valence-fmtheta/analysis.json)
 
-## Research Questions
+![Participant mean early FMtheta with 95% confidence intervals for the four feedback conditions](results/stage7d-limited-valence-fmtheta/condition_means.png)
 
-- To what extent can the original behavioral, reinforcement-learning, and EEG analyses be reproduced?
-- What methodological differences arise between the original analyses and a Python reproduction?
-- How does the early FMtheta valence difference vary between the two learning tasks under the prespecified Python measurement and sensitivity analyses?
+The positive interaction persisted in all five prespecified sensitivity analyses. The primary set included all **12,880** technically verified early trials. The QC sensitivity used **10,187** trials with an empty archived `signal_flags` field. The other four checks varied the frequency subset or baseline endpoint. [Sensitivity estimates](results/stage7d-limited-valence-fmtheta/sensitivity.tsv) · [Interaction sensitivity figure](results/stage7d-limited-valence-fmtheta/interaction_sensitivity.png) · [Paired participant differences](results/stage7d-limited-valence-fmtheta/paired_differences.png)
 
-## Original Study & Dataset
+## Research workflow
 
-Stolz, C., Pickering, A. D., & Mueller, E. M. (2023). Dissociable feedback valence effects on frontal midline theta during reward gain versus threat avoidance learning. *Psychophysiology, 60*(5), e14235. [Article DOI](https://doi.org/10.1111/psyp.14235).
-
-Data source: [OpenNeuro ds004295, version 1.0.0](https://openneuro.org/datasets/ds004295/versions/1.0.0), [dataset DOI](https://doi.org/10.18112/openneuro.ds004295.v1.0.0). Local dataset metadata declares a **CC0** license. Original data are kept outside this repository as read-only input.
-
-The [Methods Mapping](docs/methods_mapping.md#participant-reconciliation) records dataset correspondence, participant exclusion evidence, metadata inconsistencies, and the limits of those checks.
-
-## Methodology Overview
-
-The workflow links feedback records to trial identities, validates Q-learning models using synthetic recovery and a participant-level predictive check, and computes trial-level FMtheta from feedback-locked epochs. The group comparison uses four condition means per participant and fixed QC and method sensitivity checks. Detailed implementation evidence and remaining methodological differences are recorded in the [Methods Mapping](docs/methods_mapping.md).
-
-## Research Workflow
-
-Research is ongoing. [ROADMAP.md](ROADMAP.md) maintains the revisable research plan, completion criteria, and current progress. The [Methods-to-Implementation Mapping](docs/methods_mapping.md) is the living record of sources, methodological decisions, implementation and execution evidence, and unresolved issues.
-
-## Setup & Data Configuration
-
-Use **Python 3.11** (`>=3.11,<3.12`), Git, and uv. Install uv using the [official Windows instructions](https://docs.astral.sh/uv/getting-started/installation/), then reopen Git Bash if needed.
-
-For a checkout at the path below, run in **Windows Git Bash**; adjust the directory if your checkout is elsewhere:
-
-```bash
-cd /c/repository/reward-punishment-learning
-uv sync --locked
-if [ ! -e config.local.json ]; then
-  cp config.example.json config.local.json
-fi
-```
-
-Dependencies are reproduced from [uv.lock](uv.lock); see [uv's locking and syncing guidance](https://docs.astral.sh/uv/concepts/projects/sync/). uv creates the project-specific `.venv`. In VS Code, select `.venv/Scripts/python.exe`; activation is optional when using `uv run`.
-
-Edit `config.local.json` to point to your external dataset directory. [config.example.json](config.example.json) provides the required `data_root` string:
-
-```json
-{
-  "data_root": "C:/repository/ds004295"
-}
-```
-
-Forward slashes are safe in Windows JSON. Relative data paths are resolved against the project root. The local configuration is excluded from Git, and an existing configuration is preserved by the setup commands above.
-
-Check directory accessibility and, optionally, run the available minimal EEG loading check:
-
-```bash
-uv run --locked python scripts/check_data_path.py
-uv run --locked python scripts/check_eeg_loading.py --eeg-file sub-s1/eeg/sub-s1_task-task_eeg.set
-```
-
-The first command checks configuration and directory existence. The second opens the specified recording without full signal preloading and reads three short blocks; `--eeg-file` is relative to `data_root`. Neither command performs preprocessing or scientific analysis.
-
-For the implemented Stage 5 trial workflow, follow the ordered execution records in the [Methods Mapping](docs/methods_mapping.md#completion-criteria-and-reproducibility-assessment), including the preceding behavioral/event linkage. A fresh checkout also needs the preserved [inspection-window definitions](results/stage5-sub-s1/raw_quality_windows.tsv). From the project root in Git Bash, restore this small input only if absent:
-
-```bash
-mkdir -p data/derivatives/sub-s1
-if [ ! -e data/derivatives/sub-s1/raw_quality_windows.tsv ]; then
-  cp results/stage5-sub-s1/raw_quality_windows.tsv data/derivatives/sub-s1/raw_quality_windows.tsv
-fi
-```
-
-Stage 5 scripts refuse existing output directories. The [archived pilot review](results/stage5-sub-s1/pilot_review.json) records the historical decision; a new pilot requires its own reviewed decision before full FMtheta calculation. Public results do not replace intermediate arrays or make the pipeline a one-command replay. The latest [Windows runtime recheck](docs/methods_mapping.md#runtime-availability-on-2026-11-09) found a Pandas DLL policy block affecting linkage scripts; the environment has not been repaired.
-
-For another PC, follow the [restore guide](docs/restore.md): obtain OpenNeuro ds004295 v1.0.0, recreate the uv environment, and restore ignored research state from the external three-group backup. Detailed EEG arrays and individual recovery runs stay local; the guide distinguishes historical restoration from new execution.
-
-## Results & Limitations
-
-**Provisional core FMtheta estimates are available for all 560 sub-s1 feedback trials; final trial inclusion and scientific adoption remain undecided.** The [calculation and validation record](docs/methods_mapping.md#trial-fmtheta-computation-and-real-data-validation) documents the reconstruction assumptions, preserved artifact flags and sensitivity checks. These single-participant measurements do not establish reproduction of the original cohort results. Environment and single-recording loading evidence is preserved in [initial technical checks](docs/validation/initial_checks.md). A bounded sub-s1 linkage investigation has also produced provisional behavioral/event tables and timing diagnostics. The [linkage evidence and analysis-readiness review](docs/methods_mapping.md#linkage-evidence-and-analysis-readiness) distinguishes supported source correspondence from unresolved action meanings, timing conventions and downstream analysis requirements.
-
-The single-participant technical workflow now includes two preprocessing branches, reviewed ICA cleaning, feedback epochs and core FMtheta extraction. **Stage 5 is limited completion**. [Restricted sub-s1 reinforcement-learning trial fits](results/stage6-sub-s1-trial-v2/summary.json) are now available under explicitly approved input assumptions; [Synthetic parameter/model recovery](docs/methods_mapping.md#full-synthetic-recovery-and-declared-domain-regression) has been executed with documented quality and identification limits. Cohort replication and individual-difference analyses remain future work in the [roadmap](ROADMAP.md).
-
-**Stage 6 is limited completion.** Inspect the [recovery aggregate](results/stage6-recovery-full/aggregate.json), [audit](results/stage6-recovery-full/audit.json), [parameter recovery](results/stage6-recovery-full/parameter_recovery.png), [model recovery](results/stage6-recovery-full/model_recovery.png), and [6400-row reaggregation table](results/stage6-recovery-full/sequence_metrics.tsv). The table extracts existing measurements/statuses; detailed histories and optimizer checkpoints are retained locally and in backups. [Reproduction instructions](docs/restore.md#published-results-and-new-recovery-runs) use a new output path and do not require private pilot details.
-
-![Provisional sub-s1 FMtheta distributions](results/stage5-sub-s1/fmtheta_trial_distributions.png)
-
-All 560 trials are shown without final exclusions. Crosses indicate the prior signal/edge flags (114 trials), not the expanded union including low-baseline flags (122 trials). Positive/negative signs denote feedback valence: PUN positive means successful avoidance, unlike the paper's punishment-presence notation. These are descriptive single-participant estimates, not inferential replication results.
-
-| Inspectable evidence | Published outputs |
+| Work | Verified outcome |
 | --- | --- |
-| Trial measurements and condition summaries | [Trial table with QC flags](results/stage5-sub-s1/trial_fmtheta.tsv), [condition summary](results/stage5-sub-s1/condition_summary.tsv) |
-| Feedback-epoch quality | [Quality distribution](results/stage5-sub-s1/epoch_quality_distribution.png), [representative epochs](results/stage5-sub-s1/representative_epoch_qc.png) |
-| ICA selection evidence | [IC00](results/stage5-sub-s1/IC00_review.png), [IC01](results/stage5-sub-s1/IC01_review.png), [IC04](results/stage5-sub-s1/IC04_review.png), [IC05](results/stage5-sub-s1/IC05_review.png), [IC07](results/stage5-sub-s1/IC07_review.png), [IC15](results/stage5-sub-s1/IC15_review.png); [individual-removal effects](results/stage5-sub-s1/feedback_theta_changes.png), [authorized joint-removal comparison](results/stage5-sub-s1/joint_feedback_comparison.png) |
-| Method sensitivity | [Trial comparisons](results/stage5-sub-s1/method_sensitivity.tsv), [condition and contrast summary](results/stage5-sub-s1/method_sensitivity_summary.json) |
+| Link behavior and EEG | 23 of 26 recordings matched the behavioral release by complete feedback sequences and reaction-time cross-checks. The linked cohort contributes 560 feedback trials per person. [Linkage evidence](docs/methods_mapping.md#cohort-inventory-and-analysis-readiness) |
+| Check reinforcement-learning models | Bounded model implementation and fits for one participant, 1,600 synthetic histories with parameter and model recovery, and a separate one-participant predictive check. Weak identification and model confusion remain documented. [Recovery audit](results/stage6-recovery-full/audit.json) · [Predictive check](results/stage7b-sub-s1-predictive-check/report.json) |
+| Extract early FMtheta | Blockwise EEG processing, individually approved ICA component removal, feedback epochs and six-channel FMtheta scalars for 23 participants. Source hashes, coordinate checks and provisional QC are archived. [Cohort handoff](results/stage7c-qc-handoff-final/inventory.json) |
+| Estimate the limited task-by-valence contrast | Equal-weight participant condition means, one primary test and five fixed sensitivities. Independent calculation and a public-input replay verified the saved results. [Analysis decision](docs/methods_mapping.md#approved-limited-valencefmtheta-comparison) · [Verification](results/stage7d-limited-valence-fmtheta/verification.json) |
 
-The [public snapshot](results/stage5-sub-s1/) contains actual saved outputs, the fitted ICA model and small technical records; it excludes large signal arrays. [Provenance](results/stage5-sub-s1/provenance.json) connects every file to its original local output, hash, generation code and methodological evidence. ICA dossiers and assessments retain their historical pre-approval status; subsequent trial cleaning removed IC04/05/07/15 and retained IC00/01. Their diagnostic band-power plots are distinct from the Morlet/dB FMtheta estimates above.
+The result agrees with the original study in direction. Effect-size estimates differ. This is a reanalysis of the same public data, with incomplete access to the original trial mask and differences in frequency-grid and baseline implementation. Residual ocular and recording artifacts remain possible with either trial rule. Human blinded pilot ratings, full manual artifact adjudication, cohort RL fitting, prediction-error analyses and individual-difference analyses are future work. [Interpretation and limitations](docs/final_research_report.md#8-discussion)
 
-The Stage 7 checkpoint covers digital feedback linkage for 23 recordings (12,880 events), a fitted-model predictive check for sub-s1, and technical EEG validation through FMtheta for sub-s2. See the [linkage inventory](docs/methods_mapping.md#cohort-inventory-and-analysis-readiness), [predictive check](results/stage7b-sub-s1-predictive-check/report.json), [sub-s2 ICA atlas](results/stage7c-sub-s2-ica/components/component_atlas.pdf), [epoch QC figure](results/stage7c-sub-s2-clean-epoch-theta/epoch_qc.png) and [validation and provenance](results/stage7c-sub-s2-clean-epoch-theta/validation.json). The [cohort technical handoff](results/stage7c-qc-handoff-final/inventory.json) covers epoch and signal-processing checks for all 23 linked participants, together with provisional QC and trial-level FMtheta. The [approved limited comparison](docs/methods_mapping.md#approved-limited-valencefmtheta-comparison) is pending. Manual trial adjudication, cohort modeling and the individual-difference extension are deferred. See the [restoration guide](docs/restore.md#public-result-checks-and-full-eeg-audit) for the public checks and detailed audit requirements.
+## Reproduce the public results
 
-Reproduction is constrained by unresolved variable/channel definitions, paper-code modeling discrepancies, incomplete original EEG intermediates, and unavailable supporting material. See the [methodological issue register](docs/methods_mapping.md#open-issues-and-decision-register) for evidence and implications.
+From the repository root, use Python 3.11 and uv. Choose a fresh output directory.
 
-The approved group comparison will report the interaction estimate, uncertainty and sensitivity results alongside the relevant methodological differences.
+```bash
+uv run --locked python scripts/analyze_stage7d.py --input results/stage7d-limited-valence-fmtheta/analysis_input.tsv --output-dir stage7d-replay
+```
+
+The command uses the shared trial TSV and the locked environment. Windows replay reproduced the seven analysis outputs byte for byte using the working project interpreter. Windows Application Control blocked launch from a newly created temporary environment. macOS execution remains untested. A verified lightweight archive preserves selected research evidence, diagnostics, ICA models and settings, and private study materials. Long-term preservation excludes continuous EEG, epoch and pointwise time–frequency arrays. A full EEG audit may require the original OpenNeuro data and regenerated derivatives, with no assurance of bitwise identity. [Public input](results/stage7d-limited-valence-fmtheta/analysis_input.tsv) · [Restore and audit guide](docs/restore.md#public-result-checks-and-full-eeg-audit)
+
+## Sources and contributions
+
+- **Original study** Stolz, C., Pickering, A. D., & Mueller, E. M. (2023). *Dissociable feedback valence effects on frontal midline theta during reward gain versus threat avoidance learning*. Psychophysiology, 60(5), e14235. [Paper DOI](https://doi.org/10.1111/psyp.14235)
+- **Data and MATLAB source** OpenNeuro ds004295 v1.0.0, *Reward gain and punishment avoidance reversal learning* (CC0). [Versioned dataset](https://openneuro.org/datasets/ds004295/versions/1.0.0) · [Dataset DOI](https://doi.org/10.18112/openneuro.ds004295.v1.0.0)
+- **Project roles** The researcher defined the project scope, reviewed methodological evidence and alternatives, and made decisions about analysis rules, ICA component removal, and the final scope of inference. AI assistance supported implementation, computational verification, and documentation.

@@ -1,0 +1,34 @@
+{
+  "source_trial_rows_exactly_matched": 12880,
+  "participant_rows_checked": 138,
+  "group_estimates_checked": 42,
+  "independent_calculation": "math.fsum means, explicit sample variance, scipy.special.stdtrit intervals and beta-function probability for the one primary t test",
+  "maximum_absolute_difference": 1.3322676295501878e-15,
+  "primary_interaction_description": {
+    "sample_sd_db": 0.7277684785057584,
+    "min_db": -0.6213179850045485,
+    "max_db": 2.6322475003845742,
+    "max_absolute_standard_deviations": 2.775772822000602,
+    "normal_qq_correlation": 0.9767515560091289
+  },
+  "coverage": "All six variants use the same 23 participants and no condition cells are empty.",
+  "plots_visually_inspected": 3,
+  "pngs_decoded": 3,
+  "portable_outputs_byte_identical": {
+    "participants.tsv": true,
+    "group_estimates.tsv": true,
+    "sensitivity.tsv": true,
+    "condition_means.png": true,
+    "paired_differences.png": true,
+    "interaction_sensitivity.png": true,
+    "analysis.json": true
+  },
+  "windows_public_only_replay": {
+    "locked_offline_environment_install": "passed",
+    "new_environment_python_launch": "blocked by Windows Application Control",
+    "existing_project_python_in_isolated_mode": "public-only replay passed",
+    "uses_raw_eeg_or_local_derivatives": false
+  },
+  "macos_execution": "not tested",
+  "approval_commit": "51e4df95d30d9b03c6c136bada15139b5397ca22"
+}

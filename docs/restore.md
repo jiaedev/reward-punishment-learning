@@ -6,9 +6,9 @@ are evidence of their recorded runs; retain them unchanged.
 
 ## Public checkout and environment
 
-Clone the repository and select the commit recorded in the backup. A clone
-contains only published commits. If the backup records uncommitted work, compare
-and restore its project snapshot before running that version.
+Clone the repository at the published project version. For historical audits,
+use the commit associated with the evidence and review any saved worktree
+changes separately.
 
 ```bash
 git clone https://github.com/jiaedev/reward-punishment-learning.git
@@ -26,8 +26,9 @@ Select `.venv/Scripts/python.exe` in VS Code. Commands use Windows Git Bash.
 Obtain [OpenNeuro ds004295 version 1.0.0](https://openneuro.org/datasets/ds004295/versions/1.0.0)
 (DOI: 10.18112/openneuro.ds004295.v1.0.0) through that snapshot's download interface.
 Keep the dataset external, including metadata and modeling inputs, and preserve
-both SET and companion FDT payloads. The dataset declares CC0. Raw data are not
-included in the default backup.
+both SET and companion FDT payloads. The dataset declares CC0. The lightweight archive keeps
+selected small source
+files. Acquire the native SET/FDT recordings from OpenNeuro for signal-level work.
 
 Set the new location in the ignored `config.local.json`, for example:
 
@@ -48,10 +49,24 @@ uv run --locked python scripts/check_data_path.py
 A successful directory check does not establish restored file identity. Import
 or OS policy failures must be resolved as environment issues, not data changes.
 
+## Lightweight research archive
+
+The separate, verified lightweight archive supplements the public checkout. It
+contains selected study materials, validation and decision evidence, ICA models
+and settings, small source files and private QC records. Its file inventory
+records hashes and restore paths. Restore the required files to those paths in
+a separate working copy. Keep the private QC files separate from public results.
+
+The long-term archive excludes the roughly 108 GB of continuous EEG, epoch and
+pointwise time–frequency arrays. A full EEG audit or new processing may require
+reacquiring the original recordings and regenerating missing derivatives.
+Regenerated files may differ from historical files at the byte level.
+
 ## External backup groups
 
-The external top-level directory is `reward-punishment-learning-backup`.
-Each new snapshot contains `backup_manifest.json` and the following groups. Earlier manifests remain readable.
+The following groups describe the historical full-snapshot format. Existing
+full snapshots have their own `backup_manifest.json`. Use the lightweight
+archive's inventory for the current preservation workflow.
 
 | Group | Contents | Restore destination |
 | --- | --- | --- |
@@ -67,15 +82,14 @@ and hashes of selected original inputs. Commit IDs and hashes do not prove
 scientific validity or historical execution. Settings and seeds remain in the
 referenced research manifests rather than being duplicated here.
 
-The current command creates a full snapshot at a new destination. Stage 7
-approves incremental backups for future implementation. Keep existing snapshots
-and their manifests available for restoration.
+The historical collector creates a full snapshot at a new destination. Keep
+existing full snapshots and their manifests available for restoration.
 
 To create a full snapshot, use a **new nonexistent destination**:
 
 ```bash
 uv run --locked python scripts/backup_project.py create \
-  --destination C:/repository/reward-punishment-learning-backup/snapshot-NEW \
+  --destination C:/research-snapshots/snapshot-NEW \
   --pilot-packet "D:/research-work/Stage 7C Blinded QC Pilot"
 ```
 
@@ -96,7 +110,8 @@ uv run --locked python scripts/backup_project.py verify \
 
 ## Restore saved state
 
-Work in a fresh clone at the recorded code version. Copy each group's contents
+For historical full snapshots, work in a fresh clone at the recorded code
+version. Copy each group's contents
 to the original project-relative location, or to the separate reviewer folder for entries marked `packet_path`. Each project path is assigned once. Existing files require comparison. Keep identical files,
 stop on differing content, and do not merge incompatible runs or overwrite
 existing outputs. This guide does not provide a force-copy/automatic restore
@@ -139,9 +154,17 @@ decisions.
 
 ## Public result checks and full EEG audit
 
-A public checkout supports inspection and reaggregation of committed trial tables, QC summaries, approval metadata and selected diagnostic figures. Start with the [cohort inventory](../results/stage7c-qc-handoff-final/inventory.json) and its [participant QC table](../results/stage7c-qc-handoff-final/review_load_by_participant.tsv). The next limited analysis will publish a compact keyed table. The sub-s1 and sub-s2 compatibility sensitivity inputs currently live in their local handoff derivatives.
+A checkout containing Stage 7D can rerun the limited comparison from the [public trial input](../results/stage7d-limited-valence-fmtheta/analysis_input.tsv) in the locked environment. The input already includes the assembled sub-s1 and sub-s2 sensitivity values. Use a fresh output directory.
 
-The inventory and approvals also refer to saved signals, component models, rejoin keys and temporary comparison tables. The two truncated initial support-case JSON records for sub-s11 and sub-s22 are preserved with the local evidence. Their valid `review-complete/` records are public. For the full archived audit, restore the pinned OpenNeuro version and the local snapshot groups to their recorded project-relative paths, then verify their hashes. The cohort audit driver verifies those detailed inputs and writes a fresh output directory. It refuses an existing output directory. For a fresh audit run, use a separate restored checkout that leaves the generated destination `results/stage7c-qc-handoff-final/` absent. Keep that historical directory in the original checkout and snapshot. The driver reads the earlier 21-person handoff and the completed participant records. Private pilot identifiers remain confined to the private backup and review workflow. The checkpoint tested collection and path resolution. Snapshot copying and restoration are separate future operations.
+```bash
+uv run --locked python scripts/analyze_stage7d.py --input results/stage7d-limited-valence-fmtheta/analysis_input.tsv --output-dir stage7d-replay
+```
+
+The Windows check installed the locked environment offline. Windows Application Control blocked the temporary interpreter's launcher. Replay with the existing project interpreter in isolation reproduced all seven outputs byte for byte, using the public input and code. macOS execution remains untested. The [verification record](../results/stage7d-limited-valence-fmtheta/verification.json) documents the run. The [cohort inventory](../results/stage7c-qc-handoff-final/inventory.json) and [participant QC table](../results/stage7c-qc-handoff-final/review_load_by_participant.tsv) provide additional technical evidence.
+
+To rebuild the scalar input, use the [assembly script](../scripts/build_stage7d_input.py) with the pinned OpenNeuro event metadata, archived trial tables and the restored local masked crosswalks. The original sub-s1 and sub-s2 compatibility tables remain in the local handoff derivatives. The SHA-256 references are recorded in the [assembly provenance](../results/stage7d-limited-valence-fmtheta/input_provenance.json).
+
+The inventory and approvals also refer to saved signals, component models, rejoin keys and temporary comparison tables. The two truncated initial support-case JSON records for sub-s11 and sub-s22 are preserved with the local evidence. Their valid `review-complete/` records are public. For the full archived audit, obtain the pinned OpenNeuro version and restore available artifacts to their recorded project-relative paths. Verify their hashes before auditing. When only the lightweight archive is available, signal-level checks require regeneration of the relevant missing arrays and separate verification of the new run. The cohort audit driver verifies those detailed inputs and writes a fresh output directory. It refuses an existing output directory. For a fresh audit run, use a separate restored checkout that leaves the generated destination `results/stage7c-qc-handoff-final/` absent. Keep that historical directory in the original checkout and snapshot. The driver reads the earlier 21-person handoff and the completed participant records. Private pilot identifiers remain confined to the private backup and review workflow. The checkpoint tested collection and path resolution. The lightweight archive has passed file-hash checks. End-to-end restoration of the full historical EEG workflow remains untested.
 
 ## Published results and new recovery runs
 
@@ -156,8 +179,9 @@ reaggregation of parameter errors, statuses and confusion matrices without all
 optimizer traces. It does not replace signal/history-level numerical auditing.
 
 Individual full/pilot sequence directories and initial interrupted trial outputs
-remain local and are excluded from Git. Restore them from group 02 to inspect
-the historical run. New reproduction outputs must use a separate directory:
+remain local and are excluded from Git. The lightweight archive retains
+sequence summaries and selected traces. Use an existing full snapshot's group 02
+for a complete inspection of the historical run. New reproduction outputs must use a separate directory:
 
 ```bash
 for batch in {0..7}; do

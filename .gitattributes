@@ -64,3 +64,10 @@
 /results/stage7c-batch-6/sub-s21/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
 /results/stage7c-batch-6/sub-s24/held_step_review.tsv -text whitespace=cr-at-eol,-blank-at-eol
 /results/stage7c-batch-6/sub-s24/ica/components/review.tsv -text whitespace=cr-at-eol,-blank-at-eol
+
+# Keep Stage 7D source and shared analysis hashes stable across checkouts.
+/scripts/build_stage7d_input.py -text whitespace=cr-at-eol,-blank-at-eof
+/scripts/analyze_stage7d.py -text whitespace=cr-at-eol,-blank-at-eof
+/results/stage7d-limited-valence-fmtheta/** -text whitespace=cr-at-eol
+/results/stage7d-limited-valence-fmtheta/participants.tsv -text whitespace=cr-at-eol,-blank-at-eol
+/results/stage7d-limited-valence-fmtheta/group_estimates.tsv -text whitespace=cr-at-eol,-blank-at-eol

@@ -2433,6 +2433,36 @@ Human ratings in the blinded pilot, cohort manual endpoint adjudication, further
 
 Trial-level inputs and sensitivity data are located in the [cohort inventory](../results/stage7c-qc-handoff-final/inventory.json). For the 21 later participants, the sensitivity fields are in the archived trial tables. Sub-s1 and sub-s2 use separate local handoff sensitivity tables, with an additional public historical table for sub-s1. Assembly of the common analysis table and the limited group comparison belong to the next stage.
 
+### Executed limited cohort feedback valence comparison
+
+The verified Stage 7C archive provided all 12,880 trials from 23 participants. The [assembly script](../scripts/build_stage7d_input.py) matched the native feedback row and sample, archived trial coordinate and local masked-review join for every trial. The two pilot sensitivity tables match their respective primary values by original trial key. The public [input](../results/stage7d-limited-valence-fmtheta/analysis_input.tsv) contains the five scalar FMtheta fields, valence and eligibility for both approved sets. [Input provenance](../results/stage7d-limited-valence-fmtheta/input_provenance.json) identifies the sources and SHA-256 values.
+
+The four feedback cells had 3,885, 2,555, 3,892 and 2,548 primary trials in REW-positive, REW-negative, PUN-positive and PUN-negative order. The empty-flag sensitivity used 3,119, 2,029, 3,078 and 1,961 trials in the same order. Every condition cell was populated for all 23 participants in all six analyses. The [participant table](../results/stage7d-limited-valence-fmtheta/participants.tsv) contains cell counts, cell means and paired differences. The [group table](../results/stage7d-limited-valence-fmtheta/group_estimates.tsv) contains the participant-based intervals and cell denominators.
+
+| Primary endpoint or contrast | Mean (dB) | 95% CI (dB) |
+| --- | ---: | --- |
+| REW positive | 2.082 | [1.717, 2.446] |
+| REW negative | 2.872 | [2.446, 3.298] |
+| PUN positive | 2.304 | [1.968, 2.640] |
+| PUN negative | 2.482 | [2.112, 2.851] |
+| REW negative minus positive | +0.790 | [0.419, 1.162] |
+| PUN negative minus positive | +0.178 | [-0.158, 0.514] |
+| REW difference minus PUN difference | +0.612 | [0.297, 0.927] |
+
+The one prespecified two-sided test gave t(22) = 4.034, p = .000555, n = 23. The contrast was positive for 19 participants and negative for four, with SD 0.728 dB and range -0.621 to +2.632 dB. The participant contrasts supported the paired computation and were inspected descriptively for spread and extremes. Inference assumes independence across participants and uses the Student t model for the mean contrast. The [sensitivity table](../results/stage7d-limited-valence-fmtheta/sensitivity.tsv) gives +0.606 dB for the empty-flag set, +0.601, +0.609 and +0.626 dB for the three O7 subsets, and +0.613 dB for O8. All five participant-based 95% intervals remained above zero. The empty-flag interval widened to [0.213, 0.999] dB with the same participants.
+
+**Interpretation draft.** The larger negative-minus-positive response in reward learning agrees in direction with Stolz et al.'s task-by-valence interaction. Their Section 4.1 and Figure 3 report F(1, 22) = 5.38 and partial eta squared = .20. The corresponding 1-df algebraic effect size in this analysis is .425. Section 4.1 gives pooled means by valence rather than an exact interaction estimate in dB. The shared data source, different trial handling and differences in wavelet and baseline implementation constrain comparison of magnitudes. The punishment-task interval includes zero and allows effects of either sign. The result applies to this early FMtheta measure and the fixed sensitivity analyses. Manual artifact adjudication was deferred. Residual ocular activity and recording disturbances remain possible under both trial rules. The original rejection mask, O7 frequency selection and O8 baseline implementation remain unresolved. [Stolz et al., Sections 2.8–2.9 and 4.1](https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.14235).
+
+The [standalone analysis script](../scripts/analyze_stage7d.py) reruns the comparison with the public input:
+
+```bash
+uv run --locked python scripts/analyze_stage7d.py --input results/stage7d-limited-valence-fmtheta/analysis_input.tsv --output-dir stage7d-replay
+```
+
+The [verification record](../results/stage7d-limited-valence-fmtheta/verification.json) documents an independent calculation of the cell reductions, confidence intervals and single-test probability. The largest absolute difference was 1.4e-15. An isolated Windows replay with the published trial table and analysis script reproduced all seven analysis outputs byte-for-byte. Installing the locked environment offline succeeded. Windows Application Control blocked the temporary environment's launcher, so the isolated replay used the working project Python. Mac execution remains untested. Archive reassembly uses restored local QC crosswalks and OpenNeuro event metadata. Public replay begins with the assembled scalar table.
+
+The completed [final research report](final_research_report.md) summarizes the adopted scope, methods, results and limitations. This mapping preserves the executed checks and the preceding interpretation draft. Stage 5 and Stage 6 retain limited completion, and manual QC and further modeling remain deferred.
+
 ## Replication versus this project's additional exploration
 
 Replication includes reproducing clearly identified original analyses, including those the authors themselves labeled exploratory. This project's separate individual-difference exploration remains unimplemented: no hypotheses, parameter-behavior correlations, parameter-FMtheta regressions, covariates, or multiplicity plan have been selected.
